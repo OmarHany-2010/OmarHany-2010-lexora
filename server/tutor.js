@@ -59,7 +59,7 @@ export function buildSystemPrompt(content, { level, lang, context }) {
 }
 
 // ---------- DEMO responder (no API key) ----------
-const DEMO_TAG = '🧪 *Demo mode — no AI credentials are configured on this server, so this answer is assembled from the explanations stored with the question. Add `ANTHROPIC_API_KEY` to enable the live tutor.*\n\n';
+const DEMO_TAG = '🧪 *Demo mode — no AI credentials are configured on this server, so this answer is assembled from the explanations stored with the question. Add `TUTOR_API_KEY` in the server environment to enable the live tutor.*\n\n';
 
 const has = (s, ...words) => words.some((w) => s.includes(w));
 
