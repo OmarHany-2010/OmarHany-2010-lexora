@@ -17,7 +17,12 @@ const PORT = Number(process.env.PORT || 3000);
 // Keep Anthropic support as a backwards-compatible fallback.
 const TUTOR_KEY = process.env.TUTOR_API_KEY || '';
 const TUTOR_BASE = (process.env.TUTOR_BASE_URL || 'https://api.groq.com/openai/v1').replace(/\/$/, '');
-const TUTOR_MODEL = process.env.TUTOR_MODEL || 'llama-3.3-70b-versatile';
+// Groq retired llama-3.3-70b-versatile on 2026-08-16. Automatically
+// migrate the old configured value so existing deployments keep working.
+const CONFIGURED_TUTOR_MODEL = process.env.TUTOR_MODEL || 'openai/gpt-oss-120b';
+const TUTOR_MODEL = CONFIGURED_TUTOR_MODEL === 'llama-3.3-70b-versatile'
+  ? 'openai/gpt-oss-120b'
+  : CONFIGURED_TUTOR_MODEL;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY || '';
 const ANTHROPIC_BASE = (process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com').replace(/\/$/, '');
 const ANTHROPIC_MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
@@ -146,7 +151,14 @@ async function handleTutor(req, res) {
           ? { 'content-type': 'application/json', authorization: `Bearer ${API_KEY}` }
           : { 'content-type': 'application/json', 'x-api-key': API_KEY, 'anthropic-version': '2023-06-01' },
         body: JSON.stringify(openAiCompatible
-          ? { model: MODEL, max_tokens: 900, stream: true, messages: [{ role: 'system', content: system }, ...clean] }
+          ? {
+              model: MODEL,
+              max_completion_tokens: 900,
+              reasoning_effort: 'low',
+              reasoning_format: 'hidden',
+              stream: true,
+              messages: [{ role: 'system', content: system }, ...clean],
+            }
           : { model: MODEL, max_tokens: 900, stream: true, system, messages: clean }),
         signal: AbortSignal.timeout(60000),
       }
