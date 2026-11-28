@@ -155,7 +155,7 @@ async function handleTutor(req, res) {
               model: MODEL,
               max_completion_tokens: 900,
               reasoning_effort: 'low',
-              reasoning_format: 'hidden',
+              include_reasoning: false,
               stream: true,
               messages: [{ role: 'system', content: system }, ...clean],
             }
