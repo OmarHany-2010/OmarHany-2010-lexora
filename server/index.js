@@ -1,7 +1,7 @@
 // Lexora backend — zero runtime dependencies (Node 18+).
 //  * serves the static front-end
 //  * GET/PUT /api/progress/:id   -> file-backed progress store (anonymous profile id)
-//  * POST    /api/tutor          -> AI tutor proxy (Anthropic API key stays on the server)
+//  * POST    /api/tutor          -> AI tutor proxy (provider API key stays on the server)
 //  * GET     /api/health         -> tells the UI whether the tutor is live or demo
 import http from 'node:http';
 import fs from 'node:fs';
@@ -13,9 +13,17 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC = path.join(ROOT, 'public');
 const STORE = process.env.LEXORA_STORE || path.join(ROOT, 'data', 'store');
 const PORT = Number(process.env.PORT || 3000);
-const API_KEY = process.env.ANTHROPIC_API_KEY || '';
-const API_BASE = (process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com').replace(/\/$/, '');
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
+// Prefer the OpenAI-compatible provider (Groq, etc.) when TUTOR_API_KEY is configured.
+// Keep Anthropic support as a backwards-compatible fallback.
+const TUTOR_KEY = process.env.TUTOR_API_KEY || '';
+const TUTOR_BASE = (process.env.TUTOR_BASE_URL || 'https://api.groq.com/openai/v1').replace(/\/$/, '');
+const TUTOR_MODEL = process.env.TUTOR_MODEL || 'llama-3.3-70b-versatile';
+const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY || '';
+const ANTHROPIC_BASE = (process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com').replace(/\/$/, '');
+const ANTHROPIC_MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
+const PROVIDER = TUTOR_KEY ? 'openai-compatible' : ANTHROPIC_KEY ? 'anthropic' : 'demo';
+const API_KEY = PROVIDER === 'openai-compatible' ? TUTOR_KEY : ANTHROPIC_KEY;
+const MODEL = PROVIDER === 'openai-compatible' ? TUTOR_MODEL : ANTHROPIC_MODEL;
 
 fs.mkdirSync(STORE, { recursive: true });
 
@@ -125,22 +133,30 @@ async function handleTutor(req, res) {
     return res.end(text);
   }
 
-  // Live mode — proxy a streaming request to the Anthropic Messages API.
+  // Live mode — support Groq/OpenAI-compatible chat completions and legacy Anthropic.
   const system = buildSystemPrompt(CONTENT, opts);
+  const openAiCompatible = PROVIDER === 'openai-compatible';
   let upstream;
   try {
-    upstream = await fetch(`${API_BASE}/v1/messages`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': API_KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 900, stream: true, system, messages: clean }),
-      signal: AbortSignal.timeout(60000),
-    });
-  } catch (e) {
+    upstream = await fetch(
+      openAiCompatible ? `${TUTOR_BASE}/chat/completions` : `${ANTHROPIC_BASE}/v1/messages`,
+      {
+        method: 'POST',
+        headers: openAiCompatible
+          ? { 'content-type': 'application/json', authorization: `Bearer ${API_KEY}` }
+          : { 'content-type': 'application/json', 'x-api-key': API_KEY, 'anthropic-version': '2023-06-01' },
+        body: JSON.stringify(openAiCompatible
+          ? { model: MODEL, max_tokens: 900, stream: true, messages: [{ role: 'system', content: system }, ...clean] }
+          : { model: MODEL, max_tokens: 900, stream: true, system, messages: clean }),
+        signal: AbortSignal.timeout(60000),
+      }
+    );
+  } catch {
     return json(res, 502, { error: 'The AI service could not be reached. Please try again.' });
   }
   if (!upstream.ok || !upstream.body) {
     const detail = await upstream.text().catch(() => '');
-    console.error('Anthropic error', upstream.status, detail.slice(0, 300));
+    console.error(`${PROVIDER} error`, upstream.status, detail.slice(0, 300));
     const msg = upstream.status === 401 ? 'The server\'s AI credentials were rejected.' : upstream.status === 429 ? 'The AI service is busy. Try again in a moment.' : 'The AI service returned an error.';
     return json(res, 502, { error: msg });
   }
@@ -156,11 +172,18 @@ async function handleTutor(req, res) {
         buf = buf.slice(idx + 2);
         const dataLine = evt.split('\n').find((l) => l.startsWith('data:'));
         if (!dataLine) continue;
+        const raw = dataLine.slice(5).trim();
+        if (!raw || raw === '[DONE]') continue;
         try {
-          const d = JSON.parse(dataLine.slice(5).trim());
-          if (d.type === 'content_block_delta' && d.delta?.type === 'text_delta') res.write(d.delta.text);
-          if (d.type === 'error') res.write('\n\n[The AI service stopped unexpectedly.]');
-        } catch { /* ignore keep-alives */ }
+          const d = JSON.parse(raw);
+          if (openAiCompatible) {
+            const delta = d.choices?.[0]?.delta?.content;
+            if (typeof delta === 'string') res.write(delta);
+          } else {
+            if (d.type === 'content_block_delta' && d.delta?.type === 'text_delta') res.write(d.delta.text);
+            if (d.type === 'error') res.write('\n\n[The AI service stopped unexpectedly.]');
+          }
+        } catch { /* ignore keep-alives and non-JSON events */ }
       }
     }
   } catch { res.write('\n\n[Connection interrupted.]'); }
@@ -209,5 +232,5 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
   console.log(`Lexora running on http://localhost:${PORT}`);
-  console.log(API_KEY ? `AI tutor: LIVE (${MODEL})` : 'AI tutor: DEMO mode (set ANTHROPIC_API_KEY for the live tutor)');
+  console.log(API_KEY ? `AI tutor: LIVE (${MODEL})` : 'AI tutor: DEMO mode (set TUTOR_API_KEY or ANTHROPIC_API_KEY for the live tutor)');
 });
