@@ -1,0 +1,4332 @@
+[
+ {
+  "id": "gr-001",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q1, p.1",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "accustomed to + -ing",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I am accustomed to ______ quickly.",
+  "options": [
+   {
+    "key": "A",
+    "text": "eat"
+   },
+   {
+    "key": "B",
+    "text": "eating"
+   },
+   {
+    "key": "C",
+    "text": "ate"
+   },
+   {
+    "key": "D",
+    "text": "eaten"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Accustomed to' ends in the preposition 'to', so the verb that follows must be a gerund: 'eating'.",
+   "wrong": {
+    "A": "'eat' is the base form; after the preposition 'to' in 'accustomed to' it cannot be a bare verb.",
+    "C": "'ate' is a past-tense form and cannot follow a preposition.",
+    "D": "'eaten' is a past participle; it would make a passive/perfect meaning that the sentence does not have."
+   },
+   "concept": "Be/get accustomed to + noun or -ing (the 'to' is a preposition, not part of an infinitive).",
+   "tip": "If 'to' can be followed by a noun ('accustomed to the food'), then use -ing.",
+   "ar": "بعد accustomed to نستخدم الفعل + ing لأن to هنا حرف جر."
+  },
+  "tags": [
+   "accustomed to",
+   "gerund"
+  ]
+ },
+ {
+  "id": "gr-002",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q2, p.1",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "preposition + -ing",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "To improve their health, fat people must cut down on ______ fat food.",
+  "options": [
+   {
+    "key": "A",
+    "text": "eat"
+   },
+   {
+    "key": "B",
+    "text": "to eat"
+   },
+   {
+    "key": "C",
+    "text": "eating"
+   },
+   {
+    "key": "D",
+    "text": "eaten"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "PDF wording: 'fat food' is probably a slip for 'fatty food' (or 'fat'). Does not affect the key.",
+  "explanation": {
+   "correct": "'Cut down on' ends with the preposition 'on', so the following verb takes -ing: 'eating'.",
+   "wrong": {
+    "A": "'eat' is the base form; a preposition ('on') cannot be followed by a bare verb.",
+    "B": "'to eat' puts an infinitive right after 'on', giving two function words in a row ('on to eat') that the sentence does not allow.",
+    "D": "'eaten' is a past participle and would need a passive meaning ('eaten fat food'), which is not intended."
+   },
+   "concept": "A verb that follows a preposition must be a gerund (-ing form).",
+   "tip": "Look at the word just before the blank: if it is a preposition, choose -ing.",
+   "ar": "بعد حرف الجر (on) نستخدم الفعل + ing."
+  },
+  "tags": [
+   "cut down on",
+   "gerund"
+  ]
+ },
+ {
+  "id": "gr-003",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q3, p.1",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "prefer -ing to -ing",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I’d prefer staying home ______ going to the zoo.",
+  "options": [
+   {
+    "key": "A",
+    "text": "rather than"
+   },
+   {
+    "key": "B",
+    "text": "to"
+   },
+   {
+    "key": "C",
+    "text": "than"
+   },
+   {
+    "key": "D",
+    "text": "from"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'rather than' is also defensible in everyday English (I'd prefer staying home rather than going...). Key B follows the textbook pattern 'prefer -ing to -ing'.",
+  "explanation": {
+   "correct": "The stem pairs two -ing forms ('staying' ... 'going'), and the pattern 'prefer + -ing + to + -ing' uses 'to' as the link.",
+   "wrong": {
+    "A": "'rather than' is common in real use after 'prefer', but the standard textbook pattern for 'prefer + -ing' is '-ing to -ing'; with 'rather than' the verbs would normally be bare or to-infinitives ('I'd prefer to stay home rather than go').",
+    "C": "'than' cannot follow 'prefer'; 'prefer ... than' is non-standard (it is used after comparatives and 'rather').",
+    "D": "'from' is never used to compare preferences; it appears in 'different from' or 'prevent ... from'."
+   },
+   "concept": "Prefer + -ing + to + -ing is the fixed pattern for comparing two activities.",
+   "tip": "Prefer X to Y; would rather X than Y. Match the verb forms to the connector.",
+   "ar": "prefer + ing + to + ing للمقارنة بين نشاطين."
+  },
+  "tags": [
+   "prefer",
+   "to",
+   "gerund"
+  ]
+ },
+ {
+  "id": "gr-004",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q4, p.1",
+  "category": "Grammar: Tenses",
+  "subcategory": "since vs for",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "He has been waiting here ______ 7 o’clock.",
+  "options": [
+   {
+    "key": "A",
+    "text": "for"
+   },
+   {
+    "key": "B",
+    "text": "since"
+   },
+   {
+    "key": "C",
+    "text": "during"
+   },
+   {
+    "key": "D",
+    "text": "until"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "Stem in the PDF shows '.......' for the blank; normalised to a standard blank.",
+  "explanation": {
+   "correct": "'Since' marks the starting point (7 o'clock) of an action that is still going on, matching 'has been waiting'.",
+   "wrong": {
+    "A": "'for' needs a length of time ('for two hours'), but '7 o'clock' is a point in time.",
+    "C": "'during' needs a noun for a period or event ('during the lesson'), not a clock time.",
+    "D": "'until' gives the end point; 'has been waiting ... until 7 o'clock' does not express when the waiting started."
+   },
+   "concept": "Present perfect (continuous) uses 'since' + point in time and 'for' + length of time.",
+   "tip": "Is it a moment (7 o'clock, 1985, Monday)? since. Is it a duration (3 years)? for.",
+   "ar": "since مع نقطة زمنية، و for مع مدة زمنية."
+  },
+  "tags": [
+   "since",
+   "present perfect continuous"
+  ]
+ },
+ {
+  "id": "gr-005",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q5, p.1",
+  "category": "Grammar: Tenses",
+  "subcategory": "for vs since",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "They have lived in this city ______ three years.",
+  "options": [
+   {
+    "key": "A",
+    "text": "since"
+   },
+   {
+    "key": "B",
+    "text": "during"
+   },
+   {
+    "key": "C",
+    "text": "while"
+   },
+   {
+    "key": "D",
+    "text": "for"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Three years' is a length of time, which takes 'for' with the present perfect 'have lived'.",
+   "wrong": {
+    "A": "'since' needs a starting point ('since 2020'), not a measured length like 'three years'.",
+    "B": "'during' goes with a named period or event ('during the war'), not with a number of years.",
+    "C": "'while' is a conjunction that must be followed by a clause ('while they were...'), not by 'three years'."
+   },
+   "concept": "'For' + duration, 'since' + starting point.",
+   "tip": "A number + time unit (three years, ten minutes) means for.",
+   "ar": "for مع المدة (three years)."
+  },
+  "tags": [
+   "for",
+   "present perfect"
+  ]
+ },
+ {
+  "id": "gr-006",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q6, p.1",
+  "category": "Grammar: Modals",
+  "subcategory": "had better",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "We are almost out of gas; you ______ stop at the next gas station.",
+  "options": [
+   {
+    "key": "A",
+    "text": "should"
+   },
+   {
+    "key": "B",
+    "text": "ought to"
+   },
+   {
+    "key": "C",
+    "text": "had better"
+   },
+   {
+    "key": "D",
+    "text": "might"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'should' and B 'ought to' are also defensible advice modals; C is keyed because the situation (almost out of gas) is urgent and A/B are synonyms.",
+  "explanation": {
+   "correct": "'Had better' expresses strong, urgent advice with a warning of a bad result, which fits 'almost out of gas'.",
+   "wrong": {
+    "A": "'should' gives mild advice and means the same as 'ought to', so it cannot be the single best choice among the options.",
+    "B": "'ought to' is equal in meaning to 'should'; it lacks the urgency that 'almost out of gas' calls for.",
+    "D": "'might' only expresses a weak possibility ('you might stop'), not advice."
+   },
+   "concept": "Should / ought to = advice; had better = urgent advice or warning.",
+   "tip": "When two options are synonyms (should / ought to), look for the third one with a different strength.",
+   "ar": "had better للنصيحة القوية أو التحذير."
+  },
+  "tags": [
+   "had better",
+   "advice"
+  ]
+ },
+ {
+  "id": "gr-007",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q7, p.1",
+  "category": "Grammar: Conditionals & Wishes",
+  "subcategory": "would you mind if + past",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Would you mind if I ______ the door?",
+  "options": [
+   {
+    "key": "A",
+    "text": "close"
+   },
+   {
+    "key": "B",
+    "text": "closing"
+   },
+   {
+    "key": "C",
+    "text": "closed"
+   },
+   {
+    "key": "D",
+    "text": "to close"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After 'Would you mind if I ...', the polite request uses a past-tense verb: 'closed'.",
+   "wrong": {
+    "A": "'close' is the present form; it is heard informally, but the standard pattern after 'would you mind if' is the past tense.",
+    "B": "'closing' is a gerund and cannot be the verb after the subject 'I' ('if I closing').",
+    "D": "'to close' is an infinitive and cannot serve as a finite verb after 'I'."
+   },
+   "concept": "Would you mind if I + past simple (polite request).  Would you mind + -ing (asking the other person to do something).",
+   "tip": "'If I' (subject) + past tense; 'Would you mind + -ing' has no 'if'.",
+   "ar": "Would you mind if I + ماضي بسيط للطلب المؤدب."
+  },
+  "tags": [
+   "would you mind",
+   "polite request"
+  ]
+ },
+ {
+  "id": "gr-008",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q8, p.2",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "causative: let/get/help",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I ______ my brother carry my bag.",
+  "options": [
+   {
+    "key": "A",
+    "text": "got"
+   },
+   {
+    "key": "B",
+    "text": "helped"
+   },
+   {
+    "key": "C",
+    "text": "let"
+   },
+   {
+    "key": "D",
+    "text": "wanted"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'helped' also gives a grammatical sentence ('I helped my brother carry my bag'). Keyed C 'let' as the verb that takes a bare infinitive without changing 'who carries'; the PDF gives no context to decide.",
+  "explanation": {
+   "correct": "'Let' is followed by an object and a bare infinitive: 'let my brother carry'.",
+   "wrong": {
+    "A": "'got' needs 'to' before the verb ('got my brother to carry'); 'got my brother carry' is ungrammatical.",
+    "B": "'helped my brother carry my bag' is also grammatical (help takes bare or to-infinitive), which is why this item is ambiguous; it changes the meaning to 'assisted him in carrying'.",
+    "D": "'wanted' needs 'to' ('wanted my brother to carry'), so 'wanted my brother carry' is wrong."
+   },
+   "concept": "Let/make + object + bare infinitive; get + object + to-infinitive; help + object + bare or to-infinitive.",
+   "tip": "With causatives, check whether the verb takes 'to'; remember 'help' allows both.",
+   "ar": "let + مفعول + فعل مجرد؛ get + مفعول + to + فعل."
+  },
+  "tags": [
+   "let",
+   "causative"
+  ]
+ },
+ {
+  "id": "gr-009",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q9, p.2",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "help + infinitive",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "My brother helped me ______ my bag.",
+  "options": [
+   {
+    "key": "A",
+    "text": "carry"
+   },
+   {
+    "key": "B",
+    "text": "to carry"
+   },
+   {
+    "key": "C",
+    "text": "carrying"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Help' can be followed by a bare infinitive or a to-infinitive, so both 'carry' (A) and 'to carry' (B) are correct.",
+   "wrong": {
+    "A": "'carry' is correct (bare infinitive after 'help'), but B is also correct, so A alone is incomplete.",
+    "B": "'to carry' is correct too, but A is also correct, so B alone is incomplete.",
+    "C": "'carrying' is a gerund; 'helped me carrying' is not used (help + object + infinitive)."
+   },
+   "concept": "help + object + (to) + base verb.",
+   "tip": "If two options are both right and 'both A and B' exists, pick it.",
+   "ar": "بعد help يمكن استخدام الفعل مع to أو بدونها."
+  },
+  "tags": [
+   "help",
+   "infinitive"
+  ]
+ },
+ {
+  "id": "gr-010",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q10, p.2",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "get someone to do",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I got my friend ______ me home.",
+  "options": [
+   {
+    "key": "A",
+    "text": "drive"
+   },
+   {
+    "key": "B",
+    "text": "to drive"
+   },
+   {
+    "key": "C",
+    "text": "driving"
+   },
+   {
+    "key": "D",
+    "text": "driven"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get + person + to-infinitive' means persuade someone to do something: 'got my friend to drive me home'.",
+   "wrong": {
+    "A": "'drive' is a bare infinitive; 'get' needs 'to' before the verb when the object is a person.",
+    "C": "'driving' ('got my friend driving me') suggests getting something started and running, not asking a person to give a lift.",
+    "D": "'driven' is a past participle used for things done to the object ('got the car driven'), not for a person doing the action."
+   },
+   "concept": "get + person + to + verb (active); get + thing + past participle (passive).",
+   "tip": "Person object + action by that person -> to-infinitive.",
+   "ar": "get + شخص + to + فعل."
+  },
+  "tags": [
+   "get",
+   "causative"
+  ]
+ },
+ {
+  "id": "gr-011",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q11, p.2",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "compound adjective",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "It was a difficult ______ test.",
+  "options": [
+   {
+    "key": "A",
+    "text": "two hour"
+   },
+   {
+    "key": "B",
+    "text": "two-hours"
+   },
+   {
+    "key": "C",
+    "text": "two-hour"
+   },
+   {
+    "key": "D",
+    "text": "two hours"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A compound adjective before a noun stays singular and is hyphenated: 'a two-hour test'.",
+   "wrong": {
+    "A": "'two hour' lacks the hyphen that joins the two words into one adjective.",
+    "B": "'two-hours' hyphenates but keeps a plural noun, which is wrong inside a compound adjective.",
+    "D": "'two hours' is a plural noun phrase ('The test took two hours') and cannot directly modify 'test'."
+   },
+   "concept": "Number + singular noun joined with a hyphen forms an adjective before a noun (a ten-minute break).",
+   "tip": "In a hyphenated measure phrase, never add -s to the unit.",
+   "ar": "العدد + اسم مفرد بشرطة = صفة (a two-hour test)."
+  },
+  "tags": [
+   "compound adjective",
+   "hyphen"
+  ]
+ },
+ {
+  "id": "gr-012",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q12, p.2",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "uncountable nouns",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The lawyer gave the client some professional ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "advice"
+   },
+   {
+    "key": "B",
+    "text": "advise"
+   },
+   {
+    "key": "C",
+    "text": "advises"
+   },
+   {
+    "key": "D",
+    "text": "advising"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Advice' is the uncountable noun that fits after 'some professional'.",
+   "wrong": {
+    "B": "'advise' is the verb, not a noun, so it cannot follow 'professional'.",
+    "C": "'advises' is a third-person verb form and cannot be the object.",
+    "D": "'advising' is a gerund; it does not mean 'a piece of advice' after 'some professional'."
+   },
+   "concept": "Advice (noun, uncountable) vs advise (verb).",
+   "tip": "Noun slot after an adjective: choose the -ice noun (advice), not the -ise verb.",
+   "ar": "advice اسم غير معدود وadvise فعل."
+  },
+  "tags": [
+   "advice",
+   "noun vs verb"
+  ]
+ },
+ {
+  "id": "gr-013",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q13, p.2",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "lay vs lie",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "She ______ the book on the table yesterday.",
+  "options": [
+   {
+    "key": "A",
+    "text": "lay"
+   },
+   {
+    "key": "B",
+    "text": "lied"
+   },
+   {
+    "key": "C",
+    "text": "laid"
+   },
+   {
+    "key": "D",
+    "text": "lying"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Laid' is the past of 'lay' (put something down), which needs an object: 'the book'.",
+   "wrong": {
+    "A": "'lay' is the past of 'lie' (recline), which cannot take the object 'the book'.",
+    "B": "'lied' is the past of 'lie' meaning tell an untruth, which makes no sense here.",
+    "D": "'lying' is a participle with no auxiliary and does not fit 'yesterday' past simple."
+   },
+   "concept": "lay-laid-laid (put) takes an object; lie-lay-lain (recline) does not; lie-lied-lied (not tell the truth).",
+   "tip": "Is there an object (the book)? Then it is lay/laid.",
+   "ar": "lay/laid تتطلب مفعولاً؛ lie/lay لا تتطلب."
+  },
+  "tags": [
+   "lay",
+   "lie",
+   "irregular verbs"
+  ]
+ },
+ {
+  "id": "gr-014",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q14, p.2",
+  "category": "Grammar: Conjunctions & Connectors",
+  "subcategory": "contrast connectors",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "She didn’t study, ______ she passed the exam.",
+  "options": [
+   {
+    "key": "A",
+    "text": "but"
+   },
+   {
+    "key": "B",
+    "text": "yet"
+   },
+   {
+    "key": "C",
+    "text": "so"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "Both 'but' and 'yet' show contrast between 'didn't study' and 'passed', so D (both A and B) is complete.",
+   "wrong": {
+    "A": "'but' is correct, but 'yet' also works, so A alone is incomplete.",
+    "B": "'yet' is correct, but 'but' also works, so B alone is incomplete.",
+    "C": "'so' shows result; 'didn't study, so she passed' makes the pass a consequence of not studying, which is illogical."
+   },
+   "concept": "But / yet / however introduce contrast; so introduces a result.",
+   "tip": "Ask: is the second part a result or a contrast?",
+   "ar": "but و yet للتناقض؛ so للنتيجة."
+  },
+  "tags": [
+   "but",
+   "yet",
+   "so"
+  ]
+ },
+ {
+  "id": "gr-015",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q15, p.2",
+  "category": "Grammar: Conditionals & Wishes",
+  "subcategory": "third conditional",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "If I ______ had money, I would have bought a car.",
+  "options": [
+   {
+    "key": "A",
+    "text": "have"
+   },
+   {
+    "key": "B",
+    "text": "had"
+   },
+   {
+    "key": "C",
+    "text": "had had"
+   },
+   {
+    "key": "D",
+    "text": "would have"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem seems broken: it already contains 'had' after the blank. Probably the original was 'If I ____ money' (key C 'had had'). With the stem as printed only B yields a grammatical sentence, so B is keyed; check against the source.",
+  "explanation": {
+   "correct": "As the stem is printed ('If I ____ had money'), the blank must be 'had': 'If I had had money' is the correct past-perfect if-clause.",
+   "wrong": {
+    "A": "'have' gives 'If I have had money', a present perfect that does not match 'would have bought'.",
+    "C": "'had had' would give 'If I had had had money' with the printed word 'had'; it is the right form only if the stem's word 'had' is not there.",
+    "D": "'would have' gives 'If I would have had money', and 'would' is not used in the if-clause of a standard conditional."
+   },
+   "concept": "Third conditional: If + past perfect, would have + past participle.",
+   "tip": "Count the verbs: the if-clause needs 'had + participle' exactly once.",
+   "ar": "الشرط الثالث: If + had + p.p.، would have + p.p."
+  },
+  "tags": [
+   "third conditional"
+  ]
+ },
+ {
+  "id": "gr-016",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q16, p.3",
+  "category": "Grammar: Conditionals & Wishes",
+  "subcategory": "wish + past",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I wish I ______ swim.",
+  "options": [
+   {
+    "key": "A",
+    "text": "can"
+   },
+   {
+    "key": "B",
+    "text": "could"
+   },
+   {
+    "key": "C",
+    "text": "will"
+   },
+   {
+    "key": "D",
+    "text": "would"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Wish' about a present unreal situation takes the past form: 'could swim'.",
+   "wrong": {
+    "A": "'can' stays in the present; after 'wish' the verb is backshifted.",
+    "C": "'will' does not follow 'wish' about the speaker's own ability.",
+    "D": "'would' is for annoyance about someone else's behaviour ('I wish he would stop'), not for one's own ability."
+   },
+   "concept": "I wish + past simple (present regret); I wish + past perfect (past regret); I wish + would (annoyance).",
+   "tip": "Own ability + wish -> could.",
+   "ar": "wish + ماضي للتمني في الحاضر."
+  },
+  "tags": [
+   "wish",
+   "could"
+  ]
+ },
+ {
+  "id": "gr-017",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q17, p.3",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "adverb position",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Which is the correct placement for the adverb?",
+  "options": [
+   {
+    "key": "A",
+    "text": "She always is late."
+   },
+   {
+    "key": "B",
+    "text": "She is late always."
+   },
+   {
+    "key": "C",
+    "text": "She is always late."
+   },
+   {
+    "key": "D",
+    "text": "Always she is late."
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A frequency adverb such as 'always' goes after the verb 'be': 'She is always late'.",
+   "wrong": {
+    "A": "'She always is late' puts 'always' before 'is'; with 'be' the adverb follows it.",
+    "B": "'late always' puts the adverb at the end of the sentence, which is not the normal position for frequency adverbs.",
+    "D": "'Always she is late' is an unnatural inversion and not standard word order."
+   },
+   "concept": "Frequency adverbs go before main verbs but after the verb 'be'.",
+   "tip": "She is always / She always works.",
+   "ar": "ظرف التكرار بعد be وقبل الفعل الرئيسي."
+  },
+  "tags": [
+   "always",
+   "adverb position"
+  ]
+ },
+ {
+  "id": "gr-018",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q18, p.3",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "adjective vs adverb",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Zena is a ______ writer.",
+  "options": [
+   {
+    "key": "A",
+    "text": "good"
+   },
+   {
+    "key": "B",
+    "text": "well"
+   },
+   {
+    "key": "C",
+    "text": "better"
+   },
+   {
+    "key": "D",
+    "text": "best"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Writer' is a noun, so the adjective 'good' is needed: 'a good writer'.",
+   "wrong": {
+    "B": "'well' is an adverb and cannot modify the noun 'writer'.",
+    "C": "'better' is a comparative and needs 'than' or a comparison context.",
+    "D": "'best' is a superlative and would need 'the' ('the best writer')."
+   },
+   "concept": "Adjectives modify nouns (good writer); adverbs modify verbs (writes well).",
+   "tip": "Noun after the blank -> adjective.",
+   "ar": "good صفة لتصف الاسم، well ظرف."
+  },
+  "tags": [
+   "good",
+   "well"
+  ]
+ },
+ {
+  "id": "gr-019",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q19, p.3",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "frequency adverbs",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "If a task is done 75–95% of the time, we say it is ______ done.",
+  "options": [
+   {
+    "key": "A",
+    "text": "always"
+   },
+   {
+    "key": "B",
+    "text": "usually"
+   },
+   {
+    "key": "C",
+    "text": "often"
+   },
+   {
+    "key": "D",
+    "text": "sometimes"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "The 75-95% range covers both 'usually' (~90%) and 'often' (~75%); it depends on which frequency chart the author used. Keyed B 'usually'.",
+  "explanation": {
+   "correct": "On the usual scale, 'usually' is about 90%, which sits inside the 75-95% range.",
+   "wrong": {
+    "A": "'always' is 100% of the time, higher than the range.",
+    "C": "'often' is about 75% on many scales (some charts place it lower), so it sits at the bottom edge of the range and overlaps with B.",
+    "D": "'sometimes' is about 25-50%, far below 75%."
+   },
+   "concept": "Frequency scale: always 100, usually ~90, often ~75, sometimes ~50, seldom ~10, never 0.",
+   "tip": "Check where the percentage falls on the standard scale; remember that charts differ.",
+   "ar": "ترتيب التكرار: always ثم usually ثم often ثم sometimes."
+  },
+  "tags": [
+   "frequency",
+   "percentages"
+  ]
+ },
+ {
+  "id": "gr-020",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q20, p.3",
+  "category": "Grammar: Conjunctions & Connectors",
+  "subcategory": "as soon as",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I will call you just ______ I get home.",
+  "options": [
+   {
+    "key": "A",
+    "text": "once"
+   },
+   {
+    "key": "B",
+    "text": "as long as"
+   },
+   {
+    "key": "C",
+    "text": "as soon as"
+   },
+   {
+    "key": "D",
+    "text": "so long as"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'As soon as' means immediately when, so 'just as soon as I get home' fits the plan to call right then.",
+   "wrong": {
+    "A": "'once' can mean 'as soon as' alone, but 'just once' would mean 'one time only', so it does not fit after 'just'.",
+    "B": "'as long as' means 'provided that' or 'for the whole period', not 'at the moment when'.",
+    "D": "'so long as' also means 'provided that', which does not suit a plan to call at the moment of arriving."
+   },
+   "concept": "Time conjunctions: as soon as / when / once. Condition: as long as / so long as.",
+   "tip": "'Just as soon as' is a set phrase for immediate timing.",
+   "ar": "as soon as = بمجرد أن."
+  },
+  "tags": [
+   "as soon as",
+   "time clause"
+  ]
+ },
+ {
+  "id": "gr-021",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q21, p.3",
+  "category": "Grammar: Conjunctions & Connectors",
+  "subcategory": "as long as",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I will not talk to him ______ I live.",
+  "options": [
+   {
+    "key": "A",
+    "text": "as long as"
+   },
+   {
+    "key": "B",
+    "text": "into"
+   },
+   {
+    "key": "C",
+    "text": "onto"
+   },
+   {
+    "key": "D",
+    "text": "during"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'As long as I live' means 'for the whole of my life', followed by a clause.",
+   "wrong": {
+    "B": "'into' is a preposition and cannot introduce the clause 'I live'.",
+    "C": "'onto' is also a preposition and cannot introduce a clause.",
+    "D": "'during' is a preposition that needs a noun ('during my life'), not the clause 'I live'."
+   },
+   "concept": "A conjunction (as long as) introduces a clause; a preposition (during) needs a noun.",
+   "tip": "After the blank is a subject + verb, so choose a conjunction.",
+   "ar": "as long as = طالما، تتبعها جملة."
+  },
+  "tags": [
+   "as long as"
+  ]
+ },
+ {
+  "id": "gr-022",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q22, p.3",
+  "category": "Grammar: Prepositions",
+  "subcategory": "into vs onto",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Sara poured the tea ______ the cup.",
+  "options": [
+   {
+    "key": "A",
+    "text": "onto"
+   },
+   {
+    "key": "B",
+    "text": "into"
+   },
+   {
+    "key": "C",
+    "text": "in"
+   },
+   {
+    "key": "D",
+    "text": "to"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "C 'in' is also heard in informal English ('poured the tea in the cup'); keyed B 'into' as the standard preposition of movement.",
+  "explanation": {
+   "correct": "'Into' shows movement to the inside of the cup: poured the tea into the cup.",
+   "wrong": {
+    "A": "'onto' means movement to the surface of something, like pouring onto the table, not into a container.",
+    "C": "'in' states location; people do say 'poured in the cup' casually, but 'into' is the standard word for movement.",
+    "D": "'to' alone does not show direction into a container ('poured to the cup' is wrong)."
+   },
+   "concept": "Into = movement from outside to inside; onto = movement to a surface.",
+   "tip": "Liquid + container -> into.",
+   "ar": "into للحركة إلى داخل شيء."
+  },
+  "tags": [
+   "into",
+   "onto"
+  ]
+ },
+ {
+  "id": "gr-023",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q23, p.4",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "each + singular verb",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Each of the students ______ a book.",
+  "options": [
+   {
+    "key": "A",
+    "text": "have"
+   },
+   {
+    "key": "B",
+    "text": "has"
+   },
+   {
+    "key": "C",
+    "text": "having"
+   },
+   {
+    "key": "D",
+    "text": "are having"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Each' is singular, so the verb is 'has'.",
+   "wrong": {
+    "A": "'have' is plural, but the subject 'each' is singular despite 'of the students'.",
+    "C": "'having' has no auxiliary and cannot be the main verb.",
+    "D": "'are having' is plural and progressive; ownership uses the simple 'has'."
+   },
+   "concept": "Each (of) + plural noun + singular verb.",
+   "tip": "Cross out the 'of ...' phrase: 'Each ... has'.",
+   "ar": "each + مفرد: has."
+  },
+  "tags": [
+   "each",
+   "agreement"
+  ]
+ },
+ {
+  "id": "gr-024",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q24, p.4",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "collective nouns",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The audience ______ laughing at the comedian.",
+  "options": [
+   {
+    "key": "A",
+    "text": "is"
+   },
+   {
+    "key": "B",
+    "text": "are"
+   },
+   {
+    "key": "C",
+    "text": "was"
+   },
+   {
+    "key": "D",
+    "text": "has"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'are' is correct in British English (audience as individuals) and C 'was' fits a past reading. Keyed A 'is' (group as one unit, present).",
+  "explanation": {
+   "correct": "'Audience' as a single group takes a singular verb: 'is laughing'.",
+   "wrong": {
+    "B": "'are' treats the audience as individual people; accepted in British English, so it is also defensible.",
+    "C": "'was' is past tense; the stem gives no past time, but 'was laughing' would be fine only if told otherwise.",
+    "D": "'has' cannot be followed by 'laughing' as an auxiliary here ('has laughing' is ungrammatical)."
+   },
+   "concept": "Collective nouns (audience, team, family) take a singular verb in American English and either in British English.",
+   "tip": "In American-style tests choose singular for a group acting as one.",
+   "ar": "الاسم الجماعي يأخذ فعلاً مفرداً في الأمريكية."
+  },
+  "tags": [
+   "audience",
+   "collective noun"
+  ]
+ },
+ {
+  "id": "gr-025",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q25, p.4",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "irregular plural",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The hunter saw five ______ in the woods.",
+  "options": [
+   {
+    "key": "A",
+    "text": "deers"
+   },
+   {
+    "key": "B",
+    "text": "deeres"
+   },
+   {
+    "key": "C",
+    "text": "deer"
+   },
+   {
+    "key": "D",
+    "text": "deer's"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Deer' has the same form in singular and plural.",
+   "wrong": {
+    "A": "'deers' applies the regular -s plural; 'deer' is an unchanged plural.",
+    "B": "'deeres' is not a word.",
+    "D": "'deer's' is a possessive (belonging to the deer), not a plural."
+   },
+   "concept": "Some animal nouns (deer, sheep, fish) keep the same form in the plural.",
+   "tip": "Memorise: deer, sheep, fish, moose, series.",
+   "ar": "deer جمعها deer أيضاً."
+  },
+  "tags": [
+   "deer",
+   "plural"
+  ]
+ },
+ {
+  "id": "gr-026",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q26, p.4",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "the number of",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The number of students in the classroom ______ ten.",
+  "options": [
+   {
+    "key": "A",
+    "text": "is"
+   },
+   {
+    "key": "B",
+    "text": "are"
+   },
+   {
+    "key": "C",
+    "text": "were"
+   },
+   {
+    "key": "D",
+    "text": "be"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'The number of ...' takes a singular verb because the head noun is 'number': 'is ten'.",
+   "wrong": {
+    "B": "'are' agrees with 'students', but the subject is 'the number'.",
+    "C": "'were' is plural and past; no past time given.",
+    "D": "'be' cannot be a finite verb after a singular subject here."
+   },
+   "concept": "The number of + plural noun + singular verb; a number of + plural noun + plural verb.",
+   "tip": "'The number' is one fact -> singular.",
+   "ar": "the number of تأخذ فعلاً مفرداً."
+  },
+  "tags": [
+   "the number of",
+   "agreement"
+  ]
+ },
+ {
+  "id": "gr-027",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q27, p.4",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "uncountable nouns",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The teacher gave the students some ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "homeworks"
+   },
+   {
+    "key": "B",
+    "text": "advices"
+   },
+   {
+    "key": "C",
+    "text": "information"
+   },
+   {
+    "key": "D",
+    "text": "jewelries"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Information' is uncountable, so it works with 'some'.",
+   "wrong": {
+    "A": "'homeworks' is wrong because 'homework' has no plural.",
+    "B": "'advices' is wrong because 'advice' is uncountable.",
+    "D": "'jewelries' is wrong because 'jewelry' is uncountable in standard English."
+   },
+   "concept": "Uncountable: information, advice, homework, furniture, jewelry.",
+   "tip": "If it cannot take -s or 'a', do not add -s.",
+   "ar": "information لا تجمع."
+  },
+  "tags": [
+   "information",
+   "uncountable"
+  ]
+ },
+ {
+  "id": "gr-028",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q28, p.4",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "start + -ing / to",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "It started ______ heavily.",
+  "options": [
+   {
+    "key": "A",
+    "text": "rain"
+   },
+   {
+    "key": "B",
+    "text": "raining"
+   },
+   {
+    "key": "C",
+    "text": "to rain"
+   },
+   {
+    "key": "D",
+    "text": "both B and C"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Start' is followed by either an -ing or a to-infinitive, so both B 'raining' and C 'to rain' are correct.",
+   "wrong": {
+    "A": "'rain' is a bare infinitive; 'started rain heavily' is ungrammatical.",
+    "B": "'raining' is correct, but C is also correct, so B alone is incomplete.",
+    "C": "'to rain' is correct, but B is also correct, so C alone is incomplete."
+   },
+   "concept": "Begin / start / continue + -ing or to-infinitive, with almost no change in meaning.",
+   "tip": "If two forms are both right and 'both' is listed, pick it.",
+   "ar": "start يأتي مع ing أو to."
+  },
+  "tags": [
+   "point-10",
+   "start",
+   "rain"
+  ]
+ },
+ {
+  "id": "gr-029",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q29, p.4",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "used to / be used to",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Sara ______ living in cold places.",
+  "options": [
+   {
+    "key": "A",
+    "text": "used to"
+   },
+   {
+    "key": "B",
+    "text": "is used to"
+   },
+   {
+    "key": "C",
+    "text": "used"
+   },
+   {
+    "key": "D",
+    "text": "use to"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Is used to' + -ing means 'is accustomed to', matching 'living'.",
+   "wrong": {
+    "A": "'used to' + living cannot be followed by -ing in this sense; 'used to' expects the base verb ('used to live').",
+    "C": "'used' alone with 'living' is not a valid structure.",
+    "D": "'use to' lacks the -d and is only used with 'did' ('did you use to...?')."
+   },
+   "concept": "be used to + -ing = be accustomed; used to + base verb = past habit.",
+   "tip": "-ing after 'used to' means be used to.",
+   "ar": "be used to + ing = معتاد على."
+  },
+  "tags": [
+   "point-10",
+   "used to"
+  ]
+ },
+ {
+  "id": "gr-030",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q30, p.5",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "so does / neither does",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Sara likes milk, and ______ Ali.",
+  "options": [
+   {
+    "key": "A",
+    "text": "neither does"
+   },
+   {
+    "key": "B",
+    "text": "so does"
+   },
+   {
+    "key": "C",
+    "text": "Ali does too"
+   },
+   {
+    "key": "D",
+    "text": "both B and C"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Option C 'Ali does too' repeats the subject already printed after the blank, so it does not fit as printed; the original may have had 'and ____.'",
+  "explanation": {
+   "correct": "'So does Ali' shows agreement with an affirmative sentence; 'Sara likes milk, and so does Ali.'",
+   "wrong": {
+    "A": "'neither does' agrees with negative statements, but 'Sara likes milk' is positive.",
+    "C": "'Ali does too' is a valid agreement phrase on its own, but in the stem 'and ____ Ali' it creates 'and Ali does too Ali'; the blank is already followed by 'Ali'.",
+    "D": "'both B and C' is wrong because C does not work in the stem."
+   },
+   "concept": "Agreement: so + auxiliary + subject (affirmative), neither/nor + auxiliary + subject (negative).",
+   "tip": "Check the word order after the blank: 'so + does + Ali'.",
+   "ar": "so + مساعد + فاعل للتوافق."
+  },
+  "tags": [
+   "point-10",
+   "so does"
+  ]
+ },
+ {
+  "id": "gr-031",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q31, p.5",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "worth + amount",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "This watch is ______ $50.",
+  "options": [
+   {
+    "key": "A",
+    "text": "worths"
+   },
+   {
+    "key": "B",
+    "text": "worth"
+   },
+   {
+    "key": "C",
+    "text": "worthing"
+   },
+   {
+    "key": "D",
+    "text": "worthed"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Worth' (adjective-like) is followed by an amount: 'is worth $50'.",
+   "wrong": {
+    "A": "'worths' does not exist; 'worth' has no plural -s here.",
+    "C": "'worthing' is not a word.",
+    "D": "'worthed' is not a word."
+   },
+   "concept": "be worth + amount / -ing.",
+   "tip": "worth never takes -s or -ed.",
+   "ar": "is worth + مبلغ."
+  },
+  "tags": [
+   "point-11",
+   "worth"
+  ]
+ },
+ {
+  "id": "gr-032",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q32, p.5",
+  "category": "Grammar: Tenses",
+  "subcategory": "reported speech",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Ali asked me ______ I had been working here.",
+  "options": [
+   {
+    "key": "A",
+    "text": "that"
+   },
+   {
+    "key": "B",
+    "text": "what"
+   },
+   {
+    "key": "C",
+    "text": "if"
+   },
+   {
+    "key": "D",
+    "text": "how"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A yes/no question in reported speech takes 'if' (or 'whether'): 'asked me if I had been working here'.",
+   "wrong": {
+    "A": "'that' introduces reported statements, not questions.",
+    "B": "'what' needs a missing object in the clause; 'what I had been working here' has none.",
+    "D": "'how' is grammatical but would ask about manner ('how I had been working'), which does not fit the intended yes/no question."
+   },
+   "concept": "Reported yes/no questions use if/whether + statement word order with backshift.",
+   "tip": "Reporting a yes/no question -> if/whether.",
+   "ar": "الأسئلة بنعم/لا في الكلام المنقول تأخذ if."
+  },
+  "tags": [
+   "point-11",
+   "reported speech"
+  ]
+ },
+ {
+  "id": "gr-033",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q33, p.5",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "articles",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Ali wishes to become ______ expert pilot.",
+  "options": [
+   {
+    "key": "A",
+    "text": "a"
+   },
+   {
+    "key": "B",
+    "text": "an"
+   },
+   {
+    "key": "C",
+    "text": "the"
+   },
+   {
+    "key": "D",
+    "text": "(no article)"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Expert' starts with a vowel sound, so 'an' is correct.",
+   "wrong": {
+    "A": "'a' is used before consonant sounds.",
+    "C": "'the' makes the noun definite, but a general profession is meant.",
+    "D": "A singular countable noun needs an article."
+   },
+   "concept": "a before consonant sounds, an before vowel sounds.",
+   "tip": "Listen to the sound, not the letter.",
+   "ar": "an قبل صوت متحرك."
+  },
+  "tags": [
+   "point-11",
+   "article"
+  ]
+ },
+ {
+  "id": "gr-034",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q34, p.5",
+  "category": "Grammar: Prepositions",
+  "subcategory": "transport",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "We went to London ______ plane.",
+  "options": [
+   {
+    "key": "A",
+    "text": "on a"
+   },
+   {
+    "key": "B",
+    "text": "by"
+   },
+   {
+    "key": "C",
+    "text": "with"
+   },
+   {
+    "key": "D",
+    "text": "in"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'on a plane' is also grammatical ('We went to London on a plane'); keyed B for the fixed 'by plane' pattern.",
+  "explanation": {
+   "correct": "'By' + means of transport (no article): by plane.",
+   "wrong": {
+    "A": "'on a plane' is also grammatical, so this option is arguable (see note).",
+    "C": "'with' is not used for transport.",
+    "D": "'in plane' lacks an article and is wrong."
+   },
+   "concept": "By + vehicle (no article); on/in + a/the + vehicle.",
+   "tip": "No article after by.",
+   "ar": "by + وسيلة نقل بدون أداة."
+  },
+  "tags": [
+   "point-12",
+   "by"
+  ]
+ },
+ {
+  "id": "gr-035",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q35, p.5",
+  "category": "Grammar: Tenses",
+  "subcategory": "simple present",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The sun ______ in the east.",
+  "options": [
+   {
+    "key": "A",
+    "text": "raises"
+   },
+   {
+    "key": "B",
+    "text": "rise"
+   },
+   {
+    "key": "C",
+    "text": "rises"
+   },
+   {
+    "key": "D",
+    "text": "risen"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'The sun' is third person singular; facts take simple present with -s: 'rises'.",
+   "wrong": {
+    "A": "'raises' is transitive ('raises a flag') and needs an object.",
+    "B": "'rise' lacks the third-person -s.",
+    "D": "'risen' is a participle and needs an auxiliary."
+   },
+   "concept": "Third person singular + -s; rise (intransitive) vs raise (transitive).",
+   "tip": "No object after the blank -> rise.",
+   "ar": "rise لازم وraise متعد."
+  },
+  "tags": [
+   "point-12",
+   "rise",
+   "raise"
+  ]
+ },
+ {
+  "id": "gr-036",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q36, p.5",
+  "category": "Grammar: Tenses",
+  "subcategory": "future perfect",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I will ______ eaten by the time they arrive.",
+  "options": [
+   {
+    "key": "A",
+    "text": "already have"
+   },
+   {
+    "key": "B",
+    "text": "have already"
+   },
+   {
+    "key": "C",
+    "text": "had already"
+   },
+   {
+    "key": "D",
+    "text": "already had"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'already have' and B 'have already' are both accepted word orders. Keyed B but A is equally defensible.",
+  "explanation": {
+   "correct": "'I will have already eaten by the time they arrive' uses the future perfect.",
+   "wrong": {
+    "A": "'will already have eaten' is also correct, with the adverb after the first auxiliary.",
+    "C": "'will had' is wrong: 'will' takes a base verb.",
+    "D": "'will already had' is wrong for the same reason."
+   },
+   "concept": "Future perfect: will + have + past participle.",
+   "tip": "'By the time' + future -> future perfect.",
+   "ar": "المستقبل التام: will have + p.p."
+  },
+  "tags": [
+   "point-12",
+   "future perfect"
+  ]
+ },
+ {
+  "id": "gr-037",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q37, p.6",
+  "category": "Grammar: Tenses",
+  "subcategory": "ago",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I closed the door two minutes ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "before"
+   },
+   {
+    "key": "B",
+    "text": "ago"
+   },
+   {
+    "key": "C",
+    "text": "since"
+   },
+   {
+    "key": "D",
+    "text": "already"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "PDF has a stray '|' before option D (removed). Cosmetic only.",
+  "explanation": {
+   "correct": "'Ago' is used after a time period to say how long before now: two minutes ago.",
+   "wrong": {
+    "A": "'before' needs a later reference point ('two minutes before he arrived').",
+    "C": "'since' marks a starting point and is not placed after 'two minutes' in this way.",
+    "D": "'already' is a different adverb and cannot follow a time period."
+   },
+   "concept": "Ago + past simple.",
+   "tip": "Time period + ago with past simple.",
+   "ar": "ago مع الماضي البسيط."
+  },
+  "tags": [
+   "point-12",
+   "ago"
+  ]
+ },
+ {
+  "id": "gr-038",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q38, p.6",
+  "category": "Grammar: Tenses",
+  "subcategory": "since + present perfect",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I ______ here since 1985.",
+  "options": [
+   {
+    "key": "A",
+    "text": "have lived"
+   },
+   {
+    "key": "B",
+    "text": "have been living"
+   },
+   {
+    "key": "C",
+    "text": "am living"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Since 1985' links a past starting point to now, so both 'have lived' and 'have been living' are correct; D combines them.",
+   "wrong": {
+    "A": "'have lived' is correct, but 'have been living' (B) is also correct, so A alone is incomplete.",
+    "B": "'have been living' is correct, but 'have lived' (A) is also correct, so B alone is incomplete.",
+    "C": "'am living' is present continuous; it cannot be used with 'since 1985', which needs a perfect tense."
+   },
+   "concept": "Since + starting point -> present perfect or present perfect continuous (state verbs like live allow both).",
+   "tip": "See 'since' or 'for' + still true now: think present perfect. If 'both A and B' exists, test each separately first.",
+   "ar": "مع since نستخدم المضارع التام أو التام المستمر، وكلاهما صحيح مع live."
+  },
+  "tags": [
+   "point-13",
+   "since"
+  ]
+ },
+ {
+  "id": "gr-039",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q39, p.6",
+  "category": "Grammar: Tenses",
+  "subcategory": "time clause after 'after'",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I will go to bed after I ______ my homework.",
+  "options": [
+   {
+    "key": "A",
+    "text": "finish"
+   },
+   {
+    "key": "B",
+    "text": "have finished"
+   },
+   {
+    "key": "C",
+    "text": "will finish"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After 'after', the present simple ('finish') or present perfect ('have finished') stands for a future action, so both A and B fit.",
+   "wrong": {
+    "A": "'finish' is correct (present simple in a future time clause), but B is also correct, so A alone is incomplete.",
+    "B": "'have finished' is correct (completion before 'I go to bed'), but A is also correct, so B alone is incomplete.",
+    "C": "'will finish' puts 'will' inside the time clause after 'after', which is not allowed; 'will' belongs in the main clause ('I will go')."
+   },
+   "concept": "In time clauses (after, before, when, as soon as, until), never use 'will'; use present simple or present perfect for the future.",
+   "tip": "Cross out the main clause; if the time clause has 'will', it is wrong.",
+   "ar": "لا نضع will بعد after/when/before؛ نستخدم المضارع."
+  },
+  "tags": [
+   "point-13",
+   "time clause"
+  ]
+ },
+ {
+  "id": "gr-040",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q40, p.6",
+  "category": "Grammar: Tenses",
+  "subcategory": "future arrangements/timetables",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Lila’s plane ______ at 06:00 next Monday.",
+  "options": [
+   {
+    "key": "A",
+    "text": "will arrive"
+   },
+   {
+    "key": "B",
+    "text": "arrives"
+   },
+   {
+    "key": "C",
+    "text": "arrived"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Will arrive' is a normal future for a plane's arrival and 'arrives' is the present simple for a scheduled event, so both are correct and D is the complete key.",
+   "wrong": {
+    "A": "'will arrive' is correct, but 'arrives' (B) is also correct for a timetable, so A alone is incomplete.",
+    "B": "'arrives' is correct as a timetable present, but 'will arrive' (A) is also correct, so B alone is incomplete.",
+    "C": "'arrived' is past tense and clashes with 'next Monday'."
+   },
+   "concept": "Present simple can express a fixed timetable; will expresses an ordinary future prediction. Both work for a flight.",
+   "tip": "Future time words (next Monday, tomorrow) rule out the past tense at once.",
+   "ar": "المضارع البسيط للجداول الثابتة وwill للمستقبل العام؛ كلاهما صحيح."
+  },
+  "tags": [
+   "point-13",
+   "timetable"
+  ]
+ },
+ {
+  "id": "gr-041",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q41, p.6",
+  "category": "Grammar: Tenses",
+  "subcategory": "future continuous",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Don’t call me after 10; I ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "will sleep"
+   },
+   {
+    "key": "B",
+    "text": "will be sleeping"
+   },
+   {
+    "key": "C",
+    "text": "sleep"
+   },
+   {
+    "key": "D",
+    "text": "am sleeping"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'will sleep' and D 'am sleeping' are also defensible in everyday speech. Keyed B (future continuous = in progress at that time).",
+  "explanation": {
+   "correct": "'Will be sleeping' shows that at the time after 10 I will be in the middle of sleeping, which is the reason for the request.",
+   "wrong": {
+    "A": "'will sleep' is a simple future (a decision or prediction); it does not show an activity in progress at that time.",
+    "C": "'sleep' is the present simple (habit), which does not refer to the specific time 'after 10'.",
+    "D": "'am sleeping' is a present continuous; used for a firm arrangement it is possible informally, but B states the in-progress future more precisely."
+   },
+   "concept": "Future continuous (will be + -ing) = an action that will be in progress at a certain future time.",
+   "tip": "'Don't call me at/after X' -> the speaker will be busy then: future continuous.",
+   "ar": "المستقبل المستمر لحدث سيكون جارياً في وقت محدد."
+  },
+  "tags": [
+   "point-13",
+   "future continuous"
+  ]
+ },
+ {
+  "id": "gr-042",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q42, p.6",
+  "category": "Grammar: Modals",
+  "subcategory": "deduction about the past",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I can't find my book; I ______ it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "must have lost"
+   },
+   {
+    "key": "B",
+    "text": "might have lost"
+   },
+   {
+    "key": "C",
+    "text": "may have lost"
+   },
+   {
+    "key": "D",
+    "text": "all of the above"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'I can't find my book' supports a guess about the past, and 'must have lost', 'might have lost' and 'may have lost' are all grammatical, so D.",
+   "wrong": {
+    "A": "'must have lost' is correct (strong deduction), but B and C also work, so A alone is incomplete.",
+    "B": "'might have lost' is correct (weak possibility), but A and C also work, so B alone is incomplete.",
+    "C": "'may have lost' is correct (possibility), but A and B also work, so C alone is incomplete."
+   },
+   "concept": "Modal + have + past participle expresses deduction or possibility about the past: must (sure), may/might (less sure).",
+   "tip": "When all three modal-perfect options are grammatical and 'all of the above' is offered, choose it.",
+   "ar": "modal + have + p.p. للتخمين عن الماضي: must أقوى من may/might."
+  },
+  "tags": [
+   "point-14",
+   "modal perfect"
+  ]
+ },
+ {
+  "id": "gr-043",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q43, p.6",
+  "category": "Grammar: Modals",
+  "subcategory": "past criticism",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "You ______ studied last night.",
+  "options": [
+   {
+    "key": "A",
+    "text": "should"
+   },
+   {
+    "key": "B",
+    "text": "ought to have"
+   },
+   {
+    "key": "C",
+    "text": "must"
+   },
+   {
+    "key": "D",
+    "text": "ought to"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Ought to have studied' criticises a past failure: you did not study, and that was wrong.",
+   "wrong": {
+    "A": "'should' + 'studied' is incomplete; the perfect infinitive needs 'have' ('should have studied').",
+    "C": "'must' + 'studied' is incomplete; 'must have studied' would be a deduction and still needs 'have'.",
+    "D": "'ought to' + 'studied' puts a past participle after a plain infinitive form; it needs 'have' ('ought to have studied')."
+   },
+   "concept": "should/ought to + have + past participle = regret or criticism about the past.",
+   "tip": "Past time (last night) + modal -> the modal needs 'have + p.p.' in the option.",
+   "ar": "ought to have + p.p. للوم على فعل لم يحدث في الماضي."
+  },
+  "tags": [
+   "point-14",
+   "ought to have"
+  ]
+ },
+ {
+  "id": "gr-044",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q44, p.7",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "would rather",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I’d rather ______ English than study French.",
+  "options": [
+   {
+    "key": "A",
+    "text": "study"
+   },
+   {
+    "key": "B",
+    "text": "studying"
+   },
+   {
+    "key": "C",
+    "text": "to study"
+   },
+   {
+    "key": "D",
+    "text": "studied"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Would rather' is followed by the bare infinitive, so 'I'd rather study English than study French'.",
+   "wrong": {
+    "B": "'studying' is a gerund; 'would rather' does not take -ing.",
+    "C": "'to study' adds 'to', which 'would rather' does not use.",
+    "D": "'studied' is the past form used when the subject changes ('I'd rather you studied'), not with the same subject 'I'."
+   },
+   "concept": "would rather + base verb (+ than + base verb).",
+   "tip": "'Would rather' and 'had better' take the base verb without to.",
+   "ar": "would rather + مصدر بدون to."
+  },
+  "tags": [
+   "point-15",
+   "would rather"
+  ]
+ },
+ {
+  "id": "gr-045",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q45, p.7",
+  "category": "Grammar: Prepositions",
+  "subcategory": "with (instrument)",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Ali pointed to the map ______ his finger.",
+  "options": [
+   {
+    "key": "A",
+    "text": "by"
+   },
+   {
+    "key": "B",
+    "text": "with"
+   },
+   {
+    "key": "C",
+    "text": "for"
+   },
+   {
+    "key": "D",
+    "text": "from"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'With his finger' names the instrument Ali used to point.",
+   "wrong": {
+    "A": "'by' shows means or agent ('by hand', 'by car'), not a body part used as a tool.",
+    "C": "'for' shows purpose or beneficiary, not the instrument.",
+    "D": "'from' shows origin or distance, not the tool used."
+   },
+   "concept": "With + instrument or tool (wrote with a pen, pointed with his finger).",
+   "tip": "Ask 'what did he use?' If it is a tool or body part, use with.",
+   "ar": "with تعني باستخدام أداة (بإصبعه)."
+  },
+  "tags": [
+   "point-15",
+   "with"
+  ]
+ },
+ {
+  "id": "gr-046",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q46, p.7",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "avoid + -ing",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "You should ______ until you are ready.",
+  "options": [
+   {
+    "key": "A",
+    "text": "avoid to postpone"
+   },
+   {
+    "key": "B",
+    "text": "postpone"
+   },
+   {
+    "key": "C",
+    "text": "avoid postpone"
+   },
+   {
+    "key": "D",
+    "text": "avoid postponing"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "The test probably aims at 'avoid + -ing' (D), but meaning favours B 'postpone ... until you are ready'. Keyed B; D is defensible if the author ignores meaning.",
+  "explanation": {
+   "correct": "'You should postpone until you are ready' is grammatical and logical: wait until you are prepared.",
+   "wrong": {
+    "A": "'avoid to postpone' is wrong: 'avoid' takes a gerund, not an infinitive.",
+    "C": "'avoid postpone' is wrong: 'avoid' takes a gerund, not a bare verb.",
+    "D": "'avoid postponing' is grammatical, but 'avoid postponing until you are ready' means do not delay, which contradicts 'until you are ready'."
+   },
+   "concept": "avoid + -ing; the whole sentence must still make sense.",
+   "tip": "Check grammar first, then read the final sentence for meaning.",
+   "ar": "avoid + ing؛ وراجع المعنى بعد القواعد."
+  },
+  "tags": [
+   "point-15",
+   "avoid"
+  ]
+ },
+ {
+  "id": "gr-047",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q47, p.7",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "advise + -ing",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Ali advised ______ a Honda.",
+  "options": [
+   {
+    "key": "A",
+    "text": "to buy"
+   },
+   {
+    "key": "B",
+    "text": "buying"
+   },
+   {
+    "key": "C",
+    "text": "buy"
+   },
+   {
+    "key": "D",
+    "text": "bought"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Advise' with no object takes a gerund: 'Ali advised buying a Honda'.",
+   "wrong": {
+    "A": "'to buy' needs an object before it ('advised me to buy').",
+    "C": "'buy' is a bare verb and only works in 'advised that he buy' (subjunctive).",
+    "D": "'bought' is a past form and cannot follow 'advised' like this."
+   },
+   "concept": "advise + -ing; advise + person + to + verb.",
+   "tip": "No person after 'advise' -> -ing.",
+   "ar": "advise + ing إذا لم يوجد مفعول، advise + شخص + to + فعل."
+  },
+  "tags": [
+   "point-16",
+   "advise"
+  ]
+ },
+ {
+  "id": "gr-048",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q48, p.7",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "perception verbs",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I saw my friend ______ into the car.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get"
+   },
+   {
+    "key": "B",
+    "text": "getting"
+   },
+   {
+    "key": "C",
+    "text": "to get"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After 'saw' + object, both the bare infinitive ('get') and the -ing form ('getting') are correct, so D.",
+   "wrong": {
+    "A": "'get' is correct (completed action), but 'getting' (B) is also correct, so A alone is incomplete.",
+    "B": "'getting' is correct (action in progress), but 'get' (A) is also correct, so B alone is incomplete.",
+    "C": "'to get' is wrong after 'saw' in the active voice; perception verbs take no 'to'."
+   },
+   "concept": "see/hear/watch + object + base verb or -ing (no to in the active).",
+   "tip": "Perception verb -> never 'to' in the active voice.",
+   "ar": "بعد see نستخدم الفعل المجرد أو ing بدون to."
+  },
+  "tags": [
+   "point-16",
+   "see"
+  ]
+ },
+ {
+  "id": "gr-049",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q49, p.7",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "have trouble + -ing",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "We had trouble ______ the new house.",
+  "options": [
+   {
+    "key": "A",
+    "text": "find"
+   },
+   {
+    "key": "B",
+    "text": "finding"
+   },
+   {
+    "key": "C",
+    "text": "to find"
+   },
+   {
+    "key": "D",
+    "text": "found"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Have trouble' is followed by -ing: 'had trouble finding the new house'.",
+   "wrong": {
+    "A": "'find' is a base form; 'have trouble' needs a gerund.",
+    "C": "'to find' is not used after 'have trouble'.",
+    "D": "'found' is a past form and cannot follow 'trouble'."
+   },
+   "concept": "have trouble/difficulty/a hard time + -ing.",
+   "tip": "Memorise: trouble, difficulty, fun, a hard time + -ing.",
+   "ar": "have trouble + ing."
+  },
+  "tags": [
+   "point-17",
+   "trouble"
+  ]
+ },
+ {
+  "id": "gr-050",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q50, p.7",
+  "category": "Grammar: Relative Clauses",
+  "subcategory": "relative clause with place",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "The building ______ he lives is very old.",
+  "options": [
+   {
+    "key": "A",
+    "text": "where"
+   },
+   {
+    "key": "B",
+    "text": "in which"
+   },
+   {
+    "key": "C",
+    "text": "which he lives in"
+   },
+   {
+    "key": "D",
+    "text": "all of the above"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Option C 'which he lives in' repeats 'he lives', which is already printed after the blank, so the stem is broken for C (and so for D). Keyed D as the author's intended answer; check the source.",
+  "explanation": {
+   "correct": "'Where he lives', 'in which he lives' and 'which he lives in' are all standard ways to build this relative clause, so D (intended).",
+   "wrong": {
+    "A": "'where' (= in which) is correct before 'he lives', but B and C also work.",
+    "B": "'in which' is correct before 'he lives', but A and C also work.",
+    "C": "'which he lives in' is a correct clause in itself, but printed after 'The building' and before 'he lives' it would repeat 'he lives'."
+   },
+   "concept": "Place relative: where = in which = which ... in (preposition at the end).",
+   "tip": "A preposition can come before 'which' or stay at the end; 'where' replaces both.",
+   "ar": "where = in which = which ... in."
+  },
+  "tags": [
+   "point-17",
+   "relative clause"
+  ]
+ },
+ {
+  "id": "gr-051",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q51, p.8",
+  "category": "Grammar: Relative Clauses",
+  "subcategory": "preposition + whom",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "In my class are 20 students, most of ______ are Arabs.",
+  "options": [
+   {
+    "key": "A",
+    "text": "them"
+   },
+   {
+    "key": "B",
+    "text": "who"
+   },
+   {
+    "key": "C",
+    "text": "whom"
+   },
+   {
+    "key": "D",
+    "text": "which"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Most of whom' is the object of 'of' and refers to people (20 students).",
+   "wrong": {
+    "A": "'them' is a personal pronoun, not a relative; it would create a comma splice ('...students, most of them are Arabs').",
+    "B": "'who' is a subject form; after the preposition 'of' the object form 'whom' is required.",
+    "D": "'which' refers to things, but the 20 students are people."
+   },
+   "concept": "Quantifier + of + whom (people) / which (things) joins two clauses.",
+   "tip": "Preposition + relative pronoun for people -> whom.",
+   "ar": "most of whom للأشخاص بعد حرف الجر."
+  },
+  "tags": [
+   "point-18",
+   "whom"
+  ]
+ },
+ {
+  "id": "gr-052",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q52, p.8",
+  "category": "Grammar: Relative Clauses",
+  "subcategory": "reduced relative clause",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The boy ______ to me is Korean.",
+  "options": [
+   {
+    "key": "A",
+    "text": "who is talking"
+   },
+   {
+    "key": "B",
+    "text": "talking"
+   },
+   {
+    "key": "C",
+    "text": "talk"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Who is talking' and the reduced 'talking' both modify 'the boy', so D.",
+   "wrong": {
+    "A": "'who is talking' is correct, but the reduced 'talking' (B) is also correct, so A alone is incomplete.",
+    "B": "'talking' is correct as a reduced relative clause, but 'who is talking' (A) is also correct, so B alone is incomplete.",
+    "C": "'talk' is a bare verb and cannot follow 'The boy ... to me is'."
+   },
+   "concept": "A relative pronoun + be can be dropped before an -ing participle.",
+   "tip": "Who/which + is/are + -ing = -ing.",
+   "ar": "يمكن حذف who is قبل ing."
+  },
+  "tags": [
+   "point-18",
+   "point-19",
+   "reduced clause"
+  ]
+ },
+ {
+  "id": "gr-053",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q53, p.8",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "embedded questions",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I don’t know ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "who is she"
+   },
+   {
+    "key": "B",
+    "text": "who she is"
+   },
+   {
+    "key": "C",
+    "text": "she is who"
+   },
+   {
+    "key": "D",
+    "text": "who she"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After 'I don't know', the clause uses statement order: 'who she is'.",
+   "wrong": {
+    "A": "'who is she' keeps question order, which is wrong inside a statement.",
+    "C": "'she is who' is not normal word order.",
+    "D": "'who she' has no verb."
+   },
+   "concept": "Embedded questions use statement word order (subject before verb).",
+   "tip": "After 'I don't know / tell me / where is', use subject + verb.",
+   "ar": "السؤال داخل جملة يأخذ ترتيب الجملة الخبرية."
+  },
+  "tags": [
+   "point-19",
+   "embedded question"
+  ]
+ },
+ {
+  "id": "gr-054",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q54, p.8",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "how + clause/infinitive",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Please tell me ______ to the library.",
+  "options": [
+   {
+    "key": "A",
+    "text": "how I can get"
+   },
+   {
+    "key": "B",
+    "text": "how to get"
+   },
+   {
+    "key": "C",
+    "text": "how get"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "Both 'how I can get' and 'how to get' correctly follow 'tell me', so D.",
+   "wrong": {
+    "A": "'how I can get' is correct (clause), but B is also correct, so A alone is incomplete.",
+    "B": "'how to get' is correct (infinitive), but A is also correct, so B alone is incomplete.",
+    "C": "'how get' lacks a subject or 'to'."
+   },
+   "concept": "Question word + to + verb = question word + subject + can + verb.",
+   "tip": "If both forms are grammatical, look for 'both'.",
+   "ar": "how to get = how I can get."
+  },
+  "tags": [
+   "point-19",
+   "how to"
+  ]
+ },
+ {
+  "id": "gr-055",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q55, p.8",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "tag question with I am",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I am a teacher, ______?",
+  "options": [
+   {
+    "key": "A",
+    "text": "am not I"
+   },
+   {
+    "key": "B",
+    "text": "aren't I"
+   },
+   {
+    "key": "C",
+    "text": "don't I"
+   },
+   {
+    "key": "D",
+    "text": "isn't it"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "The standard tag for 'I am' is 'aren't I?'.",
+   "wrong": {
+    "A": "'am not I' is not a tag form.",
+    "C": "'don't I' does not match the verb 'am'.",
+    "D": "'isn't it' uses the wrong subject (it)."
+   },
+   "concept": "I am ..., aren't I?",
+   "tip": "Memorise the exception: I am -> aren't I.",
+   "ar": "I am ... aren't I?"
+  },
+  "tags": [
+   "point-20",
+   "tag question"
+  ]
+ },
+ {
+  "id": "gr-056",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q56, p.8",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "who as subject",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "______ wants a ride?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Who"
+   },
+   {
+    "key": "B",
+    "text": "Whom"
+   },
+   {
+    "key": "C",
+    "text": "Whose"
+   },
+   {
+    "key": "D",
+    "text": "Which"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Who' asks for the subject of 'wants a ride'.",
+   "wrong": {
+    "B": "'Whom' is an object form and cannot be the subject of 'wants'.",
+    "C": "'Whose' asks about possession, so it needs a noun after it.",
+    "D": "'Which' needs a limited set ('Which of you...?')."
+   },
+   "concept": "Who = subject, whom = object.",
+   "tip": "If a verb comes right after the blank, use who.",
+   "ar": "who فاعل، whom مفعول."
+  },
+  "tags": [
+   "point-21",
+   "who"
+  ]
+ },
+ {
+  "id": "gr-057",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q57, p.8",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "whose",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "______ book is this?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Who"
+   },
+   {
+    "key": "B",
+    "text": "Whom"
+   },
+   {
+    "key": "C",
+    "text": "Whose"
+   },
+   {
+    "key": "D",
+    "text": "Who's"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Whose book is this?' asks who owns the book.",
+   "wrong": {
+    "A": "'Who book' is wrong: 'who' cannot come directly before a noun.",
+    "B": "'Whom book' is wrong: 'whom' is an object pronoun.",
+    "D": "'Who's' means 'who is' or 'who has', which makes 'Who's book' ungrammatical."
+   },
+   "concept": "Whose + noun = possession; who's = who is.",
+   "tip": "Noun follows the blank -> whose.",
+   "ar": "whose + اسم للملكية."
+  },
+  "tags": [
+   "point-21",
+   "whose"
+  ]
+ },
+ {
+  "id": "gr-058",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q58, p.9",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "present continuous question",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "How ______ you feeling?",
+  "options": [
+   {
+    "key": "A",
+    "text": "do"
+   },
+   {
+    "key": "B",
+    "text": "are"
+   },
+   {
+    "key": "C",
+    "text": "have"
+   },
+   {
+    "key": "D",
+    "text": "is"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'How are you feeling?' needs 'are' with 'you' and the -ing form.",
+   "wrong": {
+    "A": "'do' cannot be used with the -ing verb 'feeling'.",
+    "C": "'have' would need 'been' ('have you been feeling').",
+    "D": "'is' does not agree with 'you'."
+   },
+   "concept": "be + -ing for continuous; the form of be must agree with the subject.",
+   "tip": "Match are with you.",
+   "ar": "are مع you."
+  },
+  "tags": [
+   "point-21",
+   "how"
+  ]
+ },
+ {
+  "id": "gr-059",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q59, p.9",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "how come",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "______ John isn’t here tonight?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Why"
+   },
+   {
+    "key": "B",
+    "text": "How come"
+   },
+   {
+    "key": "C",
+    "text": "Why is"
+   },
+   {
+    "key": "D",
+    "text": "Because"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'How come' keeps statement order: 'How come John isn't here tonight?'",
+   "wrong": {
+    "A": "'Why' needs inversion ('Why isn't John here?'), so 'Why John isn't here' is wrong.",
+    "C": "'Why is' creates 'Why is John isn't', a double verb.",
+    "D": "'Because' is used in answers, not to open a question."
+   },
+   "concept": "How come + subject + verb (no inversion).",
+   "tip": "Why needs inversion; how come does not.",
+   "ar": "how come بترتيب الجملة الخبرية."
+  },
+  "tags": [
+   "point-21",
+   "how come"
+  ]
+ },
+ {
+  "id": "gr-060",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q60, p.9",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "compound adjective",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "It is a ______ drive car.",
+  "options": [
+   {
+    "key": "A",
+    "text": "four wheels"
+   },
+   {
+    "key": "B",
+    "text": "four wheel"
+   },
+   {
+    "key": "C",
+    "text": "four-wheel"
+   },
+   {
+    "key": "D",
+    "text": "four-wheels"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Four-wheel drive car' uses a singular hyphenated adjective before the noun.",
+   "wrong": {
+    "A": "'four wheels' is plural and has no hyphen.",
+    "B": "'four wheel' lacks the hyphen.",
+    "D": "'four-wheels' puts a plural unit inside the compound."
+   },
+   "concept": "number + singular noun with hyphen = adjective.",
+   "tip": "Never add -s inside a compound adjective.",
+   "ar": "four-wheel مفرد مع شرطة."
+  },
+  "tags": [
+   "point-21",
+   "compound adjective"
+  ]
+ },
+ {
+  "id": "gr-061",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q61, p.9",
+  "category": "Grammar: Tenses",
+  "subcategory": "reported yes/no question",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "She asked someone if he ______ to watch TV.",
+  "options": [
+   {
+    "key": "A",
+    "text": "like"
+   },
+   {
+    "key": "B",
+    "text": "liked"
+   },
+   {
+    "key": "C",
+    "text": "likes"
+   },
+   {
+    "key": "D",
+    "text": "will like"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "C 'likes' is also acceptable when the fact is still true. Keyed B (standard backshift).",
+  "explanation": {
+   "correct": "'Liked' is the backshifted past of 'likes' after the past verb 'asked'.",
+   "wrong": {
+    "A": "'like' lacks the past form or third-person -s required for 'he'.",
+    "C": "'likes' is acceptable if the fact is still true, which makes it defensible.",
+    "D": "'will like' is the future form; reported speech would need 'would like'."
+   },
+   "concept": "Backshift in reported speech after a past reporting verb.",
+   "tip": "Past reporting verb -> shift tense back.",
+   "ar": "الكلام المنقول: نرجع بالزمن خطوة للخلف."
+  },
+  "tags": [
+   "point-22",
+   "reported speech"
+  ]
+ },
+ {
+  "id": "gr-062",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q62, p.9",
+  "category": "Grammar: Conditionals & Wishes",
+  "subcategory": "mandative subjunctive",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I insisted that he ______ me my money.",
+  "options": [
+   {
+    "key": "A",
+    "text": "pays"
+   },
+   {
+    "key": "B",
+    "text": "paid"
+   },
+   {
+    "key": "C",
+    "text": "pay"
+   },
+   {
+    "key": "D",
+    "text": "to pay"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'paid' (and A 'pays') appear in British indicative usage. Keyed C (mandative subjunctive).",
+  "explanation": {
+   "correct": "After 'insisted that', the subjunctive uses the base form 'pay' (insisted that he pay me).",
+   "wrong": {
+    "A": "'pays' is indicative; the mandative subjunctive has no -s.",
+    "B": "'paid' is indicative past; it would report a fact rather than a demand.",
+    "D": "'to pay' cannot be used after 'insisted that he'."
+   },
+   "concept": "insist/suggest/demand + that + subject + base verb.",
+   "tip": "Demand verb + that-clause -> base verb.",
+   "ar": "بعد insist that نستخدم المصدر بدون s."
+  },
+  "tags": [
+   "point-22",
+   "subjunctive"
+  ]
+ },
+ {
+  "id": "gr-063",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q63, p.9",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "parallel structure",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "He wants to watch TV or ______ to the radio.",
+  "options": [
+   {
+    "key": "A",
+    "text": "listen"
+   },
+   {
+    "key": "B",
+    "text": "to listen"
+   },
+   {
+    "key": "C",
+    "text": "listening"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'To watch TV or listen' and 'to watch TV or to listen' are both parallel, so D.",
+   "wrong": {
+    "A": "'listen' is correct (the second 'to' may be dropped) but B also works.",
+    "B": "'to listen' is correct but A also works.",
+    "C": "'listening' breaks the parallel structure with 'to watch'."
+   },
+   "concept": "Keep coordinated verbs in the same form.",
+   "tip": "Match the form of the first verb.",
+   "ar": "التوازي في الجملة."
+  },
+  "tags": [
+   "point-22",
+   "parallelism"
+  ]
+ },
+ {
+  "id": "gr-064",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q64, p.9",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "neither...nor",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Neither my mother nor my sisters ______ here.",
+  "options": [
+   {
+    "key": "A",
+    "text": "is"
+   },
+   {
+    "key": "B",
+    "text": "are"
+   },
+   {
+    "key": "C",
+    "text": "was"
+   },
+   {
+    "key": "D",
+    "text": "be"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "With 'neither ... nor' the verb agrees with the nearer subject, 'sisters', so 'are'.",
+   "wrong": {
+    "A": "'is' agrees with 'mother', the farther subject.",
+    "C": "'was' is past and singular.",
+    "D": "'be' is not finite here."
+   },
+   "concept": "Neither A nor B: verb agrees with B.",
+   "tip": "Look at the noun closest to the verb.",
+   "ar": "الفعل يتبع الاسم الأقرب."
+  },
+  "tags": [
+   "point-23",
+   "neither nor"
+  ]
+ },
+ {
+  "id": "gr-065",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q65, p.10",
+  "category": "Grammar: Questions & Tags",
+  "subcategory": "so substitute",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Is Frank at home? I ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "think so"
+   },
+   {
+    "key": "B",
+    "text": "think"
+   },
+   {
+    "key": "C",
+    "text": "so think"
+   },
+   {
+    "key": "D",
+    "text": "am thinking so"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'I think so' replaces the whole clause 'Frank is at home' after the verb 'think'.",
+   "wrong": {
+    "B": "'think' alone leaves 'I think.' without an object; the clause must be replaced by 'so'.",
+    "C": "'so think' reverses the order; the pronoun 'so' follows the verb ('think so').",
+    "D": "'am thinking so' uses the continuous form of the state verb 'think', which is not used for an opinion."
+   },
+   "concept": "Think/hope/believe/suppose + so replaces a that-clause in short answers.",
+   "tip": "Short answer to a yes/no question: I think so / I hope so / I don't think so.",
+   "ar": "نستخدم I think so كرد مختصر بدل تكرار الجملة."
+  },
+  "tags": [
+   "point-23",
+   "think so"
+  ]
+ },
+ {
+  "id": "gr-066",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q66, p.10",
+  "category": "Grammar: Modals",
+  "subcategory": "negative adverb inversion",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "______ will I do that again.",
+  "options": [
+   {
+    "key": "A",
+    "text": "Never"
+   },
+   {
+    "key": "B",
+    "text": "Hardly"
+   },
+   {
+    "key": "C",
+    "text": "Seldom"
+   },
+   {
+    "key": "D",
+    "text": "All of the above"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "'Hardly will I do that again' is questionable without 'ever'; if B is rejected, the key would be A 'Never' (or A and C). Keyed D as the exam's likely intent.",
+  "explanation": {
+   "correct": "'Never', 'Hardly' and 'Seldom' are all negative adverbs that can open a sentence and trigger the inverted order 'will I', so D.",
+   "wrong": {
+    "A": "'Never will I do that again' is correct, but 'Hardly' and 'Seldom' also work, so A alone is incomplete.",
+    "B": "'Hardly will I do that again' is accepted in this exam pattern but is less natural than 'Hardly ever will I'; it is the weak link in D.",
+    "C": "'Seldom will I do that again' is correct, but 'Never' and 'Hardly' also work, so C alone is incomplete."
+   },
+   "concept": "A negative or near-negative adverb at the start of a sentence puts the auxiliary before the subject (will I).",
+   "tip": "See 'will I' (auxiliary before subject) after the blank -> choose negative adverbs.",
+   "ar": "الظرف المنفي في بداية الجملة يجعل المساعد قبل الفاعل (will I)."
+  },
+  "tags": [
+   "point-23",
+   "inversion"
+  ]
+ },
+ {
+  "id": "gr-067",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q67, p.10",
+  "category": "Grammar: Gerunds & Infinitives",
+  "subcategory": "after + -ing",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "After ______ his work, Ali went to bed.",
+  "options": [
+   {
+    "key": "A",
+    "text": "finish"
+   },
+   {
+    "key": "B",
+    "text": "finishing"
+   },
+   {
+    "key": "C",
+    "text": "having finished"
+   },
+   {
+    "key": "D",
+    "text": "both B and C"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'After finishing' and 'after having finished' are both correct gerund forms after a preposition.",
+   "wrong": {
+    "A": "'finish' is a bare verb; after the preposition 'after' a gerund is required.",
+    "B": "'finishing' is correct, but 'having finished' (C) is also correct, so B alone is incomplete.",
+    "C": "'having finished' is correct, but 'finishing' (B) is also correct, so C alone is incomplete."
+   },
+   "concept": "Preposition + gerund; the perfect gerund (having + p.p.) stresses that one action was completed before another.",
+   "tip": "Prepositions (after, before, without, by) are followed by -ing.",
+   "ar": "بعد حرف الجر نستخدم ing أو having + p.p."
+  },
+  "tags": [
+   "point-23",
+   "gerund"
+  ]
+ },
+ {
+  "id": "gr-068",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q68, p.10",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "than + pronoun",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I am older than ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "he is"
+   },
+   {
+    "key": "B",
+    "text": "him"
+   },
+   {
+    "key": "C",
+    "text": "his"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Prescriptive grammar accepts only A ('than he is'). Keyed D since B is standard informal usage.",
+  "explanation": {
+   "correct": "'Than he is' (formal) and 'than him' (informal) are both accepted comparisons.",
+   "wrong": {
+    "A": "'he is' is correct in formal grammar, but 'him' (B) is also accepted, so A alone is incomplete.",
+    "B": "'him' is correct in informal standard English, but 'he is' (A) is also correct, so B alone is incomplete.",
+    "C": "'his' is a possessive; 'older than his' would need a noun such as 'his brother'."
+   },
+   "concept": "After than: subject pronoun + verb (formal) or object pronoun (informal).",
+   "tip": "If a possessive pronoun alone makes no sense, rule it out first.",
+   "ar": "after than: he is (رسمي) أو him (غير رسمي)."
+  },
+  "tags": [
+   "point-24",
+   "than"
+  ]
+ },
+ {
+  "id": "gr-069",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q69, p.10",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "substitute do",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "He works harder than I ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "work"
+   },
+   {
+    "key": "B",
+    "text": "do"
+   },
+   {
+    "key": "C",
+    "text": "am"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Than I work' and 'than I do' both complete the comparison, so D.",
+   "wrong": {
+    "A": "'work' is correct (full verb), but 'do' (B) is also correct, so A alone is incomplete.",
+    "B": "'do' is correct (substitute verb), but 'work' (A) is also correct, so B alone is incomplete.",
+    "C": "'am' cannot replace the verb 'works', which is not a form of 'be'."
+   },
+   "concept": "In comparisons the repeated main verb can be replaced by the auxiliary do/does.",
+   "tip": "Match the auxiliary to the verb you are replacing: works -> do.",
+   "ar": "نستبدل الفعل المكرر بـ do."
+  },
+  "tags": [
+   "point-24",
+   "comparative"
+  ]
+ },
+ {
+  "id": "gr-070",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q70, p.10",
+  "category": "Grammar: Conditionals & Wishes",
+  "subcategory": "second conditional",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "If I ______ in Japan, I would be working in a bank.",
+  "options": [
+   {
+    "key": "A",
+    "text": "lived"
+   },
+   {
+    "key": "B",
+    "text": "were living"
+   },
+   {
+    "key": "C",
+    "text": "am living"
+   },
+   {
+    "key": "D",
+    "text": "live"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'were living' is also grammatical. Keyed A as the standard form.",
+  "explanation": {
+   "correct": "'If I lived in Japan, I would be working in a bank' is the standard second conditional with a present unreal condition.",
+   "wrong": {
+    "B": "'were living' is also grammatical and matches 'would be working', which makes it defensible.",
+    "C": "'am living' puts a real present into an unreal conditional.",
+    "D": "'live' is the first-conditional form and would need 'will' in the result clause."
+   },
+   "concept": "Second conditional: If + past simple (or past continuous), would + verb.",
+   "tip": "Result clause with 'would' -> if-clause in the past.",
+   "ar": "الشرط الثاني: If + ماضي، would + فعل."
+  },
+  "tags": [
+   "point-24",
+   "second conditional"
+  ]
+ },
+ {
+  "id": "gr-071",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q71, p.10",
+  "category": "Grammar: Modals",
+  "subcategory": "wouldn't (refusal)",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "The engine, frozen solid, ______ start.",
+  "options": [
+   {
+    "key": "A",
+    "text": "wouldn't"
+   },
+   {
+    "key": "B",
+    "text": "couldn't"
+   },
+   {
+    "key": "C",
+    "text": "shouldn't"
+   },
+   {
+    "key": "D",
+    "text": "can't"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'couldn't' and D 'can't' are also defensible. Keyed A (refusal).",
+  "explanation": {
+   "correct": "'The engine wouldn't start' expresses a stubborn refusal in the past, typical for machines that will not work.",
+   "wrong": {
+    "B": "'couldn't' expresses inability and is also plausible, which makes the item ambiguous.",
+    "C": "'shouldn't' means it ought not to start, which does not fit.",
+    "D": "'can't' is present tense and clashes with the narrative style."
+   },
+   "concept": "Would/wouldn't can express willingness or refusal; with machines it means 'refused to'.",
+   "tip": "Machine + will not work -> wouldn't.",
+   "ar": "wouldn't للدلالة على رفض الشيء أن يعمل."
+  },
+  "tags": [
+   "point-25",
+   "wouldn't"
+  ]
+ },
+ {
+  "id": "gr-072",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q72, p.11",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "suffix -able",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The suffix \"-able\" added to a verb creates a(n) ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "noun"
+   },
+   {
+    "key": "B",
+    "text": "adjective"
+   },
+   {
+    "key": "C",
+    "text": "verb"
+   },
+   {
+    "key": "D",
+    "text": "adverb"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'-able' attached to a verb gives an adjective: 'read' -> 'readable'.",
+   "wrong": {
+    "A": "A noun suffix would be '-ness', '-ion' or '-ment', not '-able'.",
+    "C": "A verb suffix would be '-ize', '-ify' or '-en'.",
+    "D": "An adverb suffix would be '-ly'."
+   },
+   "concept": "-able/-ible form adjectives meaning 'can be done'.",
+   "tip": "Link each suffix to its word class and learn the common ones.",
+   "ar": "اللاحقة able تكون صفة."
+  },
+  "tags": [
+   "point-26",
+   "suffix"
+  ]
+ },
+ {
+  "id": "gr-074",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q74, p.11",
+  "category": "Grammar: Modals",
+  "subcategory": "suggestion with could",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "What shall we do this evening? We ______ go to the movies.",
+  "options": [
+   {
+    "key": "A",
+    "text": "can"
+   },
+   {
+    "key": "B",
+    "text": "could"
+   },
+   {
+    "key": "C",
+    "text": "must"
+   },
+   {
+    "key": "D",
+    "text": "ought"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'can' is also acceptable for a suggestion. Keyed B 'could'.",
+  "explanation": {
+   "correct": "'We could go to the movies' is the natural reply to 'What shall we do?', a suggestion.",
+   "wrong": {
+    "A": "'can' is also possible for suggestions ('We can go to the movies'), so it is defensible.",
+    "C": "'must' states an obligation, too strong for a casual evening.",
+    "D": "'ought' needs 'to' ('ought to go'), so it is incomplete as printed."
+   },
+   "concept": "Could = polite suggestion or possibility; ought + to = advice.",
+   "tip": "Check whether the modal needs 'to' (ought to, have to, used to).",
+   "ar": "could للاقتراح."
+  },
+  "tags": [
+   "point-27",
+   "could"
+  ]
+ },
+ {
+  "id": "gr-075",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q75, p.11",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "noun after article",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Something is a ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "possible"
+   },
+   {
+    "key": "B",
+    "text": "possibility"
+   },
+   {
+    "key": "C",
+    "text": "possibly"
+   },
+   {
+    "key": "D",
+    "text": "possibleness"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem looks truncated: if the original was 'Something is a possible ____', A would be the key.",
+  "explanation": {
+   "correct": "As printed ('Something is a ____ .'), only the noun 'possibility' fits after the article 'a'.",
+   "wrong": {
+    "A": "'possible' is an adjective and needs a noun after it ('a possible solution').",
+    "C": "'possibly' is an adverb and cannot follow 'a'.",
+    "D": "'possibleness' is rare and not the standard noun."
+   },
+   "concept": "A / an + noun; adjectives (possible) must be followed by a noun.",
+   "tip": "After an article with nothing after the blank, choose a noun.",
+   "ar": "بعد a واسم ناقص نحتاج اسماً: possibility."
+  },
+  "tags": [
+   "point-27",
+   "possibility"
+  ]
+ },
+ {
+  "id": "gr-076",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q76, p.11",
+  "category": "Grammar: Modals",
+  "subcategory": "may / might",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I ______ go to London next week.",
+  "options": [
+   {
+    "key": "A",
+    "text": "may"
+   },
+   {
+    "key": "B",
+    "text": "might"
+   },
+   {
+    "key": "C",
+    "text": "can"
+   },
+   {
+    "key": "D",
+    "text": "both A and B"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'May' and 'might' both express possibility about 'next week'.",
+   "wrong": {
+    "A": "'may' is correct, but 'might' (B) is also correct, so A alone is incomplete.",
+    "B": "'might' is correct, but 'may' (A) is also correct, so B alone is incomplete.",
+    "C": "'can' would express ability or permission rather than possibility."
+   },
+   "concept": "May and might express possibility; can expresses ability or permission.",
+   "tip": "Possibility words come in pairs: may, might (and could).",
+   "ar": "may و might للاحتمال."
+  },
+  "tags": [
+   "point-28",
+   "may",
+   "might"
+  ]
+ },
+ {
+  "id": "gr-077",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q77, p.11",
+  "category": "Grammar: Modals",
+  "subcategory": "obligation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "You ______ turn left now or you'll get a ticket.",
+  "options": [
+   {
+    "key": "A",
+    "text": "must"
+   },
+   {
+    "key": "B",
+    "text": "have to"
+   },
+   {
+    "key": "C",
+    "text": "may"
+   },
+   {
+    "key": "D",
+    "text": "might"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B 'have to' is also correct. Keyed A 'must' (speaker's authority).",
+  "explanation": {
+   "correct": "'Must' expresses strong obligation backed by a warning ('or you'll get a ticket').",
+   "wrong": {
+    "B": "'have to' also expresses obligation and fits, so it is defensible.",
+    "C": "'may' expresses permission or possibility, not obligation.",
+    "D": "'might' expresses weak possibility and cannot carry a warning."
+   },
+   "concept": "Must / have to = obligation; may / might = possibility or permission.",
+   "tip": "Warning with 'or' -> obligation.",
+   "ar": "must للإلزام."
+  },
+  "tags": [
+   "point-28",
+   "must"
+  ]
+ },
+ {
+  "id": "gr-078",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q78, p.11",
+  "category": "Grammar: Modals",
+  "subcategory": "have got to",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "When ______ John got to go?",
+  "options": [
+   {
+    "key": "A",
+    "text": "does"
+   },
+   {
+    "key": "B",
+    "text": "has"
+   },
+   {
+    "key": "C",
+    "text": "is"
+   },
+   {
+    "key": "D",
+    "text": "was"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'When has John got to go?' uses the British 'have got to', meaning 'has to'.",
+   "wrong": {
+    "A": "'does' + 'got' is ungrammatical; the 'does' form needs 'have to'.",
+    "C": "'is' + 'got' does not form a question here.",
+    "D": "'was' + 'got' does not fit the present tense."
+   },
+   "concept": "have got to = have to in British English.",
+   "tip": "'got to' in a question -> has/have before the subject.",
+   "ar": "has got to = has to."
+  },
+  "tags": [
+   "point-28",
+   "have got to"
+  ]
+ },
+ {
+  "id": "gr-079",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q79, p.11",
+  "category": "Grammar: Modals",
+  "subcategory": "needn't",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "We ______ hurry; we have plenty of time.",
+  "options": [
+   {
+    "key": "A",
+    "text": "must not"
+   },
+   {
+    "key": "B",
+    "text": "needn't"
+   },
+   {
+    "key": "C",
+    "text": "couldn't"
+   },
+   {
+    "key": "D",
+    "text": "shouldn't"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "D 'shouldn't' is also acceptable. Keyed B 'needn't'.",
+  "explanation": {
+   "correct": "'Needn't' means it is not necessary: 'We needn't hurry; we have plenty of time.'",
+   "wrong": {
+    "A": "'must not' means prohibition, which contradicts having plenty of time.",
+    "C": "'couldn't' refers to past inability.",
+    "D": "'shouldn't' means it is not advisable; possible but less precise than 'needn't'."
+   },
+   "concept": "Needn't = no necessity; mustn't = prohibition.",
+   "tip": "'Plenty of time' signals no necessity.",
+   "ar": "needn't لعدم الضرورة."
+  },
+  "tags": [
+   "point-28",
+   "needn't"
+  ]
+ },
+ {
+  "id": "gr-080",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q80, p.12",
+  "category": "Grammar: Conjunctions & Connectors",
+  "subcategory": "articles in lists",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Which is the correct expression?",
+  "options": [
+   {
+    "key": "A",
+    "text": "I have a fork and a spoon."
+   },
+   {
+    "key": "B",
+    "text": "I have a fork and spoon."
+   },
+   {
+    "key": "C",
+    "text": "I have a fork, spoon."
+   },
+   {
+    "key": "D",
+    "text": "Both A and B."
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "B is debatable; if the author intended A alone, the key would be A.",
+  "explanation": {
+   "correct": "'A fork and a spoon' and 'a fork and spoon' (a set of two) are both acceptable, so D.",
+   "wrong": {
+    "A": "'a fork and a spoon' is correct, but B is also acceptable.",
+    "B": "'a fork and spoon' is acceptable for a pair used together.",
+    "C": "'a fork, spoon' lacks 'and' and the second article."
+   },
+   "concept": "Repeat the article for separate items; one article can cover a pair treated as one unit.",
+   "tip": "A list needs 'and' before the last item.",
+   "ar": "تكرار الأداة مع الأشياء المنفصلة."
+  },
+  "tags": [
+   "point-28",
+   "articles"
+  ]
+ },
+ {
+  "id": "gr-081",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q81, p.12",
+  "category": "Grammar: Prepositions",
+  "subcategory": "accepted at/to",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I was ______ Harvard.",
+  "options": [
+   {
+    "key": "A",
+    "text": "agreed"
+   },
+   {
+    "key": "B",
+    "text": "accepted at"
+   },
+   {
+    "key": "C",
+    "text": "accepted to"
+   },
+   {
+    "key": "D",
+    "text": "both B and C"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem repaired: PDF prints \"I was _______ at Harvard.\" but options already contain the preposition (accepted at / accepted to), so \"at\" after the blank is removed. Stem repaired.",
+  "explanation": {
+   "correct": "'Accepted at Harvard' and 'accepted to Harvard' are both used, so D.",
+   "wrong": {
+    "A": "'agreed' does not fit: one cannot be 'agreed at' a university.",
+    "B": "'accepted at' is correct, but C is also correct, so B alone is incomplete.",
+    "C": "'accepted to' is correct, but B is also correct, so C alone is incomplete."
+   },
+   "concept": "accepted at/to + institution.",
+   "tip": "If both prepositions are natural, look for 'both'.",
+   "ar": "accepted at أو accepted to."
+  },
+  "tags": [
+   "point-29",
+   "accepted"
+  ]
+ },
+ {
+  "id": "gr-082",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q82, p.12",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "noun after adjective",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The bombs can be aimed with amazing ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "accuracy"
+   },
+   {
+    "key": "B",
+    "text": "an amazing accuracy"
+   },
+   {
+    "key": "C",
+    "text": "accurate"
+   },
+   {
+    "key": "D",
+    "text": "accurately"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Accuracy' is the uncountable noun after 'with amazing'.",
+   "wrong": {
+    "B": "'an amazing accuracy' repeats 'amazing' and adds an article.",
+    "C": "'accurate' is an adjective and cannot be the noun after 'amazing'.",
+    "D": "'accurately' is an adverb and cannot follow an adjective."
+   },
+   "concept": "with + adjective + noun.",
+   "tip": "After a preposition + adjective, choose a noun.",
+   "ar": "accuracy اسم."
+  },
+  "tags": [
+   "point-29",
+   "accuracy"
+  ]
+ },
+ {
+  "id": "gr-083",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q83, p.12",
+  "category": "Grammar: Prepositions",
+  "subcategory": "over (covering)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "He spread the towel ______ his hand.",
+  "options": [
+   {
+    "key": "A",
+    "text": "above"
+   },
+   {
+    "key": "B",
+    "text": "over"
+   },
+   {
+    "key": "C",
+    "text": "in"
+   },
+   {
+    "key": "D",
+    "text": "under"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "D 'under his hand' is also possible depending on the picture (towel beneath the hand). The sentence may be incomplete in the PDF. Keyed B 'over'.",
+  "explanation": {
+   "correct": "'Over his hand' means the towel covers his hand from above, which fits 'spread the towel'.",
+   "wrong": {
+    "A": "'above' means higher than his hand with no contact, so the towel would not be spread on it.",
+    "C": "'in his hand' means held inside the hand, which does not fit 'spread'.",
+    "D": "'under his hand' is possible if the towel lies beneath his hand, but the usual picture of 'spreading a towel' is covering, so it is a weaker fit."
+   },
+   "concept": "Over = covering or on top of; above = higher without contact; under = beneath.",
+   "tip": "Verbs like spread/cover/throw usually go with over.",
+   "ar": "over تعني فوق مع التغطية."
+  },
+  "tags": [
+   "point-29",
+   "over"
+  ]
+ },
+ {
+  "id": "gr-084",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q84, p.12",
+  "category": "Grammar: Prepositions",
+  "subcategory": "under",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "She put her book ______ her pillow.",
+  "options": [
+   {
+    "key": "A",
+    "text": "below"
+   },
+   {
+    "key": "B",
+    "text": "under"
+   },
+   {
+    "key": "C",
+    "text": "above"
+   },
+   {
+    "key": "D",
+    "text": "over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "C 'above' could fit if the book went on a shelf above the pillow. Keyed B 'under' as the common phrase.",
+  "explanation": {
+   "correct": "'Under her pillow' is the usual place people put a book beneath a pillow.",
+   "wrong": {
+    "A": "'below' means at a lower level without touching, so 'below her pillow' does not describe tucking a book away.",
+    "C": "'above her pillow' is possible if the book was put on a shelf over the bed, so it is defensible.",
+    "D": "'over her pillow' would put the book on top of the pillow, which is not the normal meaning of 'put ... over'."
+   },
+   "concept": "Under = directly beneath and often touching; below = lower, usually not touching.",
+   "tip": "Hidden or tucked items go under.",
+   "ar": "under = تحت مباشرة."
+  },
+  "tags": [
+   "point-29",
+   "under"
+  ]
+ },
+ {
+  "id": "gr-085",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q85, p.12",
+  "category": "Grammar: Comparatives & Adverbs",
+  "subcategory": "flat adverb 'fast'",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Zena runs ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "fastly"
+   },
+   {
+    "key": "B",
+    "text": "fast"
+   },
+   {
+    "key": "C",
+    "text": "faster"
+   },
+   {
+    "key": "D",
+    "text": "fasts"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Fast' is a flat adverb: 'runs fast' (it has the same form as the adjective).",
+   "wrong": {
+    "A": "'fastly' does not exist; 'fast' takes no -ly.",
+    "C": "'faster' is a comparative and needs a comparison ('faster than...'), which is not given.",
+    "D": "'fasts' is a verb form (to fast), not an adverb."
+   },
+   "concept": "Fast, hard, late, early are adjectives and adverbs with the same form.",
+   "tip": "Do not add -ly to fast.",
+   "ar": "fast صفة وظرف بنفس الشكل."
+  },
+  "tags": [
+   "point-29",
+   "fast"
+  ]
+ },
+ {
+  "id": "gr-086",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q86, p.12",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "collocation: heavy smoker",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "He is a ______ smoker.",
+  "options": [
+   {
+    "key": "A",
+    "text": "big"
+   },
+   {
+    "key": "B",
+    "text": "heavy"
+   },
+   {
+    "key": "C",
+    "text": "large"
+   },
+   {
+    "key": "D",
+    "text": "great"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'big smoker' is also heard informally. Keyed B 'heavy smoker' (standard).",
+  "explanation": {
+   "correct": "'Heavy smoker' is the standard collocation for someone who smokes a lot.",
+   "wrong": {
+    "A": "'big smoker' is heard in casual speech, so it is a defensible but less standard choice.",
+    "C": "'large smoker' describes a big person, not the amount smoked.",
+    "D": "'great smoker' sounds like admiration and is not the usual collocation."
+   },
+   "concept": "Heavy goes with smoker, drinker, traffic, rain.",
+   "tip": "Learn collocations as chunks.",
+   "ar": "heavy smoker = مدخن شره."
+  },
+  "tags": [
+   "point-30",
+   "collocation"
+  ]
+ },
+ {
+  "id": "gr-087",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q87, p.13",
+  "category": "Grammar: Agreement & Countability",
+  "subcategory": "piece of advice",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I want to give you a ______ of advice.",
+  "options": [
+   {
+    "key": "A",
+    "text": "an"
+   },
+   {
+    "key": "B",
+    "text": "piece"
+   },
+   {
+    "key": "C",
+    "text": "some"
+   },
+   {
+    "key": "D",
+    "text": "bit"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "D 'a bit of advice' is also correct (informal). Keyed B 'piece' as the standard unit word.",
+  "explanation": {
+   "correct": "'A piece of advice' is the standard way to count the uncountable noun 'advice'.",
+   "wrong": {
+    "A": "'an of advice' is ungrammatical: 'a/an' is followed by a noun, not 'of'.",
+    "C": "'a some of advice' mixes two determiners.",
+    "D": "'a bit of advice' is also correct in informal English, which makes it defensible."
+   },
+   "concept": "Uncountable nouns take a unit word: a piece/bit/word of advice.",
+   "tip": "Words like advice, news, information need 'a piece of'.",
+   "ar": "a piece of advice للعدّ."
+  },
+  "tags": [
+   "point-30",
+   "piece of"
+  ]
+ },
+ {
+  "id": "gr-088",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q88, p.13",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "do/take an exam",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Did you ______ an exam yesterday?",
+  "options": [
+   {
+    "key": "A",
+    "text": "make"
+   },
+   {
+    "key": "B",
+    "text": "do"
+   },
+   {
+    "key": "C",
+    "text": "take"
+   },
+   {
+    "key": "D",
+    "text": "both B and C"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take an exam' and 'do an exam' are both used, so D.",
+   "wrong": {
+    "A": "'make an exam' means to write the questions, not to sit it.",
+    "B": "'do' is correct (especially British), but 'take' (C) is also correct, so B alone is incomplete.",
+    "C": "'take' is correct, but 'do' (B) is also correct, so C alone is incomplete."
+   },
+   "concept": "Sit, take or do an exam; make an exam = create it.",
+   "tip": "Use make for creating, take/do for sitting an exam.",
+   "ar": "take an exam أو do an exam."
+  },
+  "tags": [
+   "point-30",
+   "exam"
+  ]
+ },
+ {
+  "id": "gr-089",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q89, p.13",
+  "category": "Grammar: Tenses",
+  "subcategory": "past continuous passive",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "We couldn't use our car because it ______ repaired.",
+  "options": [
+   {
+    "key": "A",
+    "text": "was"
+   },
+   {
+    "key": "B",
+    "text": "was being"
+   },
+   {
+    "key": "C",
+    "text": "is being"
+   },
+   {
+    "key": "D",
+    "text": "had been"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "A 'was repaired' is also defensible (as a reason in the past) and C is acceptable if the repair continues. Keyed B.",
+  "explanation": {
+   "correct": "'It was being repaired' explains why they could not use the car at that time: the repair was still in progress.",
+   "wrong": {
+    "A": "'was repaired' says the repair was finished, which would make the car usable.",
+    "C": "'is being repaired' is present tense, clashing with 'couldn't'; it is only fine if the repair is still going on now.",
+    "D": "'had been repaired' says the repair was done before then, which would have allowed them to use the car."
+   },
+   "concept": "Past continuous passive: was/were being + past participle.",
+   "tip": "'Couldn't use ... because' + ongoing repair -> was being repaired.",
+   "ar": "was being repaired = كانت تُصلَّح."
+  },
+  "tags": [
+   "point-31",
+   "passive"
+  ]
+ },
+ {
+  "id": "gr-090",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q90, p.13",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "affect vs effect",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I don’t know what ______ the new law will have.",
+  "options": [
+   {
+    "key": "A",
+    "text": "affect"
+   },
+   {
+    "key": "B",
+    "text": "effect"
+   },
+   {
+    "key": "C",
+    "text": "affects"
+   },
+   {
+    "key": "D",
+    "text": "effective"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After 'what', the noun 'effect' fits: 'what effect the law will have'.",
+   "wrong": {
+    "A": "'affect' is a verb meaning to influence, not a noun.",
+    "C": "'affects' is a third-person verb form.",
+    "D": "'effective' is an adjective meaning successful."
+   },
+   "concept": "Effect = noun (result); affect = verb (influence).",
+   "tip": "Noun slot after 'what' -> effect.",
+   "ar": "effect اسم وaffect فعل."
+  },
+  "tags": [
+   "point-32",
+   "effect"
+  ]
+ },
+ {
+  "id": "gr-091",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q91, p.13",
+  "category": "Grammar: Conjunctions & Connectors",
+  "subcategory": "for all + noun",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "______ his faults, he is a good father.",
+  "options": [
+   {
+    "key": "A",
+    "text": "For all"
+   },
+   {
+    "key": "B",
+    "text": "At all"
+   },
+   {
+    "key": "C",
+    "text": "All in all"
+   },
+   {
+    "key": "D",
+    "text": "All around"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'For all his faults' means 'despite his faults', matching the contrast with 'he is a good father'.",
+   "wrong": {
+    "B": "'At all' appears in negatives ('not at all') and does not mean despite.",
+    "C": "'All in all' means 'in general' and is followed by a comma, not 'his faults'.",
+    "D": "'All around' means everywhere, which does not fit."
+   },
+   "concept": "For all + noun = in spite of.",
+   "tip": "Contrast with 'a good father' -> a concession phrase.",
+   "ar": "for all = رغم."
+  },
+  "tags": [
+   "point-32",
+   "for all"
+  ]
+ },
+ {
+  "id": "gr-092",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q92, p.13",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "formal spelling",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Which is the correct formal spelling?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Alright"
+   },
+   {
+    "key": "B",
+    "text": "All right"
+   },
+   {
+    "key": "C",
+    "text": "Al-right"
+   },
+   {
+    "key": "D",
+    "text": "Allright"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'All right' (two words) is the formal spelling.",
+   "wrong": {
+    "A": "'Alright' is common in informal writing but is not accepted in formal writing.",
+    "C": "'Al-right' is not a word.",
+    "D": "'Allright' is not a word."
+   },
+   "concept": "Formal English writes all right as two words; alright is informal.",
+   "tip": "The question says 'formal': choose the traditional form.",
+   "ar": "all right بكلمتين في الكتابة الرسمية."
+  },
+  "tags": [
+   "point-32",
+   "point-33",
+   "spelling"
+  ]
+ },
+ {
+  "id": "gr-093",
+  "source": "Elhussieny_90_ecl.pdf",
+  "sourceRef": "Q93, p.13",
+  "category": "Grammar: Word Forms & Vocabulary",
+  "subcategory": "already vs all ready",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "John has ______ seen the movie.",
+  "options": [
+   {
+    "key": "A",
+    "text": "all ready"
+   },
+   {
+    "key": "B",
+    "text": "already"
+   },
+   {
+    "key": "C",
+    "text": "allready"
+   },
+   {
+    "key": "D",
+    "text": "ready"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Already' is the adverb meaning 'before now': 'has already seen the movie'.",
+   "wrong": {
+    "A": "'all ready' means everyone is prepared, which does not fit 'has ... seen'.",
+    "C": "'allready' is not a word.",
+    "D": "'ready' is an adjective and cannot follow 'has' before 'seen'."
+   },
+   "concept": "Already = adverb of time; all ready = everyone prepared.",
+   "tip": "Adverb between has and the past participle.",
+   "ar": "already ظرف زمن."
+  },
+  "tags": [
+   "point-33",
+   "already"
+  ]
+ }
+]

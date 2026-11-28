@@ -1,0 +1,2575 @@
+[
+ {
+  "id": "vm-001",
+  "word": "accurate",
+  "pos": "adjective",
+  "definition": "Correct and exact, with no mistakes.",
+  "arabic": "دقيق / صحيح",
+  "examples": [
+   "The report gave an accurate account of what happened.",
+   "Is your watch accurate to the second?"
+  ],
+  "synonyms": [
+   "exact",
+   "precise",
+   "correct"
+  ],
+  "antonyms": [
+   "inaccurate",
+   "wrong"
+  ],
+  "difficulty": "easy",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Fair and Square ….. Accurate'",
+  "blankForms": [
+   "accurate"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The pairing 'Fair and Square = Accurate' is the student's recall; 'fair and square' normally means honestly/legitimately. 'Accurate' itself is a valid word and is defined here."
+ },
+ {
+  "id": "vm-002",
+  "word": "fair and square",
+  "pos": "idiom",
+  "definition": "Honestly and according to the rules, without cheating.",
+  "arabic": "بنزاهة / بشكل عادل وصريح",
+  "examples": [
+   "She won the race fair and square, so nobody can complain.",
+   "He beat his rival fair and square in the final."
+  ],
+  "synonyms": [
+   "honestly",
+   "legitimately"
+  ],
+  "antonyms": [
+   "unfairly",
+   "by cheating"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Fair and Square ….. Accurate'",
+  "blankForms": [
+   "fair and square"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF lists 'Accurate' as the answer, but the idiom means 'honestly / legitimately'. Meaning given here is the standard one; recall pairing is loose."
+ },
+ {
+  "id": "vm-003",
+  "word": "colossal",
+  "pos": "adjective",
+  "definition": "Extremely large; enormous.",
+  "arabic": "ضخم / هائل",
+  "examples": [
+   "The colossal statue towered over the square.",
+   "They built a colossal dam across the river."
+  ],
+  "synonyms": [
+   "gigantic",
+   "enormous",
+   "huge"
+  ],
+  "antonyms": [
+   "tiny",
+   "minute"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Colossal ….. Gigantic'",
+  "blankForms": [
+   "colossal"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-004",
+  "word": "gigantic",
+  "pos": "adjective",
+  "definition": "Very large in size, much bigger than usual.",
+  "arabic": "عملاق / ضخم جدا",
+  "examples": [
+   "A gigantic wave rolled toward the beach.",
+   "The company made a gigantic profit last year."
+  ],
+  "synonyms": [
+   "colossal",
+   "huge",
+   "massive"
+  ],
+  "antonyms": [
+   "tiny",
+   "small"
+  ],
+  "difficulty": "easy",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Colossal ….. Gigantic'",
+  "blankForms": [
+   "gigantic"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-005",
+  "word": "bizarre",
+  "pos": "adjective",
+  "definition": "Very strange or unusual; hard to explain.",
+  "arabic": "غريب / شاذ",
+  "examples": [
+   "It was a bizarre coincidence that we met in the same small town.",
+   "He wore a bizarre hat covered in feathers."
+  ],
+  "synonyms": [
+   "strange",
+   "weird",
+   "odd"
+  ],
+  "antonyms": [
+   "normal",
+   "ordinary"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Bizarre …. Eccentric'",
+  "blankForms": [
+   "bizarre"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-006",
+  "word": "eccentric",
+  "pos": "adjective",
+  "definition": "Behaving in an unusual way that differs from what most people do, often in a harmless way.",
+  "arabic": "غريب الأطوار",
+  "examples": [
+   "Their eccentric uncle keeps a goat in his kitchen.",
+   "She is an eccentric artist who paints only at night."
+  ],
+  "synonyms": [
+   "odd",
+   "unconventional",
+   "quirky"
+  ],
+  "antonyms": [
+   "conventional",
+   "ordinary"
+  ],
+  "difficulty": "medium",
+  "category": "Behaviour & Personality",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Bizarre …. Eccentric'",
+  "blankForms": [
+   "eccentric"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-007",
+  "word": "drizzle",
+  "pos": "verb",
+  "definition": "To rain lightly in very small drops.",
+  "arabic": "يرذّ / يمطر مطرا خفيفا",
+  "examples": [
+   "It drizzled all morning, so we stayed inside.",
+   "The sky drizzled over the hills as we walked."
+  ],
+  "synonyms": [
+   "sprinkle",
+   "spit"
+  ],
+  "antonyms": [
+   "pour",
+   "pelt"
+  ],
+  "difficulty": "easy",
+  "category": "Weather & Nature",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Drizzled …. Rain'",
+  "blankForms": [
+   "drizzled",
+   "drizzle"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-008",
+  "word": "thunderstorm",
+  "pos": "noun",
+  "definition": "A storm with thunder, lightning and heavy rain.",
+  "arabic": "عاصفة رعدية",
+  "examples": [
+   "A violent thunderstorm knocked out the power.",
+   "We took shelter from the thunderstorm under a bridge."
+  ],
+  "synonyms": [
+   "storm"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Weather & Nature",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Thunder Shower …. Storm'",
+  "blankForms": [
+   "thunderstorm"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "PDF writes 'Thunder Shower …. Storm'; 'thunder shower' is a less common term, 'thunderstorm' is the standard word, so it is defined here."
+ },
+ {
+  "id": "vm-009",
+  "word": "famine",
+  "pos": "noun",
+  "definition": "A severe shortage of food in a region that causes widespread hunger and death.",
+  "arabic": "مجاعة",
+  "examples": [
+   "The war led to a terrible famine in the region.",
+   "Aid agencies are trying to prevent famine."
+  ],
+  "synonyms": [
+   "starvation",
+   "food shortage"
+  ],
+  "antonyms": [
+   "abundance",
+   "plenty"
+  ],
+  "difficulty": "medium",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Lack of Food …. Famine'",
+  "blankForms": [
+   "famine"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-010",
+  "word": "concise",
+  "pos": "adjective",
+  "definition": "Giving a lot of information in a few words; brief and clear.",
+  "arabic": "موجز / مختصر",
+  "examples": [
+   "Please write a concise summary of the article.",
+   "His answer was short and concise."
+  ],
+  "synonyms": [
+   "brief",
+   "succinct"
+  ],
+  "antonyms": [
+   "wordy",
+   "long-winded"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Nutshell ….. concise'",
+  "blankForms": [
+   "concise"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-011",
+  "word": "in a nutshell",
+  "pos": "idiom",
+  "definition": "In a few words; to sum up briefly.",
+  "arabic": "باختصار / في كلمة واحدة",
+  "examples": [
+   "In a nutshell, the plan failed because we ran out of money.",
+   "Can you tell me the story in a nutshell?"
+  ],
+  "synonyms": [
+   "briefly",
+   "in short"
+  ],
+  "antonyms": [
+   "at length"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Nutshell ….. concise'",
+  "blankForms": [
+   "in a nutshell"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-012",
+  "word": "emerge",
+  "pos": "verb",
+  "definition": "To come out from somewhere or become known after being hidden or after a difficult time.",
+  "arabic": "يظهر / يخرج",
+  "examples": [
+   "After the divorce she emerged as a stronger person.",
+   "A new leader emerged from the crisis."
+  ],
+  "synonyms": [
+   "appear",
+   "come out",
+   "surface"
+  ],
+  "antonyms": [
+   "disappear",
+   "vanish"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'After Divorce she ….. Emerged'",
+  "blankForms": [
+   "emerged",
+   "emerge",
+   "emerges"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "Only the answer 'Emerged' is written; the rest of the sentence is recalled loosely, so the exact sentence is unknown."
+ },
+ {
+  "id": "vm-013",
+  "word": "last straw",
+  "pos": "idiom",
+  "definition": "The final problem in a series that makes you unable to tolerate a situation any longer.",
+  "arabic": "القشة التي قصمت ظهر البعير",
+  "examples": [
+   "When he forgot my birthday again, it was the last straw.",
+   "The rude comment was the last straw, so she resigned."
+  ],
+  "synonyms": [
+   "breaking point"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Last Straw ….. Last. Solution'",
+  "blankForms": [
+   "last straw"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF pairs it with 'Last. Solution'; the real meaning is 'the final annoyance that breaks your patience', not 'last solution'."
+ },
+ {
+  "id": "vm-014",
+  "word": "flourish",
+  "pos": "verb",
+  "definition": "To grow or develop well and be successful.",
+  "arabic": "يزدهر / ينمو",
+  "examples": [
+   "Children flourish when they feel safe and loved.",
+   "Small businesses flourished in the town."
+  ],
+  "synonyms": [
+   "thrive",
+   "prosper",
+   "bloom"
+  ],
+  "antonyms": [
+   "wither",
+   "decline"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Children Like to ….. Flourish'",
+  "blankForms": [
+   "flourish",
+   "flourished",
+   "flourishes"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The stem 'Children Like to …..' and the answer 'Flourish' are garbled; the word is defined but the original sentence is uncertain."
+ },
+ {
+  "id": "vm-015",
+  "word": "promote",
+  "pos": "verb",
+  "definition": "To help something grow or become more active; or to raise someone to a higher job.",
+  "arabic": "يعزز / يروّج / يرقّي",
+  "examples": [
+   "The university promotes research in science.",
+   "She was promoted to manager after two years."
+  ],
+  "synonyms": [
+   "encourage",
+   "advance",
+   "boost"
+  ],
+  "antonyms": [
+   "demote",
+   "discourage"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'University …. Promote'",
+  "blankForms": [
+   "promotes",
+   "promoted",
+   "promote"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The stem 'University ….' is incomplete; only the answer 'Promote' is given."
+ },
+ {
+  "id": "vm-016",
+  "word": "encounter",
+  "pos": "verb",
+  "definition": "To meet someone or something unexpectedly; to come across.",
+  "arabic": "يصادف / يواجه",
+  "examples": [
+   "We encountered a large crowd outside the stadium.",
+   "Hikers may encounter bears in this area."
+  ],
+  "synonyms": [
+   "come across",
+   "run into",
+   "meet"
+  ],
+  "antonyms": [
+   "avoid"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Ran Into Crowd …. Encountered'",
+  "blankForms": [
+   "encountered",
+   "encounter",
+   "encounters"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-017",
+  "word": "seldom",
+  "pos": "adverb",
+  "definition": "Not often; rarely.",
+  "arabic": "نادرا",
+  "examples": [
+   "I seldom eat fast food.",
+   "They seldom visit us on weekends."
+  ],
+  "synonyms": [
+   "rarely",
+   "hardly ever"
+  ],
+  "antonyms": [
+   "often",
+   "frequently"
+  ],
+  "difficulty": "easy",
+  "category": "Adverbs & Frequency",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Seldom ….. Have I seen'",
+  "blankForms": [
+   "seldom"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-018",
+  "word": "redecorate",
+  "pos": "verb",
+  "definition": "To change the paint, wallpaper or furniture of a room to make it look new.",
+  "arabic": "يعيد تزيين / يجدد الديكور",
+  "examples": [
+   "We are going to redecorate the living room this summer.",
+   "They redecorated the whole house before moving in."
+  ],
+  "synonyms": [
+   "renovate",
+   "fix up",
+   "do up"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Redocorate …. Fix it up'",
+  "blankForms": [
+   "redecorate",
+   "redecorated"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "Spelled 'Redocorate' in the PDF and followed by unreadable Arabic-in-Latin text ('a5r klam !'); answer 'Fix it up' kept."
+ },
+ {
+  "id": "vm-019",
+  "word": "exhaustive",
+  "pos": "adjective",
+  "definition": "Complete and thorough; covering every possible detail.",
+  "arabic": "شامل / مستفيض",
+  "examples": [
+   "The police carried out an exhaustive investigation.",
+   "She made an exhaustive list of every cost."
+  ],
+  "synonyms": [
+   "thorough",
+   "comprehensive"
+  ],
+  "antonyms": [
+   "incomplete",
+   "superficial"
+  ],
+  "difficulty": "hard",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Investigaton ….. Exhaustive'",
+  "blankForms": [
+   "exhaustive"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-020",
+  "word": "at large",
+  "pos": "idiom",
+  "definition": "Free and not yet captured (used of a criminal or dangerous animal).",
+  "arabic": "هارب / طليق",
+  "examples": [
+   "The prisoner is still at large after escaping last night.",
+   "Police warned that the dangerous man was at large."
+  ],
+  "synonyms": [
+   "on the loose",
+   "on the run"
+  ],
+  "antonyms": [
+   "captured",
+   "in custody"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'The Criminal at large ….. On the Run'",
+  "blankForms": [
+   "at large"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-021",
+  "word": "on the run",
+  "pos": "idiom",
+  "definition": "Trying to escape or avoid being caught.",
+  "arabic": "هارب",
+  "examples": [
+   "The thief has been on the run for three weeks.",
+   "He is on the run from the police."
+  ],
+  "synonyms": [
+   "fugitive",
+   "escaping"
+  ],
+  "antonyms": [
+   "captured"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'The Criminal at large ….. On the Run'",
+  "blankForms": [
+   "on the run"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-022",
+  "word": "secede",
+  "pos": "verb",
+  "definition": "To formally withdraw from a country, state or organisation.",
+  "arabic": "ينفصل / ينسحب رسميا",
+  "examples": [
+   "Several states tried to secede from the union.",
+   "The region voted to secede and form its own country."
+  ],
+  "synonyms": [
+   "separate",
+   "break away",
+   "withdraw"
+  ],
+  "antonyms": [
+   "join",
+   "unite"
+  ],
+  "difficulty": "hard",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Secede ….. Separate'",
+  "blankForms": [
+   "secede",
+   "seceded"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-023",
+  "word": "exploitation",
+  "pos": "noun",
+  "definition": "Unfair use of someone or something for your own benefit, especially treating workers or children badly.",
+  "arabic": "استغلال",
+  "examples": [
+   "Child exploitation is a serious crime.",
+   "The union fights the exploitation of workers."
+  ],
+  "synonyms": [
+   "abuse",
+   "misuse"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Trafficking and ….. of the children'",
+  "blankForms": [
+   "exploitation"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-024",
+  "word": "trafficking",
+  "pos": "noun",
+  "definition": "The illegal buying and selling of people or goods such as drugs.",
+  "arabic": "الاتجار (غير المشروع)",
+  "examples": [
+   "Human trafficking is a crime that ruins many lives.",
+   "He was arrested for drug trafficking."
+  ],
+  "synonyms": [
+   "smuggling"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Trafficking and ….. of the children'",
+  "blankForms": [
+   "trafficking"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-025",
+  "word": "debrief",
+  "pos": "verb",
+  "definition": "To question someone officially about a task or mission they have just completed.",
+  "arabic": "يستجوب بعد مهمة / يستخلص المعلومات",
+  "examples": [
+   "The intelligence officer debriefed the agent after the mission.",
+   "We will debrief the team on Monday."
+  ],
+  "synonyms": [
+   "interview",
+   "question"
+  ],
+  "antonyms": [
+   "brief"
+  ],
+  "difficulty": "hard",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Intelligence officer .... debrief'",
+  "blankForms": [
+   "debriefed",
+   "debrief"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-026",
+  "word": "take with a grain of salt",
+  "pos": "idiom",
+  "definition": "To not completely believe something because it may not be true.",
+  "arabic": "خذه بحذر / لا تصدقه بالكامل",
+  "examples": [
+   "You should take his promises with a grain of salt.",
+   "Take online reviews with a grain of salt."
+  ],
+  "synonyms": [
+   "be sceptical"
+  ],
+  "antonyms": [
+   "believe fully"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'idiom … grain of salt'",
+  "blankForms": [
+   "with a grain of salt"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-027",
+  "word": "deduce",
+  "pos": "verb",
+  "definition": "To reach a conclusion by reasoning from facts or evidence.",
+  "arabic": "يستنتج",
+  "examples": [
+   "Ibn Khaldun deduced the causes of social change from history.",
+   "From the footprints, the detective deduced that two people had been there."
+  ],
+  "synonyms": [
+   "infer",
+   "conclude",
+   "work out"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Ibn Khaldon …… deduced'",
+  "blankForms": [
+   "deduced",
+   "deduce"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-028",
+  "word": "curtail",
+  "pos": "verb",
+  "definition": "To reduce or limit something, or cut it short.",
+  "arabic": "يقلّص / يحدّ من",
+  "examples": [
+   "The rules were changed to curtail the risk of injury.",
+   "The government curtailed spending to cut debt."
+  ],
+  "synonyms": [
+   "reduce",
+   "cut back",
+   "limit"
+  ],
+  "antonyms": [
+   "extend",
+   "increase"
+  ],
+  "difficulty": "hard",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'risk of injury ….. curtail'",
+  "blankForms": [
+   "curtail",
+   "curtailed"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF line 'risk of injury ….. curtail' is a fragment; the answer 'curtail' is clear but the full sentence is unknown."
+ },
+ {
+  "id": "vm-029",
+  "word": "figure out",
+  "pos": "phrasal verb",
+  "definition": "To understand or find the answer to something by thinking.",
+  "arabic": "يكتشف / يفهم",
+  "examples": [
+   "I can't figure out how this machine works.",
+   "She finally figured out the answer to the riddle."
+  ],
+  "synonyms": [
+   "work out",
+   "solve",
+   "understand"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Figuring ….. Out'",
+  "blankForms": [
+   "figure out",
+   "figured out",
+   "figuring out"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-030",
+  "word": "fishy",
+  "pos": "adjective",
+  "definition": "Seeming dishonest or suspicious.",
+  "arabic": "مريب / مشبوه",
+  "examples": [
+   "Something fishy is going on in this office.",
+   "His story sounded fishy, so the police checked it."
+  ],
+  "synonyms": [
+   "suspicious",
+   "dubious"
+  ],
+  "antonyms": [
+   "trustworthy"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Fishy ….. Felt something Suspicious / Strange'",
+  "blankForms": [
+   "fishy"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-031",
+  "word": "horse around",
+  "pos": "phrasal verb",
+  "definition": "To play roughly or foolishly, usually in a way that can cause an accident.",
+  "arabic": "يعبث / يلعب بخشونة",
+  "examples": [
+   "He injured his back horsing around with his friends.",
+   "Stop horsing around near the pool."
+  ],
+  "synonyms": [
+   "mess around",
+   "fool around",
+   "play around"
+  ],
+  "antonyms": [
+   "behave"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Listening : Injured his back For Horsing around'",
+  "blankForms": [
+   "horsing around",
+   "horse around"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "Listening recall: the written answer 'Aimlessly / play around' is garbled; 'play around' fits, 'aimlessly' is only a loose match."
+ },
+ {
+  "id": "vm-032",
+  "word": "seize an advantage",
+  "pos": "collocation",
+  "definition": "To make use quickly of a chance or a favourable situation.",
+  "arabic": "ينتهز الفرصة",
+  "examples": [
+   "You should seize the advantage while the market is rising.",
+   "She seized an advantage when her rival made a mistake."
+  ],
+  "synonyms": [
+   "take advantage of",
+   "exploit"
+  ],
+  "antonyms": [
+   "miss"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Seized at ….. You Should Talk advantage of it'",
+  "blankForms": [
+   "seize the advantage",
+   "seized an advantage"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF line 'Seized at ….. You Should Talk advantage of it' is garbled; the intended phrase is probably 'take advantage of it'."
+ },
+ {
+  "id": "vm-033",
+  "word": "high and dry",
+  "pos": "idiom",
+  "definition": "Left without help or money in a difficult situation.",
+  "arabic": "متروك بلا عون",
+  "examples": [
+   "When his partner quit, he was left high and dry.",
+   "The storm left the boats high and dry on the beach."
+  ],
+  "synonyms": [
+   "abandoned",
+   "stranded"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Listening : Left me Hard and Dry ….. She was abandoned'",
+  "blankForms": [
+   "high and dry"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student wrote 'Hard and Dry'; the real idiom is 'left high and dry'. Meaning matches the answer 'abandoned'."
+ },
+ {
+  "id": "vm-034",
+  "word": "give it a go",
+  "pos": "idiom",
+  "definition": "To try something even if you are unsure it will work.",
+  "arabic": "جرّبها / حاول",
+  "examples": [
+   "It's risky, but you should give it a go.",
+   "I've never skied, but I'll give it a go."
+  ],
+  "synonyms": [
+   "try",
+   "have a try"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'it's risky, you should give it a ….. go'",
+  "blankForms": [
+   "give it a go"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-035",
+  "word": "on the ball",
+  "pos": "idiom",
+  "definition": "Quick to understand and react; alert and well informed.",
+  "arabic": "متيقظ / سريع البديهة",
+  "examples": [
+   "Our manager is always on the ball.",
+   "You need to be on the ball in this job."
+  ],
+  "synonyms": [
+   "alert",
+   "sharp"
+  ],
+  "antonyms": [
+   "inattentive",
+   "slow"
+  ],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'On the ball …… isn’t attentive'",
+  "blankForms": [
+   "on the ball"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF answer 'isn't attentive' is the OPPOSITE of the idiom's real meaning (alert); likely a recall error or a negative form in the original question."
+ },
+ {
+  "id": "vm-036",
+  "word": "stall",
+  "pos": "verb",
+  "definition": "(Of a vehicle or engine) to stop working suddenly.",
+  "arabic": "يتعطل / يتوقف فجأة",
+  "examples": [
+   "The car stalled in the middle of the junction.",
+   "My engine stalls whenever it is very cold."
+  ],
+  "synonyms": [
+   "break down",
+   "cut out"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Car Stalled ….. Immobile'",
+  "blankForms": [
+   "stalled",
+   "stalls",
+   "stall"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-037",
+  "word": "immobile",
+  "pos": "adjective",
+  "definition": "Not moving or unable to move.",
+  "arabic": "ثابت / لا يتحرك",
+  "examples": [
+   "The stalled car sat immobile on the road.",
+   "She stood immobile with fear."
+  ],
+  "synonyms": [
+   "motionless",
+   "stationary"
+  ],
+  "antonyms": [
+   "mobile",
+   "moving"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Car Stalled ….. Immobile'",
+  "blankForms": [
+   "immobile"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-038",
+  "word": "break out",
+  "pos": "phrasal verb",
+  "definition": "(Of a fire, war or disease) to start suddenly.",
+  "arabic": "يندلع",
+  "examples": [
+   "A fire broke out after the earthquake.",
+   "War broke out in 1939."
+  ],
+  "synonyms": [
+   "erupt",
+   "start"
+  ],
+  "antonyms": [
+   "end"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Fire ... after earthquake …… Broke out'",
+  "blankForms": [
+   "broke out",
+   "break out",
+   "breaks out"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-039",
+  "word": "inflate",
+  "pos": "verb",
+  "definition": "To fill something with air or gas so it becomes bigger.",
+  "arabic": "ينفخ",
+  "examples": [
+   "Inflate the tyre before you ride the bike.",
+   "He inflated the balloon with a pump."
+  ],
+  "synonyms": [
+   "pump up",
+   "blow up"
+  ],
+  "antonyms": [
+   "deflate"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'InKlate tire …… Fill the Tire with air'",
+  "blankForms": [
+   "inflate",
+   "inflated"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "Spelled 'InKlate' in the PDF; read as 'inflate' because the answer is 'Fill the Tire with air'."
+ },
+ {
+  "id": "vm-040",
+  "word": "anchor",
+  "pos": "noun",
+  "definition": "A heavy metal object lowered from a ship to keep it in place.",
+  "arabic": "مرساة",
+  "examples": [
+   "The captain dropped the anchor near the harbour.",
+   "The ship lifted its anchor at dawn."
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Ship …. Anchor'",
+  "blankForms": [
+   "anchor"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-041",
+  "word": "on borrowed time",
+  "pos": "idiom",
+  "definition": "Living or existing longer than expected, likely to end soon.",
+  "arabic": "على وشك النهاية / في وقت مستقطع",
+  "examples": [
+   "The old patient was living on borrowed time.",
+   "The failing shop is on borrowed time."
+  ],
+  "synonyms": [],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Hospital …. Borrowed time'",
+  "blankForms": [
+   "on borrowed time"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-042",
+  "word": "irritated",
+  "pos": "adjective",
+  "definition": "Slightly angry or annoyed.",
+  "arabic": "منزعج / مستاء",
+  "examples": [
+   "He got irritated with his friend for being late.",
+   "She felt irritated by the constant noise."
+  ],
+  "synonyms": [
+   "annoyed",
+   "cross"
+  ],
+  "antonyms": [
+   "pleased",
+   "calm"
+  ],
+  "difficulty": "easy",
+  "category": "Behaviour & Personality",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'He got annoyed with his friend ….. Irritated'",
+  "blankForms": [
+   "irritated"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-043",
+  "word": "annoyed",
+  "pos": "adjective",
+  "definition": "Slightly angry about something.",
+  "arabic": "منزعج",
+  "examples": [
+   "He was annoyed with his friend for breaking the promise.",
+   "I'm annoyed that the train is late."
+  ],
+  "synonyms": [
+   "irritated",
+   "upset"
+  ],
+  "antonyms": [
+   "pleased"
+  ],
+  "difficulty": "easy",
+  "category": "Behaviour & Personality",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'He got annoyed with his friend ….. Irritated'",
+  "blankForms": [
+   "annoyed"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-044",
+  "word": "slot",
+  "pos": "noun",
+  "definition": "A long narrow opening that you put something into.",
+  "arabic": "فتحة ضيقة",
+  "examples": [
+   "Put the coin in the slot to start the machine.",
+   "He pushed the letter through the slot in the door."
+  ],
+  "synonyms": [
+   "opening",
+   "groove"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Slot ….. in a narrow hole'",
+  "blankForms": [
+   "slot"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-045",
+  "word": "diligent",
+  "pos": "adjective",
+  "definition": "Careful and hard-working.",
+  "arabic": "مجتهد / مثابر",
+  "examples": [
+   "She is a diligent student who never skips homework.",
+   "The diligent workers finished early."
+  ],
+  "synonyms": [
+   "hard-working",
+   "industrious"
+  ],
+  "antonyms": [
+   "lazy",
+   "careless"
+  ],
+  "difficulty": "medium",
+  "category": "Behaviour & Personality",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Carful and hard working …. Diligent'",
+  "blankForms": [
+   "diligent"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-046",
+  "word": "avert",
+  "pos": "verb",
+  "definition": "To prevent something bad from happening, or to turn away your eyes.",
+  "arabic": "يتجنب / يمنع",
+  "examples": [
+   "Humanitarians urge action to avert starvation in Somalia.",
+   "The pilot averted a crash by turning sharply."
+  ],
+  "synonyms": [
+   "prevent",
+   "avoid",
+   "ward off"
+  ],
+  "antonyms": [
+   "cause"
+  ],
+  "difficulty": "hard",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Humanitarians urge to …… Starvation the Somalian …… avert'",
+  "blankForms": [
+   "avert",
+   "averted"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-047",
+  "word": "starvation",
+  "pos": "noun",
+  "definition": "Suffering or death caused by not having enough food.",
+  "arabic": "جوع شديد / تضور",
+  "examples": [
+   "Thousands face starvation because of the drought.",
+   "Aid arrived just in time to stop starvation."
+  ],
+  "synonyms": [
+   "hunger"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Starvation the Somalian'",
+  "blankForms": [
+   "starvation"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-048",
+  "word": "humanitarian",
+  "pos": "noun",
+  "definition": "A person who works to improve people's lives and reduce suffering.",
+  "arabic": "إنساني / عامل إغاثة",
+  "examples": [
+   "Humanitarians urged the world to help the refugees.",
+   "The humanitarian won an award for her work."
+  ],
+  "synonyms": [
+   "philanthropist"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "News & Society",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Humanitarians urge to …'",
+  "blankForms": [
+   "humanitarians",
+   "humanitarian"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-049",
+  "word": "goosebumps",
+  "pos": "noun",
+  "definition": "Small bumps on your skin caused by cold or strong feeling.",
+  "arabic": "قشعريرة",
+  "examples": [
+   "The cold wind gave me goosebumps.",
+   "The music gave her goosebumps."
+  ],
+  "synonyms": [
+   "gooseflesh"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Goosebumps ….. Cold'",
+  "blankForms": [
+   "goosebumps"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF line 'Goosebumps ….. Cold' gives only 'Cold' as a cause; the second possible cause (fear/emotion) is not recorded."
+ },
+ {
+  "id": "vm-050",
+  "word": "commence",
+  "pos": "verb",
+  "definition": "To begin or start (formal).",
+  "arabic": "يبدأ",
+  "examples": [
+   "Let's commence the meeting.",
+   "The ceremony will commence at noon."
+  ],
+  "synonyms": [
+   "begin",
+   "start"
+  ],
+  "antonyms": [
+   "finish",
+   "end"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Lets …… the Meeting !? ….. Commence'",
+  "blankForms": [
+   "commence"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-051",
+  "word": "shoot the breeze",
+  "pos": "idiom",
+  "definition": "To have a relaxed, informal chat about unimportant things.",
+  "arabic": "يتسامر / يدردش",
+  "examples": [
+   "Come over and shoot the breeze with us.",
+   "We sat on the porch and shot the breeze."
+  ],
+  "synonyms": [
+   "chat",
+   "chit-chat"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Come over to … Shoot the breeze = Informal Chat'",
+  "blankForms": [
+   "shoot the breeze",
+   "shot the breeze"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-052",
+  "word": "push your luck",
+  "pos": "idiom",
+  "definition": "To take a risk after already being lucky, so that something bad may happen.",
+  "arabic": "يغامر بحظه",
+  "examples": [
+   "Don't push your luck; you were lucky to pass last time.",
+   "He pushed his luck and was caught."
+  ],
+  "synonyms": [
+   "take a risk"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Idioms & Expressions",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Don’t …… Your Luck …… = Push'",
+  "blankForms": [
+   "push your luck",
+   "pushed his luck"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-053",
+  "word": "approach",
+  "pos": "verb",
+  "definition": "To come near to someone or something, in distance or time.",
+  "arabic": "يقترب من",
+  "examples": [
+   "He approached her and asked for directions.",
+   "As winter approaches, the days get shorter."
+  ],
+  "synonyms": [
+   "come near",
+   "move toward"
+  ],
+  "antonyms": [
+   "retreat"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'He did approach to her …. Moved toward her'",
+  "blankForms": [
+   "approached",
+   "approach",
+   "approaches"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The PDF stem 'He did approach to her' is ungrammatical ('approach' takes no 'to')."
+ },
+ {
+  "id": "vm-054",
+  "word": "likelihood",
+  "pos": "noun",
+  "definition": "The chance that something will happen.",
+  "arabic": "احتمال",
+  "examples": [
+   "There is a high likelihood of rain tomorrow.",
+   "The likelihood of winning is very small."
+  ],
+  "synonyms": [
+   "probability",
+   "chance"
+  ],
+  "antonyms": [
+   "impossibility"
+  ],
+  "difficulty": "medium",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'Likelihood …… May'",
+  "blankForms": [
+   "likelihood"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-055",
+  "word": "vehicle",
+  "pos": "noun",
+  "definition": "A machine such as a car or van used to carry people or goods.",
+  "arabic": "مركبة",
+  "examples": [
+   "The vehicle skidded on the wet road.",
+   "A heavy vehicle blocked the lane."
+  ],
+  "synonyms": [
+   "car",
+   "van"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'Vehicle = Van'",
+  "blankForms": [
+   "vehicle"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-056",
+  "word": "construct",
+  "pos": "verb",
+  "definition": "To build something.",
+  "arabic": "يبني / يشيّد",
+  "examples": [
+   "They constructed a house using simple tools.",
+   "The company will construct a new bridge."
+  ],
+  "synonyms": [
+   "build",
+   "erect"
+  ],
+  "antonyms": [
+   "demolish"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'He construct a house = He used tools'",
+  "blankForms": [
+   "constructed",
+   "construct"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-057",
+  "word": "tale",
+  "pos": "noun",
+  "definition": "A story, often imaginary.",
+  "arabic": "حكاية",
+  "examples": [
+   "She listened to a tale about a brave knight.",
+   "The old man told a tale of adventure."
+  ],
+  "synonyms": [
+   "story"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'she listens to a story ….. a tale'",
+  "blankForms": [
+   "tale"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-058",
+  "word": "however",
+  "pos": "adverb",
+  "definition": "Used to introduce a contrast or in spite of how much.",
+  "arabic": "مهما / لكن",
+  "examples": [
+   "However hard she tried, she could not open the door.",
+   "It was cold; however, we went swimming."
+  ],
+  "synonyms": [
+   "nevertheless",
+   "still"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Connectors & Grammar Words",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 '……. how hard she tried ,,,, However'",
+  "blankForms": [
+   "however",
+   "However"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-059",
+  "word": "abandon",
+  "pos": "verb",
+  "definition": "To leave someone or something completely and not come back.",
+  "arabic": "يهجر / يتخلى عن",
+  "examples": [
+   "The crew abandoned the sinking ship.",
+   "She felt abandoned when her friends left."
+  ],
+  "synonyms": [
+   "desert",
+   "leave",
+   "forsake"
+  ],
+  "antonyms": [
+   "keep",
+   "support"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Listening : Left me Hard and Dry ….. She was abandoned'",
+  "blankForms": [
+   "abandoned",
+   "abandon"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-060",
+  "word": "laundry",
+  "pos": "noun",
+  "definition": "Dirty or clean clothes that need washing; the place or act of washing them.",
+  "arabic": "غسيل الملابس / مغسلة",
+  "examples": [
+   "I send my clothes to the laundry every week.",
+   "The laundry is delivered to my home."
+  ],
+  "synonyms": [
+   "washing"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Clothes to laundry ….. Deliver it to home'; p.5 'Laundry'",
+  "blankForms": [
+   "laundry"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-061",
+  "word": "pacing",
+  "pos": "noun",
+  "definition": "The speed or rate at which something moves or develops; also walking back and forth.",
+  "arabic": "الوتيرة / معدل السرعة",
+  "examples": [
+   "The pacing of the film was too slow for me.",
+   "He was pacing the room while waiting for the news."
+  ],
+  "synonyms": [
+   "tempo",
+   "rate"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '1-pacing'",
+  "blankForms": [
+   "pacing"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student's Arabic gloss means 'rate / speed'; in the Grand Canyon item 'pacing' appears as a distractor meaning walking back and forth."
+ },
+ {
+  "id": "vm-062",
+  "word": "sniff",
+  "pos": "verb",
+  "definition": "To breathe in air through the nose in short breaths to smell something.",
+  "arabic": "يشمّ",
+  "examples": [
+   "The dog was sniffing the ground for a scent.",
+   "She sniffed the milk to check if it was fresh."
+  ],
+  "synonyms": [
+   "smell"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '2-sniffing'",
+  "blankForms": [
+   "sniffing",
+   "sniffed",
+   "sniff"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-063",
+  "word": "circa",
+  "pos": "preposition",
+  "definition": "About; approximately (used with dates).",
+  "arabic": "حوالي",
+  "examples": [
+   "The temple was built circa 500 BC.",
+   "The manuscript dates from circa 1200."
+  ],
+  "synonyms": [
+   "approximately",
+   "around"
+  ],
+  "antonyms": [
+   "exactly"
+  ],
+  "difficulty": "hard",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '3-circa'",
+  "blankForms": [
+   "circa"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-064",
+  "word": "procrastinate",
+  "pos": "verb",
+  "definition": "To delay doing something that must be done, usually because you do not want to.",
+  "arabic": "يؤجل / يسوّف",
+  "examples": [
+   "Stop procrastinating and start your homework.",
+   "Many students procrastinate until the night before the exam."
+  ],
+  "synonyms": [
+   "delay",
+   "put off",
+   "dawdle"
+  ],
+  "antonyms": [
+   "hurry"
+  ],
+  "difficulty": "hard",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '4-procrastinate'",
+  "blankForms": [
+   "procrastinating",
+   "procrastinate"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-065",
+  "word": "hoax",
+  "pos": "noun",
+  "definition": "A trick or false report meant to deceive people.",
+  "arabic": "خدعة / أكذوبة",
+  "examples": [
+   "The bomb threat turned out to be a hoax.",
+   "The story about the monster was a hoax."
+  ],
+  "synonyms": [
+   "trick",
+   "prank",
+   "fake"
+  ],
+  "antonyms": [
+   "truth"
+  ],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '5-Hoax'",
+  "blankForms": [
+   "hoax"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-066",
+  "word": "extravagant",
+  "pos": "adjective",
+  "definition": "Spending too much money or being more costly or elaborate than is sensible.",
+  "arabic": "مسرف / مبذّر",
+  "examples": [
+   "He lived an extravagant life, spending money on luxury cars.",
+   "An extravagant party can cost thousands of dollars."
+  ],
+  "synonyms": [
+   "wasteful",
+   "lavish"
+  ],
+  "antonyms": [
+   "thrifty",
+   "frugal"
+  ],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '6-extravagnit'; p.4 Reading Q2",
+  "blankForms": [
+   "extravagant"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student spelled it 'extravagnit'; the Arabic gloss 'إسراف تبذير' matches 'extravagant'."
+ },
+ {
+  "id": "vm-067",
+  "word": "doze off",
+  "pos": "phrasal verb",
+  "definition": "To fall asleep lightly, often without meaning to.",
+  "arabic": "يغفو",
+  "examples": [
+   "After lunch he dozed off at his desk.",
+   "I dozed off during the long lecture."
+  ],
+  "synonyms": [
+   "nod off",
+   "drift off"
+  ],
+  "antonyms": [
+   "wake up"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '7-doze off'; p.8 Q14",
+  "blankForms": [
+   "dozed off",
+   "doze off",
+   "dozing off"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-068",
+  "word": "roll down",
+  "pos": "phrasal verb",
+  "definition": "To move downward by rolling or flowing down a surface.",
+  "arabic": "ينزلق / ينساب لأسفل",
+  "examples": [
+   "Tears rolled down her cheek.",
+   "The ball rolled down the hill."
+  ],
+  "synonyms": [
+   "run down",
+   "trickle down"
+  ],
+  "antonyms": [
+   "roll up"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '8-Roll down'; p.8 Q13",
+  "blankForms": [
+   "rolled down",
+   "roll down",
+   "rolls down"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student's Arabic gloss 'ينزل أو يسيل' (goes down or flows) is recorded; no English definition was written."
+ },
+ {
+  "id": "vm-069",
+  "word": "heat stroke",
+  "pos": "noun",
+  "definition": "A serious illness caused by staying too long in very hot conditions.",
+  "arabic": "ضربة شمس",
+  "examples": [
+   "He collapsed from heat stroke after hiking all day.",
+   "Drink water to avoid heat stroke in summer."
+  ],
+  "synonyms": [
+   "sunstroke"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '9-Heat stroke'",
+  "blankForms": [
+   "heat stroke"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-070",
+  "word": "mannerism",
+  "pos": "noun",
+  "definition": "A habitual gesture or way of behaving, such as scratching your head.",
+  "arabic": "حركة اعتيادية / طبع",
+  "examples": [
+   "Scratching his head is a nervous mannerism of his.",
+   "She has a funny mannerism of tapping her chin when thinking."
+  ],
+  "synonyms": [
+   "habit",
+   "quirk",
+   "gesture"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 vocab list '10-mannirsm'; p.9 Q25",
+  "blankForms": [
+   "mannerism"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The vocab list gives no Arabic gloss for 'mannerism'; the definition is supplied by this author."
+ },
+ {
+  "id": "vm-071",
+  "word": "gaze",
+  "pos": "verb",
+  "definition": "To look steadily and for a long time, often in wonder.",
+  "arabic": "يحدّق / يتأمل",
+  "examples": [
+   "The visitors stood gazing at the Grand Canyon.",
+   "She gazed at the stars for an hour."
+  ],
+  "synonyms": [
+   "stare",
+   "look"
+  ],
+  "antonyms": [
+   "glance"
+  ],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q22 'gazing'",
+  "blankForms": [
+   "gazing",
+   "gazed",
+   "gaze"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-072",
+  "word": "compress",
+  "pos": "verb",
+  "definition": "To press something into a smaller space or shorten something in time.",
+  "arabic": "يضغط / يكثّف",
+  "examples": [
+   "The course was compressed into two weeks.",
+   "Compress the files to save space."
+  ],
+  "synonyms": [
+   "squeeze",
+   "condense"
+  ],
+  "antonyms": [
+   "expand",
+   "extend"
+  ],
+  "difficulty": "medium",
+  "category": "Reading Vocabulary (Handwritten)",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 2 'compressed'",
+  "blankForms": [
+   "compressed",
+   "compress"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-073",
+  "word": "portable",
+  "pos": "adjective",
+  "definition": "Easy to carry or move.",
+  "arabic": "محمول",
+  "examples": [
+   "A portable charger fits in your pocket.",
+   "She bought a portable speaker for the trip."
+  ],
+  "synonyms": [
+   "handy",
+   "movable"
+  ],
+  "antonyms": [
+   "fixed",
+   "stationary"
+  ],
+  "difficulty": "easy",
+  "category": "Descriptive Adjectives",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 3 'Portable'",
+  "blankForms": [
+   "portable"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-074",
+  "word": "aquarium",
+  "pos": "noun",
+  "definition": "A glass tank for fish, or a building where fish and sea animals are shown.",
+  "arabic": "حوض أسماك",
+  "examples": [
+   "We visited the aquarium to see the sharks.",
+   "The aquarium has a large tank of tropical fish."
+  ],
+  "synonyms": [
+   "fish tank"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2 Listening 4 'aquarium'",
+  "blankForms": [
+   "aquarium"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-075",
+  "word": "otherwise",
+  "pos": "adverb",
+  "definition": "If not; or else (used to say what would happen under different conditions).",
+  "arabic": "وإلا / بخلاف ذلك",
+  "examples": [
+   "You should study hard; otherwise you will fail.",
+   "Take the medicine, otherwise you will not recover."
+  ],
+  "synonyms": [
+   "or else",
+   "if not"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Connectors & Grammar Words",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.5 Conjunction question",
+  "blankForms": [
+   "otherwise"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-076",
+  "word": "for the reason that",
+  "pos": "conjunction",
+  "definition": "Because; used to introduce a reason.",
+  "arabic": "لأن / نظرا لأن",
+  "examples": [
+   "I did not leave my job for the reason that I want to be the head of this company.",
+   "He stayed home for the reason that he was ill."
+  ],
+  "synonyms": [
+   "because",
+   "since"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Connectors & Grammar Words",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6",
+  "blankForms": [
+   "for the reason that"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "Student's remembered answer; the stem's context ('I never said that I will quit...') makes the exact meaning uncertain."
+ },
+ {
+  "id": "vm-077",
+  "word": "due to",
+  "pos": "preposition",
+  "definition": "Because of.",
+  "arabic": "بسبب",
+  "examples": [
+   "The match was cancelled due to rain.",
+   "Due to the heavy traffic, we were late."
+  ],
+  "synonyms": [
+   "because of",
+   "owing to"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Connectors & Grammar Words",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.5-6 conjunction options",
+  "blankForms": [
+   "due to",
+   "Due to"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-078",
+  "word": "nevertheless",
+  "pos": "adverb",
+  "definition": "In spite of that; however.",
+  "arabic": "ومع ذلك",
+  "examples": [
+   "It was raining; nevertheless, we went out.",
+   "The test was hard. Nevertheless, she passed."
+  ],
+  "synonyms": [
+   "however",
+   "still",
+   "even so"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Connectors & Grammar Words",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6 option 4",
+  "blankForms": [
+   "nevertheless",
+   "Nevertheless"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-079",
+  "word": "provided that",
+  "pos": "conjunction",
+  "definition": "On the condition that; only if.",
+  "arabic": "بشرط أن",
+  "examples": [
+   "You can borrow the car provided that you return it by six.",
+   "I will go provided that the weather is fine."
+  ],
+  "synonyms": [
+   "as long as",
+   "on condition that"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Connectors & Grammar Words",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.5 'other conjunctions (1) provided'",
+  "blankForms": [
+   "provided that"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-080",
+  "word": "headquarters",
+  "pos": "noun",
+  "definition": "The main office or centre of an organisation.",
+  "arabic": "المقر الرئيسي",
+  "examples": [
+   "The company's headquarters is in Cairo.",
+   "He wants to work at the headquarters."
+  ],
+  "synonyms": [
+   "head office",
+   "base"
+  ],
+  "antonyms": [
+   "branch"
+  ],
+  "difficulty": "medium",
+  "category": "Nouns",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6 'headquarter'",
+  "blankForms": [
+   "headquarters"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student wrote 'headquarter' (singular) in the recalled stem; the standard form is 'headquarters'."
+ },
+ {
+  "id": "vm-081",
+  "word": "invest",
+  "pos": "verb",
+  "definition": "To put money into something such as a business or the stock market in order to make a profit.",
+  "arabic": "يستثمر",
+  "examples": [
+   "She invests in the stock market every month.",
+   "They invested their savings in a new company."
+  ],
+  "synonyms": [
+   "put money in",
+   "fund"
+  ],
+  "antonyms": [
+   "withdraw"
+  ],
+  "difficulty": "medium",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q9 'investing'",
+  "blankForms": [
+   "invests",
+   "invested",
+   "invest",
+   "investing"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-082",
+  "word": "amazement",
+  "pos": "noun",
+  "definition": "Great surprise and wonder.",
+  "arabic": "دهشة / ذهول",
+  "examples": [
+   "The visitors stood in amazement at the Grand Canyon.",
+   "She looked at him in amazement."
+  ],
+  "synonyms": [
+   "astonishment",
+   "wonder"
+  ],
+  "antonyms": [
+   "boredom"
+  ],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q22",
+  "blankForms": [
+   "amazement"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-083",
+  "word": "flexible",
+  "pos": "adjective",
+  "definition": "Able to bend or change easily.",
+  "arabic": "مرن",
+  "examples": [
+   "The charger has a flexible cable.",
+   "She works flexible hours."
+  ],
+  "synonyms": [
+   "adaptable",
+   "pliable"
+  ],
+  "antonyms": [
+   "rigid"
+  ],
+  "difficulty": "easy",
+  "category": "Descriptive Adjectives",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 3 option",
+  "blankForms": [
+   "flexible"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-084",
+  "word": "get down to",
+  "pos": "phrasal verb",
+  "definition": "To begin to do something seriously.",
+  "arabic": "يبدأ بجدية في",
+  "examples": [
+   "Let's get down to work.",
+   "It's time to get down to business."
+  ],
+  "synonyms": [
+   "start",
+   "begin"
+  ],
+  "antonyms": [
+   "avoid"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs & Collocations",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Get …. To work . Down'",
+  "blankForms": [
+   "get down to"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-085",
+  "word": "disappear",
+  "pos": "verb",
+  "definition": "To stop being visible or to cease to exist.",
+  "arabic": "يختفي",
+  "examples": [
+   "The sun disappeared behind the clouds.",
+   "Many old customs are disappearing."
+  ],
+  "synonyms": [
+   "vanish"
+  ],
+  "antonyms": [
+   "appear"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'Disappear …… in'",
+  "blankForms": [
+   "disappeared",
+   "disappearing",
+   "disappear"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-086",
+  "word": "attentive",
+  "pos": "adjective",
+  "definition": "Paying close attention.",
+  "arabic": "منتبه",
+  "examples": [
+   "An attentive student listens carefully.",
+   "The waiter was very attentive."
+  ],
+  "synonyms": [
+   "alert",
+   "observant"
+  ],
+  "antonyms": [
+   "inattentive",
+   "careless"
+  ],
+  "difficulty": "medium",
+  "category": "Behaviour & Personality",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'On the ball …… isn’t attentive'",
+  "blankForms": [
+   "attentive"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-087",
+  "word": "suspicious",
+  "pos": "adjective",
+  "definition": "Feeling or showing that you do not trust someone or something.",
+  "arabic": "مشكوك فيه / مريب",
+  "examples": [
+   "The guard grew suspicious of the stranger.",
+   "There was something suspicious about the noise."
+  ],
+  "synonyms": [
+   "doubtful",
+   "fishy"
+  ],
+  "antonyms": [
+   "trusting"
+  ],
+  "difficulty": "medium",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Fishy ….. Felt something Suspicious / Strange'",
+  "blankForms": [
+   "suspicious"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-088",
+  "word": "intend",
+  "pos": "verb",
+  "definition": "To plan or mean to do something.",
+  "arabic": "ينوي",
+  "examples": [
+   "I intend to study medicine.",
+   "She did not intend to hurt you."
+  ],
+  "synonyms": [
+   "plan",
+   "mean"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6 'I intend to'",
+  "blankForms": [
+   "intend",
+   "intended"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-089",
+  "word": "extend",
+  "pos": "verb",
+  "definition": "To make something longer or last longer.",
+  "arabic": "يمدّد",
+  "examples": [
+   "They extended the deadline by a week.",
+   "The course was extended to three weeks."
+  ],
+  "synonyms": [
+   "lengthen",
+   "prolong"
+  ],
+  "antonyms": [
+   "shorten",
+   "compress"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 2 'extended'",
+  "blankForms": [
+   "extended",
+   "extend"
+  ],
+  "reviewFlag": true,
+  "reviewNote": "The student wrote 'extentend' as one of the options in Listening 2; it is read as 'extended'."
+ },
+ {
+  "id": "vm-090",
+  "word": "trick",
+  "pos": "verb",
+  "definition": "To deceive someone by a clever scheme.",
+  "arabic": "يخدع",
+  "examples": [
+   "She tried to trick the police with a false name.",
+   "Don't let them trick you."
+  ],
+  "synonyms": [
+   "fool",
+   "deceive"
+  ],
+  "antonyms": [
+   "be honest with"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.4 Reading Q1 'try to trick the police'",
+  "blankForms": [
+   "trick"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-091",
+  "word": "scratch",
+  "pos": "verb",
+  "definition": "To rub your skin with your nails because it itches.",
+  "arabic": "يحك",
+  "examples": [
+   "He scratched his head while thinking.",
+   "The cat scratched the door."
+  ],
+  "synonyms": [
+   "rub"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.9 Q25",
+  "blankForms": [
+   "scratching",
+   "scratched",
+   "scratch"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-092",
+  "word": "kick",
+  "pos": "verb",
+  "definition": "To hit something with your foot.",
+  "arabic": "يركل",
+  "examples": [
+   "The goal is to kick the ball into the net.",
+   "He kicked the door open."
+  ],
+  "synonyms": [
+   "boot"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.8 Q12 'To kick the ball'",
+  "blankForms": [
+   "kick",
+   "kicked"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-093",
+  "word": "luggage",
+  "pos": "noun",
+  "definition": "Bags and suitcases that you take on a trip.",
+  "arabic": "الأمتعة",
+  "examples": [
+   "Pack the package in your luggage.",
+   "The airline lost my luggage."
+  ],
+  "synonyms": [
+   "baggage"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Nouns",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.1 'Trip ….. Package in the luggage'",
+  "blankForms": [
+   "luggage"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-094",
+  "word": "quit",
+  "pos": "verb",
+  "definition": "To stop doing something, especially a job.",
+  "arabic": "يستقيل / يترك",
+  "examples": [
+   "He said he would never quit his job.",
+   "She quit smoking last year."
+  ],
+  "synonyms": [
+   "resign",
+   "give up"
+  ],
+  "antonyms": [
+   "continue"
+  ],
+  "difficulty": "easy",
+  "category": "Verbs",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6 'quit from my work'",
+  "blankForms": [
+   "quit"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vm-095",
+  "word": "informal",
+  "pos": "adjective",
+  "definition": "Relaxed and not following strict rules or formality.",
+  "arabic": "غير رسمي",
+  "examples": [
+   "We had an informal chat after class.",
+   "Jeans are fine at an informal party."
+  ],
+  "synonyms": [
+   "casual",
+   "relaxed"
+  ],
+  "antonyms": [
+   "formal"
+  ],
+  "difficulty": "easy",
+  "category": "Descriptive Adjectives",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "p.2 'Shoot the breeze = Informal Chat'",
+  "blankForms": [
+   "informal"
+  ],
+  "reviewFlag": false,
+  "reviewNote": ""
+ }
+]

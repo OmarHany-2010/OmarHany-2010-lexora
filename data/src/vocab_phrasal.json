@@ -1,0 +1,3190 @@
+[
+ {
+  "id": "vp-001",
+  "word": "put off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To delay something until a later time.",
+  "arabic": "يؤجّل / يرجئ",
+  "examples": [
+   "We had to put off the meeting until next Monday.",
+   "She keeps putting off her dentist appointment."
+  ],
+  "blankForms": [
+   "put off",
+   "putting off"
+  ],
+  "synonyms": [
+   "postpone",
+   "delay",
+   "defer"
+  ],
+  "antonyms": [
+   "go ahead with"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q1, Q97",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-002",
+  "word": "put away",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To store something in its proper place; or to save money for the future.",
+  "arabic": "يضع في مكانه / يدّخر",
+  "examples": [
+   "Please put away your toys before dinner.",
+   "He puts away fifty dollars every month for emergencies."
+  ],
+  "blankForms": [
+   "put away",
+   "puts away"
+  ],
+  "synonyms": [
+   "store",
+   "save"
+  ],
+  "antonyms": [
+   "take out"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q1, Q95, Q97",
+  "reviewFlag": true,
+  "reviewNote": "Option in several questions; in Q95 it is one of two defensible answers for 'saving money'."
+ },
+ {
+  "id": "vp-003",
+  "word": "put aside",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To save or keep something, especially money, for later use.",
+  "arabic": "يدّخر / يخصّص جانبًا",
+  "examples": [
+   "She puts aside a little money from every paycheck.",
+   "I put aside some time each evening to study."
+  ],
+  "blankForms": [
+   "puts aside",
+   "put aside"
+  ],
+  "synonyms": [
+   "save",
+   "set aside",
+   "reserve"
+  ],
+  "antonyms": [
+   "spend"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q93, Q95",
+  "reviewFlag": true,
+  "reviewNote": "In Q93/Q95 'put aside' vs 'put away' are both defensible for 'saving money'."
+ },
+ {
+  "id": "vp-004",
+  "word": "put in",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To place money in an account (deposit); or to add or install something.",
+  "arabic": "يودع (مبلغًا) / يُدخل أو يركّب",
+  "examples": [
+   "I put in two hundred dollars at the bank this morning.",
+   "They put in a new kitchen last year."
+  ],
+  "blankForms": [
+   "put in"
+  ],
+  "synonyms": [
+   "deposit",
+   "install"
+  ],
+  "antonyms": [
+   "take out",
+   "withdraw"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q94, Q96",
+  "reviewFlag": true,
+  "reviewNote": "Q94 intended answer not clear from the PDF; sense 'deposit' used for Q96."
+ },
+ {
+  "id": "vp-005",
+  "word": "put out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To extinguish a fire or cigarette; to place something outside.",
+  "arabic": "يُطفئ (نارًا) / يُخرج",
+  "examples": [
+   "The firefighters put out the fire in twenty minutes.",
+   "Please put out your cigarette before you come in."
+  ],
+  "blankForms": [
+   "put out"
+  ],
+  "synonyms": [
+   "extinguish",
+   "snuff out"
+  ],
+  "antonyms": [
+   "light"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q94, Q96, Q97",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-006",
+  "word": "put on",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To dress yourself in clothing; to switch on or present something.",
+  "arabic": "يرتدي / يضع على",
+  "examples": [
+   "Put on a coat because it is freezing outside.",
+   "She put on her glasses to read the menu."
+  ],
+  "blankForms": [
+   "Put on",
+   "put on"
+  ],
+  "synonyms": [
+   "wear",
+   "don"
+  ],
+  "antonyms": [
+   "take off"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q3, Q22",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-007",
+  "word": "put up with",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To tolerate or endure something unpleasant without complaining.",
+  "arabic": "يتحمّل / يصبر على",
+  "examples": [
+   "I can't put up with this noise any longer.",
+   "He puts up with a lot of stress at his job."
+  ],
+  "blankForms": [
+   "put up with",
+   "puts up with"
+  ],
+  "synonyms": [
+   "tolerate",
+   "endure",
+   "bear"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: put family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q43",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-008",
+  "word": "show off",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To display your skills or possessions in order to impress others.",
+  "arabic": "يتباهى / يستعرض",
+  "examples": [
+   "He likes to show off his new car to everyone.",
+   "Stop showing off in front of the guests!"
+  ],
+  "blankForms": [
+   "show off",
+   "showing off"
+  ],
+  "synonyms": [
+   "boast",
+   "flaunt",
+   "brag"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: show family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q1",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-009",
+  "word": "bring back",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To return something; or to cause a memory to return.",
+  "arabic": "يُعيد (شيئًا) / يُذكّر بـ",
+  "examples": [
+   "Please bring back my book by Friday.",
+   "That song brings back happy memories of my childhood."
+  ],
+  "blankForms": [
+   "bring back",
+   "brings back"
+  ],
+  "synonyms": [
+   "return",
+   "recall"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: bring family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q1, Q16, Q18",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-010",
+  "word": "bring up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To mention a topic; or to raise a child.",
+  "arabic": "يُثير موضوعًا / يربّي طفلًا",
+  "examples": [
+   "Why did you bring up that subject at dinner?",
+   "She brought up three children on her own."
+  ],
+  "blankForms": [
+   "bring up",
+   "brought up"
+  ],
+  "synonyms": [
+   "raise",
+   "mention"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: bring family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q8, Q20, Q66",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-011",
+  "word": "take after",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To resemble an older relative in appearance or character.",
+  "arabic": "يشبه (أحد أقاربه الأكبر)",
+  "examples": [
+   "Abdulla takes after his grandfather in many ways.",
+   "My daughter takes after me; we both love painting."
+  ],
+  "blankForms": [
+   "takes after"
+  ],
+  "synonyms": [
+   "resemble"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q2",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-012",
+  "word": "talk back",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To answer rudely to a person in authority, such as a parent or teacher.",
+  "arabic": "يردّ بوقاحة / يتطاول بالكلام",
+  "examples": [
+   "Don't talk back to your teacher.",
+   "The boy was punished because he talked back to his father."
+  ],
+  "blankForms": [
+   "talk back",
+   "talked back"
+  ],
+  "synonyms": [
+   "answer back",
+   "sass"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: talk family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q2, Q44",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-013",
+  "word": "stand by",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To support someone loyally; or to wait ready to act.",
+  "arabic": "يقف إلى جانب / يدعم",
+  "examples": [
+   "She stood by her friend during the difficult times.",
+   "A good friend will always stand by you."
+  ],
+  "blankForms": [
+   "stood by",
+   "stand by"
+  ],
+  "synonyms": [
+   "support",
+   "back",
+   "defend"
+  ],
+  "antonyms": [
+   "abandon",
+   "desert"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: stand family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q2, Q42",
+  "reviewFlag": true,
+  "reviewNote": "The sense 'wait ready' also exists."
+ },
+ {
+  "id": "vp-014",
+  "word": "turn down",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To reject an offer or request; or to lower the volume or heat.",
+  "arabic": "يرفض / يخفض (الصوت)",
+  "examples": [
+   "The bank turned down his loan application.",
+   "Please turn down the music; I'm trying to sleep."
+  ],
+  "blankForms": [
+   "turned down",
+   "turn down"
+  ],
+  "synonyms": [
+   "reject",
+   "refuse",
+   "decline",
+   "lower"
+  ],
+  "antonyms": [
+   "accept",
+   "turn up"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: turn family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q3, Q109, Q123",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-015",
+  "word": "take over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To assume control or responsibility for something.",
+  "arabic": "يتولّى / يستلم السيطرة",
+  "examples": [
+   "She will take over the company when her father retires.",
+   "A new manager took over the department in May."
+  ],
+  "blankForms": [
+   "take over",
+   "took over"
+  ],
+  "synonyms": [
+   "assume control of",
+   "seize"
+  ],
+  "antonyms": [
+   "hand over"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q3, Q8, Q100, Q102-105",
+  "reviewFlag": true,
+  "reviewNote": "Appears mostly as a distractor option."
+ },
+ {
+  "id": "vp-016",
+  "word": "hold on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To wait for a short time; or to grip something tightly.",
+  "arabic": "ينتظر لحظة / يتمسّك",
+  "examples": [
+   "Hold on a minute, I'm almost ready.",
+   "Hold on tight because the road is bumpy."
+  ],
+  "blankForms": [
+   "Hold on"
+  ],
+  "synonyms": [
+   "wait",
+   "hang on"
+  ],
+  "antonyms": [
+   "let go"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: hold family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q4",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-017",
+  "word": "come over",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To visit someone at their home.",
+  "arabic": "يزور / يمرّ على",
+  "examples": [
+   "Come over to my house after dinner.",
+   "My cousins came over last night."
+  ],
+  "blankForms": [
+   "Come over",
+   "came over"
+  ],
+  "synonyms": [
+   "visit",
+   "drop by"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: come family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q4, Q33, Q61, Q82",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-018",
+  "word": "stand up",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To rise to your feet from a sitting position.",
+  "arabic": "يقف / ينهض واقفًا",
+  "examples": [
+   "Everyone stood up when the General entered.",
+   "Stand up straight and listen!"
+  ],
+  "blankForms": [
+   "stood up",
+   "Stand up"
+  ],
+  "synonyms": [
+   "rise",
+   "get up"
+  ],
+  "antonyms": [
+   "sit down"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: stand family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q4, Q5, Q25",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-019",
+  "word": "get up",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To rise from bed after sleeping; or to stand up.",
+  "arabic": "يستيقظ ويغادر السرير / ينهض",
+  "examples": [
+   "I get up at six every morning.",
+   "What time did you get up today?"
+  ],
+  "blankForms": [
+   "get up"
+  ],
+  "synonyms": [
+   "rise",
+   "arise"
+  ],
+  "antonyms": [
+   "lie down",
+   "go to bed"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q5",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-020",
+  "word": "go up",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To increase or rise in amount, price, or level.",
+  "arabic": "يرتفع / يزداد",
+  "examples": [
+   "Prices have gone up again this year.",
+   "The temperature goes up in the afternoon."
+  ],
+  "blankForms": [
+   "gone up",
+   "goes up"
+  ],
+  "synonyms": [
+   "increase",
+   "rise",
+   "climb"
+  ],
+  "antonyms": [
+   "go down",
+   "decrease"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: go family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q5, Q13, Q14, Q25",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-021",
+  "word": "drop off",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To deliver or leave someone or something somewhere; to fall asleep; to decrease.",
+  "arabic": "يوصّل / ينام / يقلّ",
+  "examples": [
+   "I will drop off the papers at your office this afternoon.",
+   "He dropped off in front of the TV."
+  ],
+  "blankForms": [
+   "drop off",
+   "dropped off"
+  ],
+  "synonyms": [
+   "deliver",
+   "doze off",
+   "decrease"
+  ],
+  "antonyms": [
+   "pick up"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q4, Q36, Q37, Q38, Q80",
+  "reviewFlag": true,
+  "reviewNote": "Three senses appear in this quiz (deliver, fall asleep, decrease)."
+ },
+ {
+  "id": "vp-022",
+  "word": "call off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To cancel something that was planned.",
+  "arabic": "يلغي",
+  "examples": [
+   "The match was called off because of heavy rain.",
+   "They called off the trip at the last minute."
+  ],
+  "blankForms": [
+   "called off"
+  ],
+  "synonyms": [
+   "cancel",
+   "abandon"
+  ],
+  "antonyms": [
+   "go ahead with"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q6",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-023",
+  "word": "turn off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To stop a machine, light, or device from operating.",
+  "arabic": "يُطفئ / يوقف تشغيل",
+  "examples": [
+   "Turn off the lights when you leave the room.",
+   "She turned off the TV and went to bed."
+  ],
+  "blankForms": [
+   "Turn off",
+   "turned off"
+  ],
+  "synonyms": [
+   "switch off",
+   "shut off"
+  ],
+  "antonyms": [
+   "turn on"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: turn family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q6, Q111",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-024",
+  "word": "toss out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To throw something away because it is no longer wanted.",
+  "arabic": "يرمي / يتخلص من",
+  "examples": [
+   "I'm going to toss out these old magazines.",
+   "She tossed out the spoiled food."
+  ],
+  "blankForms": [
+   "toss out",
+   "tossed out"
+  ],
+  "synonyms": [
+   "discard",
+   "dump",
+   "throw away"
+  ],
+  "antonyms": [
+   "keep"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: toss family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q7",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-025",
+  "word": "throw out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To get rid of something unwanted; or to force someone to leave.",
+  "arabic": "يتخلّص من / يطرد",
+  "examples": [
+   "Don't throw out those books; they are still useful.",
+   "The manager threw out the noisy customers."
+  ],
+  "blankForms": [
+   "throw out",
+   "threw out"
+  ],
+  "synonyms": [
+   "discard",
+   "dispose of",
+   "expel"
+  ],
+  "antonyms": [
+   "keep"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: throw family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q7",
+  "reviewFlag": true,
+  "reviewNote": "Q7 lists 'throw up' (vomit), not 'throw out'; included as the equivalent of 'toss out'."
+ },
+ {
+  "id": "vp-026",
+  "word": "throw away",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To put something in the trash because it is not needed.",
+  "arabic": "يرمي في القمامة",
+  "examples": [
+   "Don't throw away that old can; recycle it.",
+   "He threw away the broken umbrella."
+  ],
+  "blankForms": [
+   "throw away",
+   "threw away"
+  ],
+  "synonyms": [
+   "discard",
+   "dispose of",
+   "bin"
+  ],
+  "antonyms": [
+   "keep",
+   "save"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: throw family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q106-110",
+  "reviewFlag": true,
+  "reviewNote": "Appears as a distractor option in Q106-110."
+ },
+ {
+  "id": "vp-027",
+  "word": "throw up",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To vomit.",
+  "arabic": "يتقيّأ",
+  "examples": [
+   "The child threw up after eating too much candy.",
+   "I feel like I'm going to throw up."
+  ],
+  "blankForms": [
+   "threw up",
+   "throw up"
+  ],
+  "synonyms": [
+   "vomit",
+   "be sick"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: throw family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q7",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-028",
+  "word": "give in",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To stop resisting and agree to what someone wants; to surrender.",
+  "arabic": "يستسلم / يرضخ",
+  "examples": [
+   "The boy finally gave in and ate his vegetables.",
+   "We will never give in to their demands."
+  ],
+  "blankForms": [
+   "gave in",
+   "give in"
+  ],
+  "synonyms": [
+   "yield",
+   "surrender",
+   "submit"
+  ],
+  "antonyms": [
+   "resist"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: give family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q7, Q17",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-029",
+  "word": "give up",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To stop trying; to surrender; to quit a habit.",
+  "arabic": "يتخلّى / يستسلم / يقلع عن",
+  "examples": [
+   "Don't give up; you are almost there.",
+   "The criminal gave up when the police surrounded the house."
+  ],
+  "blankForms": [
+   "give up",
+   "gave up"
+  ],
+  "synonyms": [
+   "quit",
+   "surrender",
+   "abandon"
+  ],
+  "antonyms": [
+   "persevere",
+   "continue"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: give family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q15, Q34, Q35, Q88, Q89",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-030",
+  "word": "take off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To remove clothing; or (of an aircraft) to leave the ground.",
+  "arabic": "يخلع / تقلع (الطائرة)",
+  "examples": [
+   "Please take off your shoes at the door.",
+   "The plane took off at 10:23 PM."
+  ],
+  "blankForms": [
+   "take off",
+   "took off"
+  ],
+  "synonyms": [
+   "remove",
+   "depart"
+  ],
+  "antonyms": [
+   "put on",
+   "land"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q6, Q17, Q18, Q100, Q101",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-031",
+  "word": "go on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To continue; or to happen.",
+  "arabic": "يستمر / يواصل",
+  "examples": [
+   "Please go on reading, Captain Rosato.",
+   "The meeting went on for three hours."
+  ],
+  "blankForms": [
+   "go on",
+   "went on"
+  ],
+  "synonyms": [
+   "continue",
+   "proceed"
+  ],
+  "antonyms": [
+   "stop"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: go family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q9, Q29",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-032",
+  "word": "do over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To repeat or redo something; also to redecorate.",
+  "arabic": "يعيد (عملًا) / يجدّد ديكور",
+  "examples": [
+   "My essay was full of errors, so I had to do it over.",
+   "They did over the whole apartment in blue."
+  ],
+  "blankForms": [
+   "do it over",
+   "did over"
+  ],
+  "synonyms": [
+   "redo",
+   "repeat",
+   "redecorate"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: do family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q9, Q24, Q78, Q79",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-033",
+  "word": "cut it out",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "An informal command meaning to stop doing something annoying.",
+  "arabic": "كفّ عن هذا / توقّف",
+  "examples": [
+   "Cut it out! You're driving me crazy.",
+   "I told the kids to cut it out."
+  ],
+  "blankForms": [
+   "Cut it out",
+   "cut it out"
+  ],
+  "synonyms": [
+   "stop",
+   "quit"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: cut family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q9, Q10",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-034",
+  "word": "cut in",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To interrupt someone who is speaking; or to move in front of another vehicle.",
+  "arabic": "يقاطع / يتجاوز ويزاحم",
+  "examples": [
+   "It's rude to cut in while others are talking.",
+   "A car cut in right in front of me."
+  ],
+  "blankForms": [
+   "cut in"
+  ],
+  "synonyms": [
+   "interrupt",
+   "butt in"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: cut family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q11",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-035",
+  "word": "cross off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To draw a line through an item to remove it from a list.",
+  "arabic": "يشطب (بند من قائمة)",
+  "examples": [
+   "Cross off each item as you buy it.",
+   "She crossed off the finished tasks."
+  ],
+  "blankForms": [
+   "Cross off",
+   "crossed off"
+  ],
+  "synonyms": [
+   "strike out",
+   "delete",
+   "scratch out"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: cross family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q10, Q71, Q77",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-036",
+  "word": "call down",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To scold or reprimand someone.",
+  "arabic": "يوبّخ",
+  "examples": [
+   "The teacher called us down for talking in class.",
+   "The captain called down the soldier for being late."
+  ],
+  "blankForms": [
+   "called us down",
+   "called down"
+  ],
+  "synonyms": [
+   "reprimand",
+   "scold",
+   "rebuke"
+  ],
+  "antonyms": [
+   "praise"
+  ],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q12, Q66",
+  "reviewFlag": true,
+  "reviewNote": "'Call down' in this sense is chiefly American informal usage."
+ },
+ {
+  "id": "vp-037",
+  "word": "call up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To telephone someone; or to summon someone for military service.",
+  "arabic": "يتصل هاتفيًا / يستدعي",
+  "examples": [
+   "I'll call up my brother tonight.",
+   "The army called up thousands of reservists."
+  ],
+  "blankForms": [
+   "call up",
+   "called up"
+  ],
+  "synonyms": [
+   "phone",
+   "ring",
+   "summon"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q12, Q16, Q67, Q113",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-038",
+  "word": "call in",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To summon a person for help; or to telephone one's workplace (call in sick).",
+  "arabic": "يستدعي / يتصل بالعمل ليبلغ بمرضه",
+  "examples": [
+   "I called in sick because of a fever.",
+   "The hospital called in a heart specialist."
+  ],
+  "blankForms": [
+   "called in"
+  ],
+  "synonyms": [
+   "summon",
+   "report"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q12, Q26, Q64, Q65",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-039",
+  "word": "call on",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To ask someone to speak or answer; or to visit someone briefly.",
+  "arabic": "ينادي على (ليجيب) / يزور",
+  "examples": [
+   "The teacher called on me to answer the question.",
+   "I will call on you tomorrow evening."
+  ],
+  "blankForms": [
+   "called on",
+   "call on"
+  ],
+  "synonyms": [
+   "visit",
+   "ask"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q23, Q24, Q64, Q65, Q66",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-040",
+  "word": "call back",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To return someone's phone call.",
+  "arabic": "يعاود الاتصال",
+  "examples": [
+   "I'm busy now; I'll call you back in an hour.",
+   "Please call back after lunch."
+  ],
+  "blankForms": [
+   "call you back",
+   "call back"
+  ],
+  "synonyms": [
+   "return a call",
+   "ring back"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q64, Q65, Q66",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-041",
+  "word": "call for",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To collect or pick up someone; or to require something.",
+  "arabic": "يمرّ لاصطحاب / يتطلب",
+  "examples": [
+   "I will call for you at eight o'clock.",
+   "This situation calls for patience."
+  ],
+  "blankForms": [
+   "call for",
+   "calls for"
+  ],
+  "synonyms": [
+   "pick up",
+   "require",
+   "demand"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: call family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q67, Q112, Q113",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-042",
+  "word": "check in",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To register on arrival at a hotel or airport; or to return a library book.",
+  "arabic": "يسجّل الدخول / يعيد كتابًا",
+  "examples": [
+   "You must check in at the hotel desk before getting a key.",
+   "Please check in your books at the library desk."
+  ],
+  "blankForms": [
+   "check in"
+  ],
+  "synonyms": [
+   "register",
+   "sign in"
+  ],
+  "antonyms": [
+   "check out"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: check family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q24, Q30, Q69, Q70",
+  "reviewFlag": true,
+  "reviewNote": "In Q69 'check in' = return a library book."
+ },
+ {
+  "id": "vp-043",
+  "word": "check out",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To leave a hotel after paying; to borrow a library book; to inspect or test.",
+  "arabic": "يغادر الفندق / يستعير كتابًا / يفحص",
+  "examples": [
+   "We must check out of the hotel by noon.",
+   "You can check out three books at a time."
+  ],
+  "blankForms": [
+   "check out"
+  ],
+  "synonyms": [
+   "leave",
+   "borrow",
+   "inspect"
+  ],
+  "antonyms": [
+   "check in"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: check family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q24, Q31, Q72, Q73, Q74, Q75",
+  "reviewFlag": true,
+  "reviewNote": "Q75 could also be read as 'checked over'; 'checked out' is the best fit among the options."
+ },
+ {
+  "id": "vp-044",
+  "word": "check off",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To mark an item on a list to show it is done.",
+  "arabic": "يضع علامة (✓) على بند",
+  "examples": [
+   "Check off each name on the list.",
+   "He checked off the tasks he had finished."
+  ],
+  "blankForms": [
+   "Check off",
+   "checked off"
+  ],
+  "synonyms": [
+   "tick off",
+   "mark"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: check family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q71",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-045",
+  "word": "check over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To examine something carefully to make sure it is correct or safe.",
+  "arabic": "يفحص بعناية",
+  "examples": [
+   "Check over your answers before you hand in the test.",
+   "The mechanic checked over the engine."
+  ],
+  "blankForms": [
+   "Check over",
+   "checked over"
+  ],
+  "synonyms": [
+   "inspect",
+   "examine",
+   "look over"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: check family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q30, Q31, Q70, Q75",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-046",
+  "word": "check on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To look at someone or something to see how it is doing.",
+  "arabic": "يطمئنّ على",
+  "examples": [
+   "I'll check on the baby in a few minutes.",
+   "She checks on her grandmother every day."
+  ],
+  "blankForms": [
+   "check on",
+   "checks on"
+  ],
+  "synonyms": [
+   "monitor",
+   "look in on"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: check family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q30, Q31",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-047",
+  "word": "carry out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To complete or perform a task, plan, or order.",
+  "arabic": "ينفّذ / ينجز",
+  "examples": [
+   "The soldiers carried out the order immediately.",
+   "We will carry out the experiment tomorrow."
+  ],
+  "blankForms": [
+   "carried out",
+   "carry out"
+  ],
+  "synonyms": [
+   "perform",
+   "complete",
+   "execute"
+  ],
+  "antonyms": [
+   "abandon"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: carry family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q68, Q72-75, Q98, Q99",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-048",
+  "word": "get over",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To recover from an illness or an upsetting experience.",
+  "arabic": "يتعافى من / يتجاوز",
+  "examples": [
+   "It took me two months to get over the flu.",
+   "She never got over the loss of her dog."
+  ],
+  "blankForms": [
+   "get over",
+   "got over"
+  ],
+  "synonyms": [
+   "recover from",
+   "overcome"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q14, Q52, Q53, Q58, Q59, Q119",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-049",
+  "word": "pop up",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To appear suddenly or unexpectedly.",
+  "arabic": "يظهر فجأة",
+  "examples": [
+   "A window popped up on the screen.",
+   "Snakes can pop up from behind the rocks."
+  ],
+  "blankForms": [
+   "popped up",
+   "pop up"
+  ],
+  "synonyms": [
+   "appear",
+   "emerge"
+  ],
+  "antonyms": [
+   "disappear"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: pop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q14",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-050",
+  "word": "get in on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To become involved in an activity or take part in a deal.",
+  "arabic": "يشارك في / يدخل في",
+  "examples": [
+   "Many investors wanted to get in on the deal.",
+   "Can I get in on the game?"
+  ],
+  "blankForms": [
+   "get in on"
+  ],
+  "synonyms": [
+   "join",
+   "participate in"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q14, Q16",
+  "reviewFlag": true,
+  "reviewNote": "Only appears as a distractor option; meaning is idiomatic."
+ },
+ {
+  "id": "vp-051",
+  "word": "go over",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To review or examine something carefully.",
+  "arabic": "يراجع / يفحص",
+  "examples": [
+   "We should go over the vocabulary before the quiz.",
+   "The teacher went over the homework with us."
+  ],
+  "blankForms": [
+   "go over",
+   "went over"
+  ],
+  "synonyms": [
+   "review",
+   "examine",
+   "check"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: go family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q14, Q57, Q58, Q59, Q60, Q62",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-052",
+  "word": "catch up with",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To reach someone who is ahead of you; to reach the same level.",
+  "arabic": "يلحق بـ",
+  "examples": [
+   "Run ahead; I'll catch up with you later.",
+   "She studied hard to catch up with her classmates."
+  ],
+  "blankForms": [
+   "catch up with"
+  ],
+  "synonyms": [
+   "overtake",
+   "reach"
+  ],
+  "antonyms": [
+   "fall behind"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: catch family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q15",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-053",
+  "word": "look in on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To visit briefly to check that someone is all right.",
+  "arabic": "يزور سريعًا للاطمئنان",
+  "examples": [
+   "I'll look in on your mother while you are away.",
+   "The nurse looks in on the patients every hour."
+  ],
+  "blankForms": [
+   "look in on",
+   "looks in on"
+  ],
+  "synonyms": [
+   "check on",
+   "visit"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q15, Q118, Q119",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-054",
+  "word": "hand in",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To give a paper or assignment to a teacher or boss.",
+  "arabic": "يسلّم (واجبًا)",
+  "examples": [
+   "Please hand in your tests when you finish.",
+   "He handed in his report on time."
+  ],
+  "blankForms": [
+   "hand in",
+   "handed in"
+  ],
+  "synonyms": [
+   "submit",
+   "turn in"
+  ],
+  "antonyms": [
+   "take back"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: hand family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q17",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-055",
+  "word": "look after",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To take care of someone or something.",
+  "arabic": "يعتني بـ / يرعى",
+  "examples": [
+   "The babysitter looked after our children.",
+   "She looks after her elderly mother."
+  ],
+  "blankForms": [
+   "looked after",
+   "looks after"
+  ],
+  "synonyms": [
+   "take care of",
+   "tend",
+   "mind"
+  ],
+  "antonyms": [
+   "neglect"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q17, Q54",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-056",
+  "word": "send for",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To ask someone to come; to summon.",
+  "arabic": "يستدعي / يطلب حضور",
+  "examples": [
+   "The supervisor sent for me this morning.",
+   "We should send for a doctor."
+  ],
+  "blankForms": [
+   "sent for",
+   "send for"
+  ],
+  "synonyms": [
+   "summon",
+   "call for"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: send family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q18, Q44, Q48",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-057",
+  "word": "chip in",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To contribute money or help together with others.",
+  "arabic": "يساهم (بالمال)",
+  "examples": [
+   "We all chipped in to buy the general a gift.",
+   "If everyone chips in, we can finish quickly."
+  ],
+  "blankForms": [
+   "chipped in",
+   "chips in"
+  ],
+  "synonyms": [
+   "contribute",
+   "donate"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: chip family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q19, Q115",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-058",
+  "word": "get together",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To meet socially; to gather.",
+  "arabic": "يجتمع / يلتقي",
+  "examples": [
+   "Let's get together for coffee on Saturday.",
+   "The whole family gets together at Eid."
+  ],
+  "blankForms": [
+   "get together",
+   "gets together"
+  ],
+  "synonyms": [
+   "meet",
+   "gather",
+   "assemble"
+  ],
+  "antonyms": [
+   "split up"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q19",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-059",
+  "word": "look into",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To investigate or examine a matter.",
+  "arabic": "يحقّق في",
+  "examples": [
+   "The police will look into the matter.",
+   "I'll look into why the bill is so high."
+  ],
+  "blankForms": [
+   "look into"
+  ],
+  "synonyms": [
+   "investigate",
+   "examine",
+   "explore"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q20, Q63, Q114",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-060",
+  "word": "look through",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To examine something by reading or searching quickly.",
+  "arabic": "يتصفّح / يمرّ بنظره على",
+  "examples": [
+   "She looked through her bag for the keys.",
+   "I looked through the report but found no errors."
+  ],
+  "blankForms": [
+   "looked through"
+  ],
+  "synonyms": [
+   "browse",
+   "skim",
+   "scan"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q20",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-061",
+  "word": "point out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To draw attention to something.",
+  "arabic": "يُشير إلى / يلفت الانتباه إلى",
+  "examples": [
+   "The guide pointed out the old fort on the hill.",
+   "Let me point out one mistake in your plan."
+  ],
+  "blankForms": [
+   "pointed out",
+   "point out"
+  ],
+  "synonyms": [
+   "indicate",
+   "highlight",
+   "mention"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: point family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q21",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-062",
+  "word": "pick up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To lift something; to collect someone or something; to learn casually.",
+  "arabic": "يلتقط / يقلّ / يتعلّم عرضًا",
+  "examples": [
+   "I'll pick up the kids from school at three.",
+   "She picked up some Spanish while living in Madrid."
+  ],
+  "blankForms": [
+   "pick up",
+   "picked up"
+  ],
+  "synonyms": [
+   "collect",
+   "lift",
+   "learn"
+  ],
+  "antonyms": [
+   "drop off",
+   "put down"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: pick family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q21",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-063",
+  "word": "look up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To search for information in a dictionary, book, or online.",
+  "arabic": "يبحث عن (معلومة)",
+  "examples": [
+   "Look up the word in your dictionary.",
+   "I looked up the flight times online."
+  ],
+  "blankForms": [
+   "Look up",
+   "looked up"
+  ],
+  "synonyms": [
+   "search for",
+   "consult"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q22",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-064",
+  "word": "come to",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To regain consciousness.",
+  "arabic": "يستعيد وعيه / يفيق",
+  "examples": [
+   "He came to a few minutes after he fainted.",
+   "She slowly came to in the hospital."
+  ],
+  "blankForms": [
+   "came to"
+  ],
+  "synonyms": [
+   "regain consciousness",
+   "revive"
+  ],
+  "antonyms": [
+   "pass out",
+   "faint"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: come family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q22, Q28, Q32, Q114, Q115",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-065",
+  "word": "wake up",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To stop sleeping; or to make someone stop sleeping.",
+  "arabic": "يستيقظ / يوقظ",
+  "examples": [
+   "The alarm clock woke me up at 5:30.",
+   "I wake up early every day."
+  ],
+  "blankForms": [
+   "woke me up",
+   "wake up"
+  ],
+  "synonyms": [
+   "awaken",
+   "rouse"
+  ],
+  "antonyms": [
+   "fall asleep"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: wake family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q23, Q112, Q113",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-066",
+  "word": "look out",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To be careful and watch for danger.",
+  "arabic": "ينتبه / يحذر",
+  "examples": [
+   "Look out! A car is coming.",
+   "Look out for slippery floors."
+  ],
+  "blankForms": [
+   "Look out"
+  ],
+  "synonyms": [
+   "watch out",
+   "beware"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q26, Q55",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-067",
+  "word": "lie down",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To recline in a flat position to rest.",
+  "arabic": "يستلقي",
+  "examples": [
+   "I'm tired, so I'm going to lie down for a while.",
+   "The doctor told him to lie down."
+  ],
+  "blankForms": [
+   "lie down"
+  ],
+  "synonyms": [
+   "recline",
+   "rest"
+  ],
+  "antonyms": [
+   "stand up",
+   "get up"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: lie family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q26, Q27",
+  "reviewFlag": true,
+  "reviewNote": "Forms: lie down / lay down / lain down / lying down."
+ },
+ {
+  "id": "vp-068",
+  "word": "get in",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To enter a car; or to arrive at a place.",
+  "arabic": "يركب (سيارة) / يصل",
+  "examples": [
+   "Get in the car; we're late.",
+   "The train gets in at nine."
+  ],
+  "blankForms": [
+   "Get in",
+   "gets in"
+  ],
+  "synonyms": [
+   "enter",
+   "arrive"
+  ],
+  "antonyms": [
+   "get out"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q29, Q52, Q53, Q58, Q59",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-069",
+  "word": "get out",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To leave or exit a place or vehicle.",
+  "arabic": "يخرج / ينزل",
+  "examples": [
+   "Get out of the car here.",
+   "He got out of bed late."
+  ],
+  "blankForms": [
+   "Get out",
+   "got out"
+  ],
+  "synonyms": [
+   "exit",
+   "leave"
+  ],
+  "antonyms": [
+   "get in"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q52, Q53, Q85, Q86",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-070",
+  "word": "get on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To board a bus, train, plane, or ship; also to mount a bicycle or horse.",
+  "arabic": "يصعد (حافلة/قطار/طائرة)",
+  "examples": [
+   "We got on the bus at the corner.",
+   "Get on the plane; they are boarding now."
+  ],
+  "blankForms": [
+   "got on",
+   "Get on"
+  ],
+  "synonyms": [
+   "board",
+   "climb on"
+  ],
+  "antonyms": [
+   "get off"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q53, Q87",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-071",
+  "word": "drop in",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To visit someone informally without arranging it.",
+  "arabic": "يزور دون موعد",
+  "examples": [
+   "Burt dropped in to see me last night.",
+   "Drop in any time you are nearby."
+  ],
+  "blankForms": [
+   "dropped in",
+   "Drop in"
+  ],
+  "synonyms": [
+   "visit",
+   "pop in",
+   "stop by"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q29, Q32, Q37",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-072",
+  "word": "drop in on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To pay an unplanned visit to a person.",
+  "arabic": "يزور (شخصًا) بدون موعد",
+  "examples": [
+   "She dropped in on her old teacher last week.",
+   "I'll drop in on you tomorrow."
+  ],
+  "blankForms": [
+   "dropped in on",
+   "drop in on"
+  ],
+  "synonyms": [
+   "visit",
+   "call on"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q114, Q115, Q117",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-073",
+  "word": "drop by",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To visit informally for a short time.",
+  "arabic": "يمرّ على (لزيارة قصيرة)",
+  "examples": [
+   "Drop by my place anytime you wish.",
+   "He dropped by to say hello."
+  ],
+  "blankForms": [
+   "Drop by",
+   "dropped by"
+  ],
+  "synonyms": [
+   "stop by",
+   "pop in",
+   "come by"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q80, Q81, Q116",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-074",
+  "word": "drop over",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To visit someone informally.",
+  "arabic": "يمرّ على / يزور",
+  "examples": [
+   "Drop over to my house this weekend.",
+   "My neighbors dropped over for tea."
+  ],
+  "blankForms": [
+   "Drop over",
+   "dropped over"
+  ],
+  "synonyms": [
+   "visit",
+   "come over"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q61, Q82",
+  "reviewFlag": true,
+  "reviewNote": "Less common than 'drop by' or 'come over'."
+ },
+ {
+  "id": "vp-075",
+  "word": "come by",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To stop and visit briefly; also to obtain something.",
+  "arabic": "يزور زيارة قصيرة / يحصل على",
+  "examples": [
+   "Come by my house on your way home.",
+   "Mr. Graham told us to come by any time."
+  ],
+  "blankForms": [
+   "Come by",
+   "come by"
+  ],
+  "synonyms": [
+   "visit",
+   "stop by",
+   "drop by"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: come family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q83, Q121",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-076",
+  "word": "drop out",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To leave school or a course before finishing it.",
+  "arabic": "ينسحب من الدراسة / يترك",
+  "examples": [
+   "My brother dropped out of high school a week before graduation.",
+   "Many students drop out of the course."
+  ],
+  "blankForms": [
+   "dropped out",
+   "drop out"
+  ],
+  "synonyms": [
+   "quit",
+   "withdraw",
+   "leave"
+  ],
+  "antonyms": [
+   "graduate"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: drop family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q117",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-077",
+  "word": "get along with",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To have a friendly relationship with someone.",
+  "arabic": "ينسجم مع",
+  "examples": [
+   "I get along with all my coworkers.",
+   "She doesn't get along with her brother."
+  ],
+  "blankForms": [
+   "get along with"
+  ],
+  "synonyms": [
+   "be on good terms with",
+   "be friendly with"
+  ],
+  "antonyms": [
+   "quarrel with"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q38, Q117",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-078",
+  "word": "run across",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To find or meet something or someone by chance.",
+  "arabic": "يعثر على صدفة",
+  "examples": [
+   "I ran across some old photos while cleaning my desk.",
+   "She ran across an old friend at the station."
+  ],
+  "blankForms": [
+   "ran across"
+  ],
+  "synonyms": [
+   "come across",
+   "stumble on",
+   "find"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q39",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-079",
+  "word": "come across",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To find or meet something by chance.",
+  "arabic": "يصادف / يعثر مصادفة",
+  "examples": [
+   "I came across an old letter in the drawer.",
+   "He came across a rare book in the market."
+  ],
+  "blankForms": [
+   "came across"
+  ],
+  "synonyms": [
+   "run across",
+   "stumble on"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: come family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q114, Q115",
+  "reviewFlag": true,
+  "reviewNote": "Appears only as a distractor in Q114-115."
+ },
+ {
+  "id": "vp-080",
+  "word": "find out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To discover or learn a fact.",
+  "arabic": "يكتشف / يعرف",
+  "examples": [
+   "I found out the truth yesterday.",
+   "Can you find out what time the bank opens?"
+  ],
+  "blankForms": [
+   "found out",
+   "find out"
+  ],
+  "synonyms": [
+   "discover",
+   "learn",
+   "detect"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: find family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q39",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-081",
+  "word": "wait on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To serve customers in a restaurant or shop.",
+  "arabic": "يخدم (الزبائن)",
+  "examples": [
+   "The waiter waited on our table.",
+   "She waits on customers in a cafe."
+  ],
+  "blankForms": [
+   "waited on",
+   "waits on"
+  ],
+  "synonyms": [
+   "serve",
+   "attend to"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: wait family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q40",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-082",
+  "word": "be out of",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To have no more of something left.",
+  "arabic": "نفد منه / لم يعد لديه",
+  "examples": [
+   "We are out of sugar; may I borrow some?",
+   "The store is out of milk."
+  ],
+  "blankForms": [
+   "are out of",
+   "is out of"
+  ],
+  "synonyms": [
+   "have run out of",
+   "lack"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q41",
+  "reviewFlag": true,
+  "reviewNote": "Q41 correct option is 'out of'; entry listed as the idiom 'be out of'. Related: run out of."
+ },
+ {
+  "id": "vp-083",
+  "word": "run out",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To use up all of something; to become empty.",
+  "arabic": "ينفد",
+  "examples": [
+   "Our gas ran out on the way back from Houston.",
+   "We are running out of time."
+  ],
+  "blankForms": [
+   "ran out",
+   "running out"
+  ],
+  "synonyms": [
+   "be used up",
+   "finish"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q41, Q45, Q51",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-084",
+  "word": "run out of",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To use up the supply of something.",
+  "arabic": "ينفد منه شيء",
+  "examples": [
+   "We ran out of gas on the highway.",
+   "I'm running out of patience."
+  ],
+  "blankForms": [
+   "ran out of",
+   "running out of"
+  ],
+  "synonyms": [
+   "use up",
+   "exhaust"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q41, Q45, Q51",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-085",
+  "word": "think up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To invent or devise an idea or plan.",
+  "arabic": "يبتكر / يخترع فكرة",
+  "examples": [
+   "He is always thinking up new ways to improve himself.",
+   "Can you think up a good excuse?"
+  ],
+  "blankForms": [
+   "thinking up",
+   "think up"
+  ],
+  "synonyms": [
+   "devise",
+   "invent",
+   "come up with"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: think family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q46",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-086",
+  "word": "see about",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To make arrangements for or deal with something; to inquire.",
+  "arabic": "يتدبّر أمر / يستفسر عن",
+  "examples": [
+   "I'll see about getting you a ticket.",
+   "A good commander will see about what must be done."
+  ],
+  "blankForms": [
+   "see about"
+  ],
+  "synonyms": [
+   "arrange",
+   "look into",
+   "attend to"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: see family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q50",
+  "reviewFlag": true,
+  "reviewNote": "Q50 is a loose paraphrase ('find out what has to be done'); 'see about' is the closest option but not certain."
+ },
+ {
+  "id": "vp-087",
+  "word": "run into",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To meet someone unexpectedly.",
+  "arabic": "يلتقي صدفة",
+  "examples": [
+   "I ran into my best friend at the mall.",
+   "You may run into old classmates there."
+  ],
+  "blankForms": [
+   "ran into",
+   "run into"
+  ],
+  "synonyms": [
+   "bump into",
+   "encounter",
+   "meet"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q51",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-088",
+  "word": "run over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To hit and drive over a person or animal with a vehicle.",
+  "arabic": "يدهس",
+  "examples": [
+   "The truck almost ran over the dog.",
+   "Watch out or you'll get run over."
+  ],
+  "blankForms": [
+   "ran over",
+   "run over"
+  ],
+  "synonyms": [
+   "knock down",
+   "hit"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q51",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-089",
+  "word": "run away",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To flee from a place or person.",
+  "arabic": "يهرب",
+  "examples": [
+   "The boy ran away from home.",
+   "The thief ran away when he saw the police."
+  ],
+  "blankForms": [
+   "ran away"
+  ],
+  "synonyms": [
+   "flee",
+   "escape",
+   "bolt"
+  ],
+  "antonyms": [
+   "stay"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: run family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q51",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-090",
+  "word": "look over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To examine something quickly or carefully; to proofread.",
+  "arabic": "يتفحّص / يراجع",
+  "examples": [
+   "Look over your purchases before you pay.",
+   "Please look over my essay for mistakes."
+  ],
+  "blankForms": [
+   "Look over",
+   "look over"
+  ],
+  "synonyms": [
+   "examine",
+   "check",
+   "proofread"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q91, Q92",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-091",
+  "word": "look forward to",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To await something with pleasure.",
+  "arabic": "يتطلّع إلى بشوق",
+  "examples": [
+   "I look forward to meeting you.",
+   "She is looking forward to the holiday."
+  ],
+  "blankForms": [
+   "look forward to",
+   "looking forward to"
+  ],
+  "synonyms": [
+   "anticipate",
+   "await"
+  ],
+  "antonyms": [
+   "dread"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q54, Q60, Q61, Q118, Q119",
+  "reviewFlag": true,
+  "reviewNote": "Followed by a noun or -ing form."
+ },
+ {
+  "id": "vp-092",
+  "word": "look down on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To consider someone inferior; to regard with contempt.",
+  "arabic": "يحتقر / ينظر باستعلاء إلى",
+  "examples": [
+   "Don't look down on people who are poor.",
+   "He looks down on his coworkers."
+  ],
+  "blankForms": [
+   "look down on",
+   "looks down on"
+  ],
+  "synonyms": [
+   "despise",
+   "scorn",
+   "disdain"
+  ],
+  "antonyms": [
+   "look up to",
+   "respect"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q55",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-093",
+  "word": "look for",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To search for something or someone.",
+  "arabic": "يبحث عن",
+  "examples": [
+   "I'm looking for my keys.",
+   "She looked for a new apartment."
+  ],
+  "blankForms": [
+   "looking for",
+   "looked for"
+  ],
+  "synonyms": [
+   "seek",
+   "search for"
+  ],
+  "antonyms": [
+   "find"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: look family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q91, Q92",
+  "reviewFlag": true,
+  "reviewNote": "Distractor in Q91-92."
+ },
+ {
+  "id": "vp-094",
+  "word": "keep up with",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To stay at the same level or speed as someone; to stay informed.",
+  "arabic": "يواكب / يجاري",
+  "examples": [
+   "Read the newspaper to keep up with the news.",
+   "She runs fast, so it's hard to keep up with her."
+  ],
+  "blankForms": [
+   "keep up with"
+  ],
+  "synonyms": [
+   "stay abreast of",
+   "match"
+  ],
+  "antonyms": [
+   "fall behind"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: keep family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q56, Q57, Q60",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-095",
+  "word": "keep on",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To continue doing something.",
+  "arabic": "يواصل / يستمر",
+  "examples": [
+   "Keep on walking until you reach the corner.",
+   "She kept on talking despite the noise."
+  ],
+  "blankForms": [
+   "Keep on",
+   "kept on"
+  ],
+  "synonyms": [
+   "continue",
+   "carry on",
+   "persist"
+  ],
+  "antonyms": [
+   "stop"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: keep family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q57, Q58",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-096",
+  "word": "go through",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To experience or endure something difficult.",
+  "arabic": "يمرّ بـ / يتحمّل",
+  "examples": [
+   "She went through a terrible time after the accident.",
+   "Few people have gone through what he has."
+  ],
+  "blankForms": [
+   "went through",
+   "gone through"
+  ],
+  "synonyms": [
+   "undergo",
+   "experience",
+   "endure"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: go family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q36, Q56, Q62",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-097",
+  "word": "get on with",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To continue or make progress with a task.",
+  "arabic": "يواصل / يمضي في",
+  "examples": [
+   "Let's get on with the lesson.",
+   "I must get on with my work."
+  ],
+  "blankForms": [
+   "get on with"
+  ],
+  "synonyms": [
+   "continue",
+   "proceed with"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q59, Q118",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-098",
+  "word": "get back",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To receive something returned to you; to return to a place.",
+  "arabic": "يسترجع / يعود",
+  "examples": [
+   "I want to get back the money I lent him.",
+   "We got back from the trip last night."
+  ],
+  "blankForms": [
+   "get back",
+   "got back"
+  ],
+  "synonyms": [
+   "recover",
+   "return",
+   "retrieve"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q87",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-099",
+  "word": "get across",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To make an idea or message understood by others.",
+  "arabic": "يوصل (فكرة) بوضوح",
+  "examples": [
+   "He struggled to get his idea across to the class.",
+   "A good teacher can get her message across."
+  ],
+  "blankForms": [
+   "get his idea across",
+   "get her message across"
+  ],
+  "synonyms": [
+   "communicate",
+   "convey"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q85, Q86",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-100",
+  "word": "get through",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To finish a task; to succeed in making someone understand; to reach someone by phone.",
+  "arabic": "ينجز / يتواصل / يتصل هاتفيًا",
+  "examples": [
+   "I can't get through to him; he never listens.",
+   "We got through all the exercises."
+  ],
+  "blankForms": [
+   "get through",
+   "got through"
+  ],
+  "synonyms": [
+   "finish",
+   "complete",
+   "reach"
+  ],
+  "antonyms": [],
+  "difficulty": "hard",
+  "category": "Phrasal Verbs: get family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q9, Q36, Q86",
+  "reviewFlag": true,
+  "reviewNote": "Q85/Q86 are near-duplicates: 'getting across' and 'getting through' are both acceptable for 'make ideas clear'."
+ },
+ {
+  "id": "vp-101",
+  "word": "hang up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To place clothes on a hanger; or to end a phone call.",
+  "arabic": "يعلّق / يغلق الخط",
+  "examples": [
+   "Hang up your coat in the closet.",
+   "She hung up the phone angrily."
+  ],
+  "blankForms": [
+   "Hang up",
+   "hung up"
+  ],
+  "synonyms": [
+   "suspend",
+   "end the call"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: hang family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q90",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-102",
+  "word": "hang around",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To spend time in a place doing nothing in particular.",
+  "arabic": "يتسكّع / يتسكّع بلا هدف",
+  "examples": [
+   "The boys hang around the mall after school.",
+   "Don't hang around; get to work."
+  ],
+  "blankForms": [
+   "hang around"
+  ],
+  "synonyms": [
+   "loiter",
+   "linger"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: hang family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q90",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-103",
+  "word": "take back",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To return something to where you got it; to withdraw a statement.",
+  "arabic": "يُرجع (شيئًا) / يسحب كلامه",
+  "examples": [
+   "I need to take back this shirt; it doesn't fit.",
+   "He took back what he said."
+  ],
+  "blankForms": [
+   "take back",
+   "took back"
+  ],
+  "synonyms": [
+   "return",
+   "retract"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q98, Q99, Q100-105",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-104",
+  "word": "take out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To remove something from a place; to carry something out of a place.",
+  "arabic": "يُخرج / يزيل",
+  "examples": [
+   "My son takes out the garbage every day.",
+   "He took out a hundred dollar bill from his wallet."
+  ],
+  "blankForms": [
+   "takes out",
+   "took out"
+  ],
+  "synonyms": [
+   "remove",
+   "extract",
+   "withdraw"
+  ],
+  "antonyms": [
+   "put in"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q100, Q103, Q104, Q105",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-105",
+  "word": "take on",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To accept work or responsibility.",
+  "arabic": "يتحمّل (مسؤولية) / يقبل",
+  "examples": [
+   "Ms. Ross can't take on any more work.",
+   "The company took on ten new employees."
+  ],
+  "blankForms": [
+   "take on",
+   "took on"
+  ],
+  "synonyms": [
+   "accept",
+   "undertake",
+   "hire"
+  ],
+  "antonyms": [
+   "turn down"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q102",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-106",
+  "word": "take sides",
+  "pos": "phrasal verb",
+  "separable": false,
+  "definition": "To support one person or group in a disagreement.",
+  "arabic": "ينحاز إلى طرف",
+  "examples": [
+   "Switzerland doesn't take sides in wars.",
+   "I don't want to take sides in your argument."
+  ],
+  "blankForms": [
+   "take sides"
+  ],
+  "synonyms": [
+   "side with",
+   "favor"
+  ],
+  "antonyms": [
+   "stay neutral"
+  ],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: take family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q122",
+  "reviewFlag": true,
+  "reviewNote": "Phrase 'take sides'; verb + noun, but treated as a two-word verb in the quiz."
+ },
+ {
+  "id": "vp-107",
+  "word": "try on",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To put on clothing to see whether it fits.",
+  "arabic": "يجرّب (ملابس)",
+  "examples": [
+   "Try on those shoes to see if they fit.",
+   "She tried on three dresses."
+  ],
+  "blankForms": [
+   "Try on",
+   "tried on"
+  ],
+  "synonyms": [
+   "test"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: try family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q107",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-108",
+  "word": "try out",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To test something by using it.",
+  "arabic": "يجرّب (شيئًا) للتأكد",
+  "examples": [
+   "I want to try out the new equipment.",
+   "They tried out the software before buying it."
+  ],
+  "blankForms": [
+   "try out",
+   "tried out"
+  ],
+  "synonyms": [
+   "test",
+   "sample"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: try family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q108",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-109",
+  "word": "think over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To consider something carefully before deciding.",
+  "arabic": "يفكّر مليًّا في",
+  "examples": [
+   "Think over my offer and tell me tomorrow.",
+   "She thought it over for a week."
+  ],
+  "blankForms": [
+   "Think over",
+   "thought it over"
+  ],
+  "synonyms": [
+   "consider",
+   "ponder",
+   "mull over"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: think family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q106-108",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-110",
+  "word": "turn in",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To submit homework or work; or to go to bed.",
+  "arabic": "يسلّم (واجبًا) / ينام",
+  "examples": [
+   "Turn in your homework to the instructor in the morning.",
+   "He turned in his report on Friday."
+  ],
+  "blankForms": [
+   "Turn in",
+   "turned in"
+  ],
+  "synonyms": [
+   "submit",
+   "hand in"
+  ],
+  "antonyms": [],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: turn family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q110, Q111",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-111",
+  "word": "turn over",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To flip something so the other side is up; to hand something over.",
+  "arabic": "يقلب / يسلّم",
+  "examples": [
+   "Turn over the page and continue reading.",
+   "The thief turned over the money to the police."
+  ],
+  "blankForms": [
+   "Turn over",
+   "turned over"
+  ],
+  "synonyms": [
+   "flip",
+   "hand over"
+  ],
+  "antonyms": [],
+  "difficulty": "medium",
+  "category": "Phrasal Verbs: turn family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q110, Q111",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-112",
+  "word": "turn up",
+  "pos": "phrasal verb",
+  "separable": true,
+  "definition": "To increase the volume or heat; or to arrive.",
+  "arabic": "يرفع (الصوت) / يظهر",
+  "examples": [
+   "Please turn up the volume; I can't hear.",
+   "He turned up late as usual."
+  ],
+  "blankForms": [
+   "turn up",
+   "turned up"
+  ],
+  "synonyms": [
+   "increase",
+   "raise",
+   "show up"
+  ],
+  "antonyms": [
+   "turn down"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: turn family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q123",
+  "reviewFlag": false,
+  "reviewNote": ""
+ },
+ {
+  "id": "vp-113",
+  "word": "cheer up",
+  "pos": "phrasal verb",
+  "separable": "depends",
+  "definition": "To become happier or make someone feel happier.",
+  "arabic": "يُبهج / يرفع المعنويات",
+  "examples": [
+   "Cheer up! Everything will be fine.",
+   "I bought her flowers to cheer her up."
+  ],
+  "blankForms": [
+   "Cheer up",
+   "cheer her up"
+  ],
+  "synonyms": [
+   "brighten",
+   "comfort"
+  ],
+  "antonyms": [
+   "depress"
+  ],
+  "difficulty": "easy",
+  "category": "Phrasal Verbs: cheer family",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q76, Q120",
+  "reviewFlag": false,
+  "reviewNote": ""
+ }
+]

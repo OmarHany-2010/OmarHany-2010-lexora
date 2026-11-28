@@ -1,0 +1,5783 @@
+[
+ {
+  "id": "pv-001",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q1, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "We have to postpone the meeting until next week.",
+  "options": [
+   {
+    "key": "A",
+    "text": "bring back"
+   },
+   {
+    "key": "B",
+    "text": "show off"
+   },
+   {
+    "key": "C",
+    "text": "put off"
+   },
+   {
+    "key": "D",
+    "text": "put away"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put off' means to delay something to a later time, which matches 'postpone the meeting until next week'.",
+   "wrong": {
+    "A": "'Bring back' means return something or revive it; it does not mean delay a meeting.",
+    "B": "'Show off' means to display your skills or possessions proudly, unrelated to scheduling.",
+    "D": "'Put away' means to store something in its place (e.g. put away the dishes), not to reschedule."
+   },
+   "concept": "'Put off' is a separable phrasal verb meaning postpone: put off the meeting / put it off.",
+   "tip": "Replace the verb in the stem with 'delay' and see which option keeps the meaning.",
+   "ar": "put off = يؤجّل. مثال: We put off the meeting."
+  },
+  "tags": [
+   "put",
+   "put off"
+  ]
+ },
+ {
+  "id": "pv-002",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q2, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Abdulla really resembles his grandfather.",
+  "options": [
+   {
+    "key": "A",
+    "text": "looks back at"
+   },
+   {
+    "key": "B",
+    "text": "talks back to"
+   },
+   {
+    "key": "C",
+    "text": "takes after"
+   },
+   {
+    "key": "D",
+    "text": "stood by him"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take after' means to look or behave like an older family member, matching 'resembles his grandfather'.",
+   "wrong": {
+    "A": "'Look back at' means to turn and look at something behind you or recall the past, not resemble.",
+    "B": "'Talk back to' means to answer rudely to someone in authority.",
+    "D": "'Stood by him' means supported him; it is also past tense, which does not fit the present-tense stem."
+   },
+   "concept": "'Take after' is inseparable and used for family resemblance (looks or character).",
+   "tip": "Family resemblance verbs: take after (relatives), look like (anyone).",
+   "ar": "take after = يشبه (أحد أفراد العائلة)."
+  },
+  "tags": [
+   "take",
+   "takes after"
+  ]
+ },
+ {
+  "id": "pv-003",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q3, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "turn",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "President Clinton rejected the new tax proposal from Congress.",
+  "options": [
+   {
+    "key": "A",
+    "text": "took it over"
+   },
+   {
+    "key": "B",
+    "text": "put it on"
+   },
+   {
+    "key": "C",
+    "text": "turned it down"
+   },
+   {
+    "key": "D",
+    "text": "called it good"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Turned it down' means refused an offer or proposal, the same as 'rejected'.",
+   "wrong": {
+    "A": "'Took it over' means assumed control of something, not refused it.",
+    "B": "'Put it on' means to wear or switch on something, which makes no sense for a tax proposal.",
+    "D": "'Called it good' is an informal idea of declaring something satisfactory, the opposite of rejecting."
+   },
+   "concept": "'Turn down' (separable) means reject or refuse; it can also mean lower a volume.",
+   "tip": "Reject/refuse = turn down; accept = take up/take on.",
+   "ar": "turn down = يرفض."
+  },
+  "tags": [
+   "turn",
+   "turned it down"
+  ]
+ },
+ {
+  "id": "pv-004",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q4, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "hold",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Please be patient. Just wait for a minute longer!",
+  "options": [
+   {
+    "key": "A",
+    "text": "hold on"
+   },
+   {
+    "key": "B",
+    "text": "come over"
+   },
+   {
+    "key": "C",
+    "text": "stand up"
+   },
+   {
+    "key": "D",
+    "text": "drop off"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Hold on' means to wait for a short time, matching 'wait for a minute longer'.",
+   "wrong": {
+    "B": "'Come over' means visit someone's place, not wait.",
+    "C": "'Stand up' means rise to your feet; it says nothing about being patient.",
+    "D": "'Drop off' means to deliver something or fall asleep; it does not mean wait."
+   },
+   "concept": "'Hold on' is an inseparable phrasal verb meaning wait (often on the phone).",
+   "tip": "'Be patient / wait a minute' -> hold on.",
+   "ar": "hold on = انتظر لحظة."
+  },
+  "tags": [
+   "hold",
+   "hold on"
+  ]
+ },
+ {
+  "id": "pv-005",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q5, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "What time did you rise from bed this morning?",
+  "options": [
+   {
+    "key": "A",
+    "text": "stand up"
+   },
+   {
+    "key": "B",
+    "text": "go up"
+   },
+   {
+    "key": "C",
+    "text": "wake down"
+   },
+   {
+    "key": "D",
+    "text": "get up"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get up' is the normal phrasal verb for leaving your bed after sleeping, matching 'rise from bed'.",
+   "wrong": {
+    "A": "'Stand up' means rise to your feet from sitting; it is not used for leaving a bed after sleep.",
+    "B": "'Go up' means ascend or increase, not leave bed.",
+    "C": "'Wake down' does not exist; the real verb is 'wake up' and it would not mean rise."
+   },
+   "concept": "'Get up' = leave your bed; 'wake up' = stop sleeping. They are different actions.",
+   "tip": "For 'from bed' choose get up.",
+   "ar": "get up = يستيقظ ويقوم من السرير."
+  },
+  "tags": [
+   "get",
+   "get up"
+  ]
+ },
+ {
+  "id": "pv-006",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q6, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The ECL test was canceled for today.",
+  "options": [
+   {
+    "key": "A",
+    "text": "put on"
+   },
+   {
+    "key": "B",
+    "text": "turned off"
+   },
+   {
+    "key": "C",
+    "text": "run off"
+   },
+   {
+    "key": "D",
+    "text": "called off"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Called off' means canceled, matching 'was canceled'.",
+   "wrong": {
+    "A": "'Put on' means to present (a show) or wear; it does not cancel anything.",
+    "B": "'Turned off' means to switch off a device, not cancel an event.",
+    "C": "'Run off' means to flee or print copies, which does not fit a test."
+   },
+   "concept": "'Call off' (separable) = cancel an event or plan.",
+   "tip": "Event + canceled -> call off.",
+   "ar": "call off = يلغي."
+  },
+  "tags": [
+   "call",
+   "called off"
+  ]
+ },
+ {
+  "id": "pv-007",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q7, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "toss",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Don’t discard your ALC books because they are useful for studying.",
+  "options": [
+   {
+    "key": "A",
+    "text": "take off"
+   },
+   {
+    "key": "B",
+    "text": "throw up"
+   },
+   {
+    "key": "C",
+    "text": "toss out"
+   },
+   {
+    "key": "D",
+    "text": "give in"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Toss out' means to throw away, a synonym of 'discard'.",
+   "wrong": {
+    "A": "'Take off' means remove clothing or leave the ground (planes), not throw away.",
+    "B": "'Throw up' means vomit, so it cannot mean discard here.",
+    "D": "'Give in' means surrender or yield, not dispose of books."
+   },
+   "concept": "'Toss out' / 'throw out' / 'throw away' (separable) all mean discard.",
+   "tip": "Don't confuse throw up (vomit) with throw away (discard).",
+   "ar": "toss out = يرمي / يتخلص من."
+  },
+  "tags": [
+   "toss",
+   "toss out"
+  ]
+ },
+ {
+  "id": "pv-008",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q8, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "He physically resembles Albert Einstein.",
+  "options": [
+   {
+    "key": "A",
+    "text": "is as smart as"
+   },
+   {
+    "key": "B",
+    "text": "looks like"
+   },
+   {
+    "key": "C",
+    "text": "takes over"
+   },
+   {
+    "key": "D",
+    "text": "brings up"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Looks like' means has a similar appearance, matching 'physically resembles'.",
+   "wrong": {
+    "A": "'Is as smart as' compares intelligence, but the stem is about physical appearance.",
+    "C": "'Takes over' means assumes control, which is not about resemblance.",
+    "D": "'Brings up' means raise a topic or raise a child, not resemble."
+   },
+   "concept": "Resemble = look like (appearance) or take after (family).",
+   "tip": "'Physically' points to look like.",
+   "ar": "looks like = يشبه شكلا."
+  },
+  "tags": [
+   "look",
+   "looks like"
+  ]
+ },
+ {
+  "id": "pv-009",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q9, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "go",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "“Please continue reading the lesson for us, Captain Rosato.”",
+  "options": [
+   {
+    "key": "A",
+    "text": "go on"
+   },
+   {
+    "key": "B",
+    "text": "do over"
+   },
+   {
+    "key": "C",
+    "text": "cut it out"
+   },
+   {
+    "key": "D",
+    "text": "get through"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Go on' means continue, matching 'continue reading'.",
+   "wrong": {
+    "B": "'Do over' means repeat something from the start, not simply continue.",
+    "C": "'Cut it out' means stop doing something, the opposite of continue.",
+    "D": "'Get through' means finish or survive something, not keep going."
+   },
+   "concept": "'Go on' (inseparable) = continue; 'go on + -ing' = keep doing.",
+   "tip": "Continue = go on / carry on / keep on.",
+   "ar": "go on = يستمر."
+  },
+  "tags": [
+   "go",
+   "go on"
+  ]
+ },
+ {
+  "id": "pv-010",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q10, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "cut",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "STOP MAKING ME ANGRY!!!!",
+  "options": [
+   {
+    "key": "A",
+    "text": "cut it through"
+   },
+   {
+    "key": "B",
+    "text": "cross it off"
+   },
+   {
+    "key": "C",
+    "text": "cut it out"
+   },
+   {
+    "key": "D",
+    "text": "cut it on"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Cut it out' is the informal command meaning stop doing something annoying.",
+   "wrong": {
+    "A": "'Cut it through' is not a real phrasal verb.",
+    "B": "'Cross it off' means remove an item from a list, not stop an annoying behavior.",
+    "D": "'Cut it on' is not a real expression."
+   },
+   "concept": "'Cut it out' is a fixed separable idiom with the object 'it' in the middle, meaning stop.",
+   "tip": "Command to stop an annoying act -> cut it out.",
+   "ar": "cut it out = كفى! توقف."
+  },
+  "tags": [
+   "cut",
+   "cut it out"
+  ]
+ },
+ {
+  "id": "pv-011",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q11, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "cut",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Mr. Graham always interrupts our conversations.",
+  "options": [
+   {
+    "key": "A",
+    "text": "stops up"
+   },
+   {
+    "key": "B",
+    "text": "calls out"
+   },
+   {
+    "key": "C",
+    "text": "does over"
+   },
+   {
+    "key": "D",
+    "text": "cuts in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Cuts in' means to interrupt a speaker, matching 'interrupts our conversations'.",
+   "wrong": {
+    "A": "'Stops up' means block (a drain), not interrupt people talking.",
+    "B": "'Calls out' means shout or challenge someone, not the act of interrupting.",
+    "C": "'Does over' means repeat or redecorate."
+   },
+   "concept": "'Cut in' (inseparable) = interrupt; also join a queue unfairly.",
+   "tip": "Interrupt = cut in / break in.",
+   "ar": "cut in = يقاطع."
+  },
+  "tags": [
+   "cut",
+   "cuts in"
+  ]
+ },
+ {
+  "id": "pv-012",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q12, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "The Training Instructor yelled at us.",
+  "options": [
+   {
+    "key": "A",
+    "text": "called up"
+   },
+   {
+    "key": "B",
+    "text": "called us in"
+   },
+   {
+    "key": "C",
+    "text": "called us down"
+   },
+   {
+    "key": "D",
+    "text": "checked us out"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Called us down' is the phrasal verb for scolding someone, matching 'yelled at us'.",
+   "wrong": {
+    "A": "'Called up' means telephone someone or summon to military service.",
+    "B": "'Called us in' means summoned us into a room or office; it does not mean scolded.",
+    "D": "'Checked us out' means examined or looked at us."
+   },
+   "concept": "'Call (someone) down' (separable) = reprimand or scold.",
+   "tip": "Scold/reprimand = call down / tell off.",
+   "ar": "call down = يوبّخ."
+  },
+  "tags": [
+   "call",
+   "called us down"
+  ]
+ },
+ {
+  "id": "pv-013",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q13, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "go",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Enrollment at DLI has gone up in recent years.",
+  "options": [
+   {
+    "key": "A",
+    "text": "gone to the dogs"
+   },
+   {
+    "key": "B",
+    "text": "decreased"
+   },
+   {
+    "key": "C",
+    "text": "stabilized"
+   },
+   {
+    "key": "D",
+    "text": "increased"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Gone up' means risen or increased, so 'increased' is the synonym.",
+   "wrong": {
+    "A": "'Gone to the dogs' means deteriorated badly, which is not simple growth.",
+    "B": "'Decreased' is the opposite meaning.",
+    "C": "'Stabilized' means stopped changing, but the stem says it went up."
+   },
+   "concept": "'Go up' (inseparable) = rise/increase; opposite is go down.",
+   "tip": "Numbers 'go up' = increase.",
+   "ar": "go up = يرتفع / يزداد."
+  },
+  "tags": [
+   "go",
+   "increased"
+  ]
+ },
+ {
+  "id": "pv-014",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q14, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "pop",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Be careful because rattlesnakes may suddenly appear as you walk in the desert.",
+  "options": [
+   {
+    "key": "A",
+    "text": "pop up"
+   },
+   {
+    "key": "B",
+    "text": "get in on"
+   },
+   {
+    "key": "C",
+    "text": "go up to"
+   },
+   {
+    "key": "D",
+    "text": "go over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Pop up' means appear suddenly or unexpectedly, matching 'suddenly appear'.",
+   "wrong": {
+    "B": "'Get in on' means join an activity, not appear.",
+    "C": "'Go up to' means approach someone or reach an amount.",
+    "D": "'Go over' means review or cross something."
+   },
+   "concept": "'Pop up' (inseparable) = appear suddenly (also a pop-up window).",
+   "tip": "'Suddenly appear' -> pop up.",
+   "ar": "pop up = يظهر فجأة."
+  },
+  "tags": [
+   "pop",
+   "pop up"
+  ]
+ },
+ {
+  "id": "pv-015",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q15, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "give",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I surrendered to the police and didn’t try to escape.",
+  "options": [
+   {
+    "key": "A",
+    "text": "gave up"
+   },
+   {
+    "key": "B",
+    "text": "caught up with"
+   },
+   {
+    "key": "C",
+    "text": "checked in on"
+   },
+   {
+    "key": "D",
+    "text": "looked in on"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Gave up' (here 'gave myself up') means surrendered, matching 'surrendered to the police'.",
+   "wrong": {
+    "B": "'Caught up with' means reached someone who was ahead.",
+    "C": "'Checked in on' means briefly visited to see how someone is.",
+    "D": "'Looked in on' means visited briefly to check on someone."
+   },
+   "concept": "'Give up' = surrender or quit; for arrests 'give yourself up' is also used.",
+   "tip": "Surrender = give up / give in.",
+   "ar": "give up = يستسلم."
+  },
+  "tags": [
+   "give",
+   "gave up"
+  ]
+ },
+ {
+  "id": "pv-016",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q16, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "bring",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "That song reminds me of my favorite birthday. It was my 16th birthday party.",
+  "options": [
+   {
+    "key": "A",
+    "text": "call up"
+   },
+   {
+    "key": "B",
+    "text": "get in on"
+   },
+   {
+    "key": "C",
+    "text": "brings back"
+   },
+   {
+    "key": "D",
+    "text": "be over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem typo: '16th' printed as 'my16th' (space added). Options a and d are bare forms and cannot take 'That song' as subject, so only c fits.",
+  "explanation": {
+   "correct": "'Brings back' means causes you to remember, so 'reminds me of' fits; 'brings back (memories)' is the correct form after 'That song'.",
+   "wrong": {
+    "A": "'Call up' is the base form and the subject 'song' needs a third-person verb; it also means telephone.",
+    "B": "'Get in on' means join a project.",
+    "D": "'Be over' is a base form and means be finished."
+   },
+   "concept": "'Bring back' (separable) = cause a memory to return.",
+   "tip": "Check subject-verb agreement: 'song ... brings'.",
+   "ar": "brings back = يعيد الذكريات."
+  },
+  "tags": [
+   "bring",
+   "brings back"
+  ]
+ },
+ {
+  "id": "pv-017",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q17, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "hand",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The instructor had us return our tests to her when we were finished.",
+  "options": [
+   {
+    "key": "A",
+    "text": "hand in"
+   },
+   {
+    "key": "B",
+    "text": "give in"
+   },
+   {
+    "key": "C",
+    "text": "look after"
+   },
+   {
+    "key": "D",
+    "text": "take off"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Hand in' means submit or give work to a teacher.",
+   "wrong": {
+    "B": "'Give in' means yield or surrender, not submit work.",
+    "C": "'Look after' means take care of.",
+    "D": "'Take off' means remove or leave the ground."
+   },
+   "concept": "'Hand in' (separable) = submit; 'turn in' is a synonym.",
+   "tip": "Submit work = hand in / turn in.",
+   "ar": "hand in = يسلّم."
+  },
+  "tags": [
+   "hand",
+   "hand in"
+  ]
+ },
+ {
+  "id": "pv-018",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q18, p.1",
+  "category": "Phrasal Verbs",
+  "subcategory": "bring",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Return your books to me at the library.",
+  "options": [
+   {
+    "key": "A",
+    "text": "bring back"
+   },
+   {
+    "key": "B",
+    "text": "go into"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "send for"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Bring back' means return an item to a person or place.",
+   "wrong": {
+    "B": "'Go into' means enter.",
+    "C": "'Take off' means remove or depart.",
+    "D": "'Send for' means request that someone come or be sent."
+   },
+   "concept": "'Bring back' (separable) = return something to where it came from.",
+   "tip": "Return an object -> bring back / take back.",
+   "ar": "bring back = يعيد (شيئا)."
+  },
+  "tags": [
+   "bring",
+   "bring back"
+  ]
+ },
+ {
+  "id": "pv-019",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q19, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "chip",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "General Floyd is graduating, so I think we should contribute to buy him a present.",
+  "options": [
+   {
+    "key": "A",
+    "text": "add together"
+   },
+   {
+    "key": "B",
+    "text": "wait over"
+   },
+   {
+    "key": "C",
+    "text": "get together"
+   },
+   {
+    "key": "D",
+    "text": "chip in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Chip in' means each person contributes a small amount of money, matching 'contribute to buy a present'.",
+   "wrong": {
+    "A": "'Add together' means sum numbers.",
+    "B": "'Wait over' is not a real phrasal verb.",
+    "C": "'Get together' means meet or gather, not pay."
+   },
+   "concept": "'Chip in' (inseparable) = contribute money or effort jointly.",
+   "tip": "Group gift/money -> chip in.",
+   "ar": "chip in = يساهم بمبلغ."
+  },
+  "tags": [
+   "chip",
+   "chip in"
+  ]
+ },
+ {
+  "id": "pv-020",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q20, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "bring",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Why do you always talk about that subject?",
+  "options": [
+   {
+    "key": "A",
+    "text": "look into"
+   },
+   {
+    "key": "B",
+    "text": "put out"
+   },
+   {
+    "key": "C",
+    "text": "look through"
+   },
+   {
+    "key": "D",
+    "text": "bring up"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Bring up' means raise a topic for discussion, matching 'talk about that subject'.",
+   "wrong": {
+    "A": "'Look into' means investigate.",
+    "B": "'Put out' means extinguish or publish.",
+    "C": "'Look through' means scan or read quickly."
+   },
+   "concept": "'Bring up' (separable) = mention a topic; also raise a child.",
+   "tip": "Subject/topic of conversation -> bring up.",
+   "ar": "bring up = يطرح موضوعا."
+  },
+  "tags": [
+   "bring",
+   "bring up"
+  ]
+ },
+ {
+  "id": "pv-021",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q21, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "point",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The tour guide called our attention to the Alamo and many other sights.",
+  "options": [
+   {
+    "key": "A",
+    "text": "picked up"
+   },
+   {
+    "key": "B",
+    "text": "gone to"
+   },
+   {
+    "key": "C",
+    "text": "pointed out"
+   },
+   {
+    "key": "D",
+    "text": "put on"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Pointed out' means drew attention to something, matching 'called our attention to'.",
+   "wrong": {
+    "A": "'Picked up' means lifted or collected.",
+    "B": "'Gone to' is not a phrasal verb meaning draw attention.",
+    "D": "'Put on' means wear or stage a show."
+   },
+   "concept": "'Point out' (separable) = draw attention to.",
+   "tip": "'Call attention to' = point out.",
+   "ar": "point out = يشير إلى / يلفت النظر."
+  },
+  "tags": [
+   "point",
+   "pointed out"
+  ]
+ },
+ {
+  "id": "pv-022",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q22, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "You had better wear some warm clothes today because it is cold outside.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look up"
+   },
+   {
+    "key": "B",
+    "text": "call in"
+   },
+   {
+    "key": "C",
+    "text": "come to"
+   },
+   {
+    "key": "D",
+    "text": "put on"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put on' means dress yourself in clothes.",
+   "wrong": {
+    "A": "'Look up' means search for information.",
+    "B": "'Call in' means summon or telephone.",
+    "C": "'Come to' means regain consciousness or total an amount."
+   },
+   "concept": "'Put on' (separable) = wear clothing; opposite is take off.",
+   "tip": "Clothes -> put on.",
+   "ar": "put on = يرتدي."
+  },
+  "tags": [
+   "put",
+   "put on"
+  ]
+ },
+ {
+  "id": "pv-023",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q23, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The teacher asked me to answer the question.",
+  "options": [
+   {
+    "key": "A",
+    "text": "saw me"
+   },
+   {
+    "key": "B",
+    "text": "turned off"
+   },
+   {
+    "key": "C",
+    "text": "woke up"
+   },
+   {
+    "key": "D",
+    "text": "called on"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Called on' means selected a student to speak, matching 'asked me to answer'.",
+   "wrong": {
+    "A": "'Saw me' is not a phrasal verb and does not mean ask to answer.",
+    "B": "'Turned off' means switched off.",
+    "C": "'Woke up' means stopped sleeping."
+   },
+   "concept": "'Call on' (inseparable) = ask someone to speak in class; also visit.",
+   "tip": "Teacher + student answer -> call on.",
+   "ar": "call on = ينادي على (طالب)."
+  },
+  "tags": [
+   "call",
+   "called on"
+  ]
+ },
+ {
+  "id": "pv-024",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q24, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I will visit you tonight after school.",
+  "options": [
+   {
+    "key": "A",
+    "text": "call on"
+   },
+   {
+    "key": "B",
+    "text": "check out"
+   },
+   {
+    "key": "C",
+    "text": "check in"
+   },
+   {
+    "key": "D",
+    "text": "do over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Call on' means to visit a person, matching 'visit you tonight'.",
+   "wrong": {
+    "B": "'Check out' means examine or leave a hotel.",
+    "C": "'Check in' means register at a hotel or airport.",
+    "D": "'Do over' means repeat."
+   },
+   "concept": "'Call on' (inseparable) = pay a visit to a person.",
+   "tip": "Visit a PERSON -> call on / drop in on.",
+   "ar": "call on = يزور شخصا."
+  },
+  "tags": [
+   "call",
+   "call on"
+  ]
+ },
+ {
+  "id": "pv-025",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q25, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "stand",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Get to your feet when the General comes into the room!",
+  "options": [
+   {
+    "key": "A",
+    "text": "sit down"
+   },
+   {
+    "key": "B",
+    "text": "get one"
+   },
+   {
+    "key": "C",
+    "text": "go up"
+   },
+   {
+    "key": "D",
+    "text": "stand up"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Stand up' means rise to your feet, matching 'Get to your feet'.",
+   "wrong": {
+    "A": "'Sit down' is the opposite action.",
+    "B": "'Get one' is not a phrasal verb here.",
+    "C": "'Go up' means ascend or increase, not rise from a seat."
+   },
+   "concept": "'Stand up' (inseparable) = rise to your feet.",
+   "tip": "'Get to your feet' = stand up.",
+   "ar": "stand up = يقف."
+  },
+  "tags": [
+   "stand",
+   "stand up"
+  ]
+ },
+ {
+  "id": "pv-026",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q26, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Be careful… the supervisor is watching!",
+  "options": [
+   {
+    "key": "A",
+    "text": "lie down"
+   },
+   {
+    "key": "B",
+    "text": "call in"
+   },
+   {
+    "key": "C",
+    "text": "look out"
+   },
+   {
+    "key": "D",
+    "text": "like it"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Look out' means be careful or watch for danger, like 'Be careful'.",
+   "wrong": {
+    "A": "'Lie down' means recline.",
+    "B": "'Call in' means summon or telephone.",
+    "D": "'Like it' is not a phrasal verb and gives no warning."
+   },
+   "concept": "'Look out!' = warning to be careful.",
+   "tip": "Warning exclamations: look out, watch out.",
+   "ar": "look out = احذر!"
+  },
+  "tags": [
+   "look",
+   "look out"
+  ]
+ },
+ {
+  "id": "pv-027",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q27, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "lie",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I will recline on my bed and sleep.",
+  "options": [
+   {
+    "key": "A",
+    "text": "report in"
+   },
+   {
+    "key": "B",
+    "text": "get up"
+   },
+   {
+    "key": "C",
+    "text": "lie down"
+   },
+   {
+    "key": "D",
+    "text": "get down"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Lie down' means recline, matching 'recline on my bed'.",
+   "wrong": {
+    "A": "'Report in' means check in with a superior.",
+    "B": "'Get up' means rise, the opposite.",
+    "D": "'Get down' means descend or depress."
+   },
+   "concept": "'Lie down' (inseparable) = recline. Do not confuse with 'lay'.",
+   "tip": "Recline = lie down.",
+   "ar": "lie down = يستلقي."
+  },
+  "tags": [
+   "lie",
+   "lie down"
+  ]
+ },
+ {
+  "id": "pv-028",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q28, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "come",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "We hope he will become conscious after he fainted.",
+  "options": [
+   {
+    "key": "A",
+    "text": "come over"
+   },
+   {
+    "key": "B",
+    "text": "come up"
+   },
+   {
+    "key": "C",
+    "text": "come to"
+   },
+   {
+    "key": "D",
+    "text": "come in"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Come to' means regain consciousness after fainting.",
+   "wrong": {
+    "A": "'Come over' means visit.",
+    "B": "'Come up' means approach or arise as a topic.",
+    "D": "'Come in' means enter."
+   },
+   "concept": "'Come to' (inseparable) = recover consciousness.",
+   "tip": "Fainted -> come to.",
+   "ar": "come to = يستعيد وعيه."
+  },
+  "tags": [
+   "come",
+   "come to"
+  ]
+ },
+ {
+  "id": "pv-029",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q29, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Your plane will arrive at Gate 10, at 10:24 PM.",
+  "options": [
+   {
+    "key": "A",
+    "text": "go in"
+   },
+   {
+    "key": "B",
+    "text": "go on"
+   },
+   {
+    "key": "C",
+    "text": "drop in"
+   },
+   {
+    "key": "D",
+    "text": "get in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get in' means to arrive (planes, trains), matching 'will arrive'.",
+   "wrong": {
+    "A": "'Go in' means enter.",
+    "B": "'Go on' means continue.",
+    "C": "'Drop in' means visit casually."
+   },
+   "concept": "'Get in' (inseparable) = arrive (for transport).",
+   "tip": "Transport arrives -> get in.",
+   "ar": "get in = يصل."
+  },
+  "tags": [
+   "get",
+   "get in"
+  ]
+ },
+ {
+  "id": "pv-030",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q30, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "You must register at the hotel desk before you get a room key.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check in"
+   },
+   {
+    "key": "B",
+    "text": "check out"
+   },
+   {
+    "key": "C",
+    "text": "check over"
+   },
+   {
+    "key": "D",
+    "text": "check on"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check in' means register on arrival at a hotel.",
+   "wrong": {
+    "B": "'Check out' means leave a hotel.",
+    "C": "'Check over' means examine.",
+    "D": "'Check on' means verify someone's condition."
+   },
+   "concept": "'Check in' = register; opposite: check out.",
+   "tip": "Register at hotel -> check in.",
+   "ar": "check in = يسجّل الدخول."
+  },
+  "tags": [
+   "check",
+   "check in"
+  ]
+ },
+ {
+  "id": "pv-031",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q31, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "You must leave your key at the hotel desk when you leave.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check on"
+   },
+   {
+    "key": "B",
+    "text": "check out"
+   },
+   {
+    "key": "C",
+    "text": "check in"
+   },
+   {
+    "key": "D",
+    "text": "check over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check out' means leave a hotel and settle the key.",
+   "wrong": {
+    "A": "'Check on' means look to see how someone or something is.",
+    "C": "'Check in' is arriving.",
+    "D": "'Check over' means examine."
+   },
+   "concept": "'Check out' (inseparable for hotel) = depart after paying.",
+   "tip": "Leave hotel -> check out.",
+   "ar": "check out = يغادر الفندق."
+  },
+  "tags": [
+   "check",
+   "check out"
+  ]
+ },
+ {
+  "id": "pv-032",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q32, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Burt was near my home last night so he ______ to see me.",
+  "options": [
+   {
+    "key": "A",
+    "text": "dropped off"
+   },
+   {
+    "key": "B",
+    "text": "came to"
+   },
+   {
+    "key": "C",
+    "text": "gave up"
+   },
+   {
+    "key": "D",
+    "text": "dropped in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Dropped in' means visited without prior arrangement, matching 'came to see me' after being near.",
+   "wrong": {
+    "A": "'Dropped off' means delivered something or fell asleep.",
+    "B": "'Came to' means regained consciousness and cannot take 'to see me'.",
+    "C": "'Gave up' means quit."
+   },
+   "concept": "'Drop in' (inseparable) = visit informally.",
+   "tip": "Being nearby + visit -> drop in.",
+   "ar": "drop in = يزور بدون موعد."
+  },
+  "tags": [
+   "drop",
+   "dropped in"
+  ]
+ },
+ {
+  "id": "pv-033",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q33, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "come",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Burt was near my home last night so he ______ to see me.",
+  "options": [
+   {
+    "key": "A",
+    "text": "came over"
+   },
+   {
+    "key": "B",
+    "text": "did over"
+   },
+   {
+    "key": "C",
+    "text": "went on"
+   },
+   {
+    "key": "D",
+    "text": "looked over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Came over' means visited my place, matching 'came to see me'.",
+   "wrong": {
+    "B": "'Did over' means redid.",
+    "C": "'Went on' means continued.",
+    "D": "'Looked over' means examined."
+   },
+   "concept": "'Come over' (inseparable) = visit someone's home.",
+   "tip": "Same stem as Q32, but here the options include came over.",
+   "ar": "come over = يزور."
+  },
+  "tags": [
+   "come",
+   "came over"
+  ]
+ },
+ {
+  "id": "pv-034",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q34, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "give",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Everyone could see that he was defeated but he wouldn’t quit.",
+  "options": [
+   {
+    "key": "A",
+    "text": "give over"
+   },
+   {
+    "key": "B",
+    "text": "give up"
+   },
+   {
+    "key": "C",
+    "text": "give on"
+   },
+   {
+    "key": "D",
+    "text": "get in"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Give up' means stop trying, matching 'wouldn't quit'.",
+   "wrong": {
+    "A": "'Give over' is British informal 'stop it' and not quit.",
+    "C": "'Give on' is not a phrasal verb.",
+    "D": "'Get in' means enter."
+   },
+   "concept": "'Give up' (separable) = quit.",
+   "tip": "quit = give up.",
+   "ar": "give up = يستسلم."
+  },
+  "tags": [
+   "give",
+   "give up"
+  ]
+ },
+ {
+  "id": "pv-035",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q35, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "give",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I ______, I don’t know what the right answer is.",
+  "options": [
+   {
+    "key": "A",
+    "text": "see to"
+   },
+   {
+    "key": "B",
+    "text": "give up"
+   },
+   {
+    "key": "C",
+    "text": "give on"
+   },
+   {
+    "key": "D",
+    "text": "give over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'I give up' is the set phrase for admitting you cannot answer.",
+   "wrong": {
+    "A": "'See to' means attend to, so 'I see to' is incomplete.",
+    "C": "'Give on' is not a phrasal verb.",
+    "D": "'Give over' means stop (British), so it does not express admitting defeat."
+   },
+   "concept": "'I give up' = I surrender/I don't know.",
+   "tip": "Admitting defeat in a riddle -> give up.",
+   "ar": "I give up = أستسلم."
+  },
+  "tags": [
+   "give",
+   "give up"
+  ]
+ },
+ {
+  "id": "pv-036",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q36, p.2",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I fell asleep during the movie on TV last night.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get through"
+   },
+   {
+    "key": "B",
+    "text": "be out"
+   },
+   {
+    "key": "C",
+    "text": "dropped off"
+   },
+   {
+    "key": "D",
+    "text": "got down"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Dropped off' means fell asleep, matching 'fell asleep'.",
+   "wrong": {
+    "A": "'Get through' means finish.",
+    "B": "'Be out' is a base form and not past; 'be out' could mean unconscious but the tense fails.",
+    "D": "'Got down' means descended."
+   },
+   "concept": "'Drop off' (inseparable) = fall asleep gradually.",
+   "tip": "Fell asleep -> dropped off / nodded off.",
+   "ar": "drop off = يغفو."
+  },
+  "tags": [
+   "drop",
+   "dropped off"
+  ]
+ },
+ {
+  "id": "pv-037",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q37, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I ______ the papers to your office an hour ago.",
+  "options": [
+   {
+    "key": "A",
+    "text": "dropped off"
+   },
+   {
+    "key": "B",
+    "text": "dropped in"
+   },
+   {
+    "key": "C",
+    "text": "looked in"
+   },
+   {
+    "key": "D",
+    "text": "went off"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Dropped off' with an object means delivered something, matching 'papers to your office'.",
+   "wrong": {
+    "B": "'Dropped in' is intransitive (a visit) and cannot take 'the papers'.",
+    "C": "'Looked in' means glanced inside.",
+    "D": "'Went off' means exploded or left."
+   },
+   "concept": "'Drop off' (separable) = deliver.",
+   "tip": "Deliver something -> drop off.",
+   "ar": "drop off = يوصل / يترك (شيئا)."
+  },
+  "tags": [
+   "drop",
+   "dropped off"
+  ]
+ },
+ {
+  "id": "pv-038",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q38, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The number of students at DLI decreased this month.",
+  "options": [
+   {
+    "key": "A",
+    "text": "went up"
+   },
+   {
+    "key": "B",
+    "text": "dropped off"
+   },
+   {
+    "key": "C",
+    "text": "gave up"
+   },
+   {
+    "key": "D",
+    "text": "got along"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Dropped off' means decreased, matching 'decreased'.",
+   "wrong": {
+    "A": "'Went up' means increased.",
+    "C": "'Gave up' means quit.",
+    "D": "'Got along' means have good relations."
+   },
+   "concept": "'Drop off' (inseparable) = decline in number.",
+   "tip": "Numbers decrease -> drop off / fall off.",
+   "ar": "drop off = ينخفض."
+  },
+  "tags": [
+   "drop",
+   "dropped off"
+  ]
+ },
+ {
+  "id": "pv-039",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q39, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "run",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I accidentally ______ some old pictures that I thought were lost when I was cleaning out my desk.",
+  "options": [
+   {
+    "key": "A",
+    "text": "ran across"
+   },
+   {
+    "key": "B",
+    "text": "found out"
+   },
+   {
+    "key": "C",
+    "text": "looked out"
+   },
+   {
+    "key": "D",
+    "text": "found across"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Ran across' means found by chance.",
+   "wrong": {
+    "B": "'Found out' means learned a fact, not found an object by accident.",
+    "C": "'Looked out' means watch for danger.",
+    "D": "'Found across' is not a real phrasal verb."
+   },
+   "concept": "'Run across' (inseparable) = find or meet by chance.",
+   "tip": "Accidentally found -> run across / come across.",
+   "ar": "run across = يعثر على بالصدفة."
+  },
+  "tags": [
+   "run",
+   "ran across"
+  ]
+ },
+ {
+  "id": "pv-040",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q40, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "wait",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "She served us at the restaurant.",
+  "options": [
+   {
+    "key": "A",
+    "text": "stood by"
+   },
+   {
+    "key": "B",
+    "text": "saw on"
+   },
+   {
+    "key": "C",
+    "text": "waited on"
+   },
+   {
+    "key": "D",
+    "text": "sat on"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Waited on' means served customers, matching 'served us'.",
+   "wrong": {
+    "A": "'Stood by' means supported or waited ready.",
+    "B": "'Saw on' is not a phrasal verb.",
+    "D": "'Sat on' means occupied a seat or suppressed."
+   },
+   "concept": "'Wait on' (inseparable) = serve at table.",
+   "tip": "Restaurant service -> wait on.",
+   "ar": "wait on = يخدم الزبائن."
+  },
+  "tags": [
+   "wait",
+   "waited on"
+  ]
+ },
+ {
+  "id": "pv-041",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q41, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "run",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "We are ______ sugar; please, may I borrow some?",
+  "options": [
+   {
+    "key": "A",
+    "text": "do some"
+   },
+   {
+    "key": "B",
+    "text": "out of"
+   },
+   {
+    "key": "C",
+    "text": "look at"
+   },
+   {
+    "key": "D",
+    "text": "want it"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Out of' means have none left; 'We are out of sugar' = we have no sugar.",
+   "wrong": {
+    "A": "'Do some' makes no sense before 'sugar'.",
+    "C": "'Look at' means observe.",
+    "D": "'Want it' does not fit 'are ___ sugar'."
+   },
+   "concept": "'Be out of' = have no more.",
+   "tip": "'We are ___ sugar; may I borrow some' -> out of.",
+   "ar": "out of = نفد منه."
+  },
+  "tags": [
+   "run",
+   "out of"
+  ]
+ },
+ {
+  "id": "pv-042",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q42, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "stand",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Tammy Wynette will always be next to her man when bad things come in their lives.",
+  "options": [
+   {
+    "key": "A",
+    "text": "go in"
+   },
+   {
+    "key": "B",
+    "text": "go see"
+   },
+   {
+    "key": "C",
+    "text": "stand on"
+   },
+   {
+    "key": "D",
+    "text": "stand by"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Stand by' means support loyally, matching 'next to her man when bad things come'.",
+   "wrong": {
+    "A": "'Go in' means enter.",
+    "B": "'Go see' means go to see something.",
+    "C": "'Stand on' means rest on or insist on."
+   },
+   "concept": "'Stand by' (inseparable) = support someone.",
+   "tip": "Loyal support -> stand by.",
+   "ar": "stand by = يقف إلى جانب."
+  },
+  "tags": [
+   "stand",
+   "stand by"
+  ]
+ },
+ {
+  "id": "pv-043",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q43, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "You have to tolerate or endure a lot of inconveniences in your life.",
+  "options": [
+   {
+    "key": "A",
+    "text": "talk back"
+   },
+   {
+    "key": "B",
+    "text": "put up with"
+   },
+   {
+    "key": "C",
+    "text": "put in with"
+   },
+   {
+    "key": "D",
+    "text": "go in with"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put up with' means tolerate.",
+   "wrong": {
+    "A": "'Talk back' means answer rudely.",
+    "C": "'Put in with' is not a standard phrasal verb.",
+    "D": "'Go in with' means join a partnership."
+   },
+   "concept": "'Put up with' (three-word, inseparable) = tolerate.",
+   "tip": "Tolerate/endure -> put up with.",
+   "ar": "put up with = يتحمل."
+  },
+  "tags": [
+   "put",
+   "put up with"
+  ]
+ },
+ {
+  "id": "pv-044",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q44, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "talk",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Rude children often ______ to their teachers and parents .",
+  "options": [
+   {
+    "key": "A",
+    "text": "talk back"
+   },
+   {
+    "key": "B",
+    "text": "talk in"
+   },
+   {
+    "key": "C",
+    "text": "send for"
+   },
+   {
+    "key": "D",
+    "text": "be in"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Talk back' means answer rudely.",
+   "wrong": {
+    "B": "'Talk in' is not a standard phrasal verb.",
+    "C": "'Send for' means summon.",
+    "D": "'Be in' does not fit 'often ___ to'."
+   },
+   "concept": "'Talk back (to)' = answer disrespectfully.",
+   "tip": "Rude children -> talk back.",
+   "ar": "talk back = يرد بوقاحة."
+  },
+  "tags": [
+   "talk",
+   "talk back"
+  ]
+ },
+ {
+  "id": "pv-045",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q45, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "run",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Our gas tank became empty on the way back from Houston.",
+  "options": [
+   {
+    "key": "A",
+    "text": "run on to"
+   },
+   {
+    "key": "B",
+    "text": "ran off"
+   },
+   {
+    "key": "C",
+    "text": "ran by"
+   },
+   {
+    "key": "D",
+    "text": "ran out"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Ran out' means supply finished, matching 'tank became empty'.",
+   "wrong": {
+    "A": "'Run on to' is not a standard verb.",
+    "B": "'Ran off' means fled.",
+    "C": "'Ran by' means passed by."
+   },
+   "concept": "'Run out' (inseparable) = be exhausted.",
+   "tip": "Supplies finish -> run out.",
+   "ar": "run out = ينفد."
+  },
+  "tags": [
+   "run",
+   "ran out"
+  ]
+ },
+ {
+  "id": "pv-046",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q46, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "think",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Burt is always creating ways in his mind to better himself.",
+  "options": [
+   {
+    "key": "A",
+    "text": "thinking up"
+   },
+   {
+    "key": "B",
+    "text": "thinking down"
+   },
+   {
+    "key": "C",
+    "text": "thinking why"
+   },
+   {
+    "key": "D",
+    "text": "thinking way"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "The blank form is odd: the stem has no gap, and the options are -ing forms; 'is always thinking up' is the only real phrasal verb.",
+  "explanation": {
+   "correct": "'Thinking up' means inventing or devising, matching 'creating ways in his mind'.",
+   "wrong": {
+    "B": "'Thinking down' is not a phrasal verb.",
+    "C": "'Thinking why' is not a phrasal verb.",
+    "D": "'Thinking way' is not a phrasal verb."
+   },
+   "concept": "'Think up' (separable) = invent an idea.",
+   "tip": "Create an idea -> think up.",
+   "ar": "think up = يبتكر."
+  },
+  "tags": [
+   "think",
+   "thinking up"
+  ]
+ },
+ {
+  "id": "pv-047",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q47, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "be",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "In the military the Commander-in Chief is in control of all the troops.",
+  "options": [
+   {
+    "key": "A",
+    "text": "is over"
+   },
+   {
+    "key": "B",
+    "text": "is under"
+   },
+   {
+    "key": "C",
+    "text": "be in"
+   },
+   {
+    "key": "D",
+    "text": "be out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Weak item: 'is over' as 'in control of' is non-standard as a phrasal verb. Only 'is over' is defensible but the key is inferred.",
+  "explanation": {
+   "correct": "'Is over' is used here in the sense of being in authority over someone.",
+   "wrong": {
+    "B": "'Is under' means subordinate, the opposite relationship.",
+    "C": "'Be in' is a base form and does not express authority over troops.",
+    "D": "'Be out' is a base form meaning not present."
+   },
+   "concept": "'Be over' = have authority over; 'be under' = be subordinate.",
+   "tip": "Over = above in rank.",
+   "ar": "is over = يشرف على / فوق في الرتبة."
+  },
+  "tags": [
+   "be",
+   "is over"
+  ]
+ },
+ {
+  "id": "pv-048",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q48, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "send",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The Supervisor wants to see me now; so I have to go to her office.",
+  "options": [
+   {
+    "key": "A",
+    "text": "sent on"
+   },
+   {
+    "key": "B",
+    "text": "sent over"
+   },
+   {
+    "key": "C",
+    "text": "sent by"
+   },
+   {
+    "key": "D",
+    "text": "sent for"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Sent for' means summoned me, matching 'wants to see me'.",
+   "wrong": {
+    "A": "'Sent on' means forwarded.",
+    "B": "'Sent over' means sent toward a place.",
+    "C": "'Sent by' is used for the agent who sent something."
+   },
+   "concept": "'Send for' (inseparable) = summon.",
+   "tip": "Wants to see me -> sent for me.",
+   "ar": "send for = يستدعي."
+  },
+  "tags": [
+   "send",
+   "sent for"
+  ]
+ },
+ {
+  "id": "pv-049",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q49, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "be",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "General Green has many men and women that ______ his command.",
+  "options": [
+   {
+    "key": "A",
+    "text": "are over"
+   },
+   {
+    "key": "B",
+    "text": "are under"
+   },
+   {
+    "key": "C",
+    "text": "are doing"
+   },
+   {
+    "key": "D",
+    "text": "are going"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Not a true phrasal verb item (preposition + noun). Answer is clear but pair Q47/Q49 test direction over/under.",
+  "explanation": {
+   "correct": "'Are under his command' means serve beneath him.",
+   "wrong": {
+    "A": "'Are over' would mean above him, the wrong direction.",
+    "C": "'Are doing' does not fit 'his command'.",
+    "D": "'Are going' does not fit 'his command'."
+   },
+   "concept": "'Be under (someone's) command' = be subordinate.",
+   "tip": "Subordinate = under.",
+   "ar": "are under = تحت إمرته."
+  },
+  "tags": [
+   "be",
+   "are under"
+  ]
+ },
+ {
+  "id": "pv-050",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q50, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "see",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "A good commander will find out what has to be done and then do it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "see by"
+   },
+   {
+    "key": "B",
+    "text": "see under"
+   },
+   {
+    "key": "C",
+    "text": "see good"
+   },
+   {
+    "key": "D",
+    "text": "see about"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem is loosely worded: 'see about' means attend to; 'find out what has to be done' is a stretch.",
+  "explanation": {
+   "correct": "'See about' means take care of or arrange.",
+   "wrong": {
+    "A": "'See by' is not a phrasal verb.",
+    "B": "'See under' is not a phrasal verb.",
+    "C": "'See good' is not a phrasal verb."
+   },
+   "concept": "'See about' (inseparable) = deal with.",
+   "tip": "Handle a task -> see about.",
+   "ar": "see about = يتولى أمر."
+  },
+  "tags": [
+   "see",
+   "see about"
+  ]
+ },
+ {
+  "id": "pv-051",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q51, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "run",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I accidentally met my best friend at the mall last night.",
+  "options": [
+   {
+    "key": "A",
+    "text": "ran into"
+   },
+   {
+    "key": "B",
+    "text": "ran out of"
+   },
+   {
+    "key": "C",
+    "text": "ran over"
+   },
+   {
+    "key": "D",
+    "text": "ran away"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Ran into' means met by chance, matching 'accidentally met'.",
+   "wrong": {
+    "B": "'Ran out of' means exhausted.",
+    "C": "'Ran over' means hit with a vehicle.",
+    "D": "'Ran away' means fled."
+   },
+   "concept": "'Run into' (inseparable) = meet unexpectedly.",
+   "tip": "Accidentally meet a person -> run into.",
+   "ar": "run into = يصادف."
+  },
+  "tags": [
+   "run",
+   "ran into"
+  ]
+ },
+ {
+  "id": "pv-052",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q52, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "You can enter my car if you wish.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get only"
+   },
+   {
+    "key": "B",
+    "text": "get out"
+   },
+   {
+    "key": "C",
+    "text": "get in"
+   },
+   {
+    "key": "D",
+    "text": "get over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get in' means enter a car.",
+   "wrong": {
+    "A": "'Get only' is not a phrasal verb.",
+    "B": "'Get out' means exit.",
+    "D": "'Get over' means recover."
+   },
+   "concept": "Small vehicles: get in/out; big vehicles: get on/off.",
+   "tip": "Car -> get in.",
+   "ar": "get in = يركب السيارة."
+  },
+  "tags": [
+   "get",
+   "get in"
+  ]
+ },
+ {
+  "id": "pv-053",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q53, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "When you enter a large vehicle you ______, or board the conveyance.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get on"
+   },
+   {
+    "key": "B",
+    "text": "get out"
+   },
+   {
+    "key": "C",
+    "text": "in gate"
+   },
+   {
+    "key": "D",
+    "text": "get over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get on' means board a large vehicle.",
+   "wrong": {
+    "B": "'Get out' means exit.",
+    "C": "'In gate' is not a phrasal verb.",
+    "D": "'Get over' means recover."
+   },
+   "concept": "Large transport (bus, train, plane): get on/off.",
+   "tip": "Large vehicle -> get on.",
+   "ar": "get on = يصعد (وسيلة نقل كبيرة)."
+  },
+  "tags": [
+   "get",
+   "get on"
+  ]
+ },
+ {
+  "id": "pv-054",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q54, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The baby-sitter was watching our children.",
+  "options": [
+   {
+    "key": "A",
+    "text": "looking after"
+   },
+   {
+    "key": "B",
+    "text": "looking over"
+   },
+   {
+    "key": "C",
+    "text": "looking in"
+   },
+   {
+    "key": "D",
+    "text": "looking forward to"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Looking after' means taking care of, matching 'watching our children'.",
+   "wrong": {
+    "B": "'Looking over' means examining.",
+    "C": "'Looking in' means glancing inside.",
+    "D": "'Looking forward to' means anticipating."
+   },
+   "concept": "'Look after' (inseparable) = take care of.",
+   "tip": "Babysitter -> look after.",
+   "ar": "look after = يعتني بـ."
+  },
+  "tags": [
+   "look",
+   "looking after"
+  ]
+ },
+ {
+  "id": "pv-055",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q55, p.3",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Someone feels that they are superior to you is ______ on you.",
+  "options": [
+   {
+    "key": "A",
+    "text": "over to"
+   },
+   {
+    "key": "B",
+    "text": "forward"
+   },
+   {
+    "key": "C",
+    "text": "looking out"
+   },
+   {
+    "key": "D",
+    "text": "looking down"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem is grammatically broken ('Someone feels ... is ___ on you'); options a and b are fragments. Intended answer is D (looking down on).",
+  "explanation": {
+   "correct": "'Looking down (on you)' means regarding you as inferior, matching 'feels superior'.",
+   "wrong": {
+    "A": "'Over to' does not complete 'on you'.",
+    "B": "'Forward' is incomplete without 'to'.",
+    "C": "'Looking out' means being watchful."
+   },
+   "concept": "'Look down on' (inseparable) = consider inferior.",
+   "tip": "Superior attitude -> look down on.",
+   "ar": "look down on = يحتقر."
+  },
+  "tags": [
+   "look",
+   "looking down"
+  ]
+ },
+ {
+  "id": "pv-056",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q56, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "keep",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "To remain informed about the stock market read the Wall Street Journal.",
+  "options": [
+   {
+    "key": "A",
+    "text": "keep up with"
+   },
+   {
+    "key": "B",
+    "text": "keep look in on"
+   },
+   {
+    "key": "C",
+    "text": "lock it up"
+   },
+   {
+    "key": "D",
+    "text": "go through"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Keep up with' means stay informed about, matching 'remain informed'.",
+   "wrong": {
+    "B": "'Keep look in on' is garbled.",
+    "C": "'Lock it up' means secure.",
+    "D": "'Go through' means experience or examine."
+   },
+   "concept": "'Keep up with' = stay current or informed.",
+   "tip": "Remain informed -> keep up with.",
+   "ar": "keep up with = يواكب."
+  },
+  "tags": [
+   "keep",
+   "keep up with"
+  ]
+ },
+ {
+  "id": "pv-057",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q57, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "keep",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "You must be able to run fast to stay with the race.",
+  "options": [
+   {
+    "key": "A",
+    "text": "keep up with"
+   },
+   {
+    "key": "B",
+    "text": "go over"
+   },
+   {
+    "key": "C",
+    "text": "keep on"
+   },
+   {
+    "key": "D",
+    "text": "look into"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "'Keep on' (keep on running) is weakly defensible; intended key is a because 'stay with the race' means keep pace.",
+  "explanation": {
+   "correct": "'Keep up with' means maintain the same pace, matching 'stay with the race'.",
+   "wrong": {
+    "B": "'Go over' means review.",
+    "C": "'Keep on' means continue, without the idea of matching others' pace.",
+    "D": "'Look into' means investigate."
+   },
+   "concept": "'Keep up with' = match the pace of others.",
+   "tip": "Pace + others -> keep up with.",
+   "ar": "keep up with = يلحق بالركب."
+  },
+  "tags": [
+   "keep",
+   "keep up with"
+  ]
+ },
+ {
+  "id": "pv-058",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q58, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "keep",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "If your instructions tell you to continue you should ______ going.",
+  "options": [
+   {
+    "key": "A",
+    "text": "keep on"
+   },
+   {
+    "key": "B",
+    "text": "get over"
+   },
+   {
+    "key": "C",
+    "text": "go over"
+   },
+   {
+    "key": "D",
+    "text": "get in"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Keep on going' means continue.",
+   "wrong": {
+    "B": "'Get over' means recover.",
+    "C": "'Go over' means review.",
+    "D": "'Get in' means enter."
+   },
+   "concept": "'Keep on + -ing' = continue.",
+   "tip": "Continue -> keep on.",
+   "ar": "keep on = يستمر."
+  },
+  "tags": [
+   "keep",
+   "keep on"
+  ]
+ },
+ {
+  "id": "pv-059",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q59, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "If your instructions tell you to continue you should ______ it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get on with"
+   },
+   {
+    "key": "B",
+    "text": "get over"
+   },
+   {
+    "key": "C",
+    "text": "go over"
+   },
+   {
+    "key": "D",
+    "text": "get in"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Near-duplicate of Q58; 'keep on it' is not offered, so only a fits, but 'go on with it' would be equally natural.",
+  "explanation": {
+   "correct": "'Get on with it' means continue doing it.",
+   "wrong": {
+    "B": "'Get over it' means recover from it.",
+    "C": "'Go over it' means review it.",
+    "D": "'Get in it' is not a real expression."
+   },
+   "concept": "'Get on with' (inseparable) = continue.",
+   "tip": "'Continue it' -> get on with it.",
+   "ar": "get on with = يواصل."
+  },
+  "tags": [
+   "get",
+   "get on with"
+  ]
+ },
+ {
+  "id": "pv-060",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q60, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "go",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "We should review the vocabulary before the Book Quiz.",
+  "options": [
+   {
+    "key": "A",
+    "text": "keep up with"
+   },
+   {
+    "key": "B",
+    "text": "look forward to"
+   },
+   {
+    "key": "C",
+    "text": "go over"
+   },
+   {
+    "key": "D",
+    "text": "get off"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Go over' means review.",
+   "wrong": {
+    "A": "'Keep up with' means maintain pace.",
+    "B": "'Look forward to' means anticipate.",
+    "D": "'Get off' means leave a vehicle."
+   },
+   "concept": "'Go over' (inseparable) = review.",
+   "tip": "Review -> go over.",
+   "ar": "go over = يراجع."
+  },
+  "tags": [
+   "go",
+   "go over"
+  ]
+ },
+ {
+  "id": "pv-061",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q61, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Come over to my home anytime you wish.",
+  "options": [
+   {
+    "key": "A",
+    "text": "keep up with"
+   },
+   {
+    "key": "B",
+    "text": "look forward to"
+   },
+   {
+    "key": "C",
+    "text": "drop over"
+   },
+   {
+    "key": "D",
+    "text": "get off"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drop over' means visit casually, matching 'Come over'.",
+   "wrong": {
+    "A": "'Keep up with' means maintain pace.",
+    "B": "'Look forward to' means anticipate.",
+    "D": "'Get off' means leave a bus."
+   },
+   "concept": "'Drop over' (inseparable) = visit informally.",
+   "tip": "Visit -> drop over/by/in.",
+   "ar": "drop over = يزور."
+  },
+  "tags": [
+   "drop",
+   "drop over"
+  ]
+ },
+ {
+  "id": "pv-062",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q62, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "go",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "To endure the worse experience of your life; is to ______ it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get on with"
+   },
+   {
+    "key": "B",
+    "text": "look up"
+   },
+   {
+    "key": "C",
+    "text": "go over"
+   },
+   {
+    "key": "D",
+    "text": "go through"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Go through' means endure a difficult experience.",
+   "wrong": {
+    "A": "'Get on with' means continue.",
+    "B": "'Look up' means search.",
+    "C": "'Go over' means review."
+   },
+   "concept": "'Go through' (inseparable) = experience hardship.",
+   "tip": "Endure -> go through.",
+   "ar": "go through = يمر بتجربة صعبة."
+  },
+  "tags": [
+   "go",
+   "go through"
+  ]
+ },
+ {
+  "id": "pv-063",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q63, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Investigation is sometimes referred to as ______ it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "looking into"
+   },
+   {
+    "key": "B",
+    "text": "getting it"
+   },
+   {
+    "key": "C",
+    "text": "got it"
+   },
+   {
+    "key": "D",
+    "text": "call on"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Layout repair: in the PDF the option set under Q63 was swapped with Q64. Q63 uses 'looking into / getting it / got it / call on'. Stem is also awkward ('referred to as ___ it').",
+  "explanation": {
+   "correct": "'Looking into' means investigating, so 'Investigation is sometimes referred to as looking into it'.",
+   "wrong": {
+    "B": "'Getting it' means understanding or obtaining it.",
+    "C": "'Got it' is past tense and means understood.",
+    "D": "'Call on' is a base form meaning visit."
+   },
+   "concept": "'Look into' (inseparable) = investigate.",
+   "tip": "Investigate -> look into.",
+   "ar": "look into = يحقق في."
+  },
+  "tags": [
+   "look",
+   "looking into"
+  ]
+ },
+ {
+  "id": "pv-064",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q64, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I had a fever, headache, and sore throat so I reported sick to my supervisor on the phone.",
+  "options": [
+   {
+    "key": "A",
+    "text": "called on"
+   },
+   {
+    "key": "B",
+    "text": "called back"
+   },
+   {
+    "key": "C",
+    "text": "brought up"
+   },
+   {
+    "key": "D",
+    "text": "called in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Layout repair: options were swapped with Q63 in the PDF; restored 'called on / called back / brought up / called in'.",
+  "explanation": {
+   "correct": "'Called in (sick)' means telephoned the workplace to report absence.",
+   "wrong": {
+    "A": "'Called on' means visited.",
+    "B": "'Called back' means returned a call.",
+    "C": "'Brought up' means raised or mentioned."
+   },
+   "concept": "'Call in (sick)' = report absence by phone.",
+   "tip": "Report sick -> call in.",
+   "ar": "call in sick = يتصل ليبلغ عن مرضه."
+  },
+  "tags": [
+   "call",
+   "called in"
+  ]
+ },
+ {
+  "id": "pv-065",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q65, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "The hospital ______ a medical specialist.",
+  "options": [
+   {
+    "key": "A",
+    "text": "called in"
+   },
+   {
+    "key": "B",
+    "text": "wrote in"
+   },
+   {
+    "key": "C",
+    "text": "used in"
+   },
+   {
+    "key": "D",
+    "text": "called back"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Called in' means summoned an expert.",
+   "wrong": {
+    "B": "'Wrote in' means contributed by writing.",
+    "C": "'Used in' is not a phrasal verb.",
+    "D": "'Called back' means returned a call."
+   },
+   "concept": "'Call in' (separable) = summon.",
+   "tip": "Expert summoned -> call in.",
+   "ar": "call in = يستدعي."
+  },
+  "tags": [
+   "call",
+   "called in"
+  ]
+ },
+ {
+  "id": "pv-066",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q66, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "We were reprimanded for walking on the grass.",
+  "options": [
+   {
+    "key": "A",
+    "text": "called down"
+   },
+   {
+    "key": "B",
+    "text": "called on"
+   },
+   {
+    "key": "C",
+    "text": "called back"
+   },
+   {
+    "key": "D",
+    "text": "bring up"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Called down' means scolded.",
+   "wrong": {
+    "B": "'Called on' means visited.",
+    "C": "'Called back' means returned a call.",
+    "D": "'Bring up' is a base form meaning raise."
+   },
+   "concept": "'Call down' = reprimand.",
+   "tip": "Reprimand -> call down.",
+   "ar": "call down = يوبّخ."
+  },
+  "tags": [
+   "call",
+   "called down"
+  ]
+ },
+ {
+  "id": "pv-067",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q67, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Telephone me when you get home.",
+  "options": [
+   {
+    "key": "A",
+    "text": "call down"
+   },
+   {
+    "key": "B",
+    "text": "call across"
+   },
+   {
+    "key": "C",
+    "text": "call for"
+   },
+   {
+    "key": "D",
+    "text": "call up"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Call up' means telephone.",
+   "wrong": {
+    "A": "'Call down' means scold.",
+    "B": "'Call across' is not a phrasal verb.",
+    "C": "'Call for' means require or collect."
+   },
+   "concept": "'Call up' (separable) = phone.",
+   "tip": "Telephone -> call up.",
+   "ar": "call up = يتصل هاتفيا."
+  },
+  "tags": [
+   "call",
+   "call up"
+  ]
+ },
+ {
+  "id": "pv-068",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q68, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "carry",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "To complete an action, job, or assignment is to______ it ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "carry out"
+   },
+   {
+    "key": "B",
+    "text": "check in"
+   },
+   {
+    "key": "C",
+    "text": "check off"
+   },
+   {
+    "key": "D",
+    "text": "carry in"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Two defensible answers: 'carry it out' (complete) and 'check it off' (mark complete). Intended key a.",
+  "explanation": {
+   "correct": "'Carry it out' means complete a task.",
+   "wrong": {
+    "B": "'Check in' means register.",
+    "C": "'Check it off' means mark as done, a plausible alternative.",
+    "D": "'Carry in' means bring inside."
+   },
+   "concept": "'Carry out' (separable) = perform a task.",
+   "tip": "Complete a job -> carry out.",
+   "ar": "carry out = ينفّذ."
+  },
+  "tags": [
+   "carry",
+   "carry out"
+  ]
+ },
+ {
+  "id": "pv-069",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q69, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "______ , or return the books to the library when you finish reading them.",
+  "options": [
+   {
+    "key": "A",
+    "text": "Check over"
+   },
+   {
+    "key": "B",
+    "text": "Check out"
+   },
+   {
+    "key": "C",
+    "text": "Check in"
+   },
+   {
+    "key": "D",
+    "text": "Check off"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check in' means return library books.",
+   "wrong": {
+    "A": "'Check over' means examine.",
+    "B": "'Check out' means borrow.",
+    "D": "'Check off' means mark."
+   },
+   "concept": "Library: check out = borrow; check in = return.",
+   "tip": "Return books -> check in.",
+   "ar": "check in = يعيد الكتب."
+  },
+  "tags": [
+   "check",
+   "check in"
+  ]
+ },
+ {
+  "id": "pv-070",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q70, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "When you register at a hotel you ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check in"
+   },
+   {
+    "key": "B",
+    "text": "check off"
+   },
+   {
+    "key": "C",
+    "text": "check out"
+   },
+   {
+    "key": "D",
+    "text": "check over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check in' means register at a hotel.",
+   "wrong": {
+    "B": "'Check off' means mark a list.",
+    "C": "'Check out' means leave.",
+    "D": "'Check over' means examine."
+   },
+   "concept": "'Check in' = register.",
+   "tip": "Register -> check in.",
+   "ar": "check in = تسجيل الدخول."
+  },
+  "tags": [
+   "check",
+   "check in"
+  ]
+ },
+ {
+  "id": "pv-071",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q71, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Mark all the items on your list.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check in"
+   },
+   {
+    "key": "B",
+    "text": "check off"
+   },
+   {
+    "key": "C",
+    "text": "check doing"
+   },
+   {
+    "key": "D",
+    "text": "do over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check off' means mark items on a list.",
+   "wrong": {
+    "A": "'Check in' means register.",
+    "C": "'Check doing' is not a phrasal verb.",
+    "D": "'Do over' means repeat."
+   },
+   "concept": "'Check off' (separable) = mark as done.",
+   "tip": "Mark items -> check off.",
+   "ar": "check off = يضع علامة."
+  },
+  "tags": [
+   "check",
+   "check off"
+  ]
+ },
+ {
+  "id": "pv-072",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q72, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Before you leave the library make sure you ______ that book.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check out"
+   },
+   {
+    "key": "B",
+    "text": "check in"
+   },
+   {
+    "key": "C",
+    "text": "check write"
+   },
+   {
+    "key": "D",
+    "text": "carry out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem is odd: 'before you leave the library' with 'check out' is intended.",
+  "explanation": {
+   "correct": "'Check out' means borrow a library book.",
+   "wrong": {
+    "B": "'Check in' means return.",
+    "C": "'Check write' is not a verb.",
+    "D": "'Carry out' means perform."
+   },
+   "concept": "Library: check out = borrow.",
+   "tip": "Borrow -> check out.",
+   "ar": "check out = يستعير."
+  },
+  "tags": [
+   "check",
+   "check out"
+  ]
+ },
+ {
+  "id": "pv-073",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q73, p.4",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Leave your key at the reception desk and pay your bill before you leave the hotel.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check in"
+   },
+   {
+    "key": "B",
+    "text": "check out"
+   },
+   {
+    "key": "C",
+    "text": "check write"
+   },
+   {
+    "key": "D",
+    "text": "carry out"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Check out' means leave a hotel.",
+   "wrong": {
+    "A": "'Check in' means arrive.",
+    "C": "'Check write' is not a verb.",
+    "D": "'Carry out' means perform."
+   },
+   "concept": "'Check out' = leave a hotel.",
+   "tip": "Leaving hotel -> check out.",
+   "ar": "check out = يغادر الفندق."
+  },
+  "tags": [
+   "check",
+   "check out"
+  ]
+ },
+ {
+  "id": "pv-074",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q74, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Trying new equipment for the first time is called ______ it______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "check in"
+   },
+   {
+    "key": "B",
+    "text": "checking out"
+   },
+   {
+    "key": "C",
+    "text": "check write"
+   },
+   {
+    "key": "D",
+    "text": "carry out"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Checking out' means trying something new to test it.",
+   "wrong": {
+    "A": "'Check in' is a base form that means register.",
+    "C": "'Check write' is not a verb.",
+    "D": "'Carry out' is a base form and means perform."
+   },
+   "concept": "'Check out' (separable) = examine or test.",
+   "tip": "Test -> check out.",
+   "ar": "check out = يجرّب."
+  },
+  "tags": [
+   "check",
+   "checking out"
+  ]
+ },
+ {
+  "id": "pv-075",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q75, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "check",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I inspected it and made sure the airplane was ready to fly.",
+  "options": [
+   {
+    "key": "A",
+    "text": "checked in"
+   },
+   {
+    "key": "B",
+    "text": "checked out"
+   },
+   {
+    "key": "C",
+    "text": "checked why"
+   },
+   {
+    "key": "D",
+    "text": "carried out"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Checked out' means inspected.",
+   "wrong": {
+    "A": "'Checked in' means registered.",
+    "C": "'Checked why' is not a phrasal verb.",
+    "D": "'Carried out' means performed."
+   },
+   "concept": "'Check out' = inspect.",
+   "tip": "Inspect -> check out.",
+   "ar": "check out = يفحص."
+  },
+  "tags": [
+   "check",
+   "checked out"
+  ]
+ },
+ {
+  "id": "pv-076",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q76, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "cheer",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Try to get Bill in a better mood, he seems very sad today.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check out"
+   },
+   {
+    "key": "B",
+    "text": "cheer up"
+   },
+   {
+    "key": "C",
+    "text": "cross off"
+   },
+   {
+    "key": "D",
+    "text": "do over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Cheer up' means make happier.",
+   "wrong": {
+    "A": "'Check out' means examine.",
+    "C": "'Cross off' means delete.",
+    "D": "'Do over' means redo."
+   },
+   "concept": "'Cheer (someone) up' = improve mood.",
+   "tip": "Sad -> cheer up.",
+   "ar": "cheer up = يبهج."
+  },
+  "tags": [
+   "cheer",
+   "cheer up"
+  ]
+ },
+ {
+  "id": "pv-077",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q77, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "cross",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Remove an item from your list by putting a line through it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "cross in"
+   },
+   {
+    "key": "B",
+    "text": "cross over"
+   },
+   {
+    "key": "C",
+    "text": "cross by"
+   },
+   {
+    "key": "D",
+    "text": "cross off"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Cross off' means remove with a line.",
+   "wrong": {
+    "A": "'Cross in' is not a verb.",
+    "B": "'Cross over' means pass to the other side.",
+    "C": "'Cross by' is not a verb."
+   },
+   "concept": "'Cross off' (separable) = delete.",
+   "tip": "Line through -> cross off.",
+   "ar": "cross off = يشطب."
+  },
+  "tags": [
+   "cross",
+   "cross off"
+  ]
+ },
+ {
+  "id": "pv-078",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q78, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "do",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Repeating and, or fixing a job is called; ______ it ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "doing over"
+   },
+   {
+    "key": "B",
+    "text": "doing in"
+   },
+   {
+    "key": "C",
+    "text": "doing off"
+   },
+   {
+    "key": "D",
+    "text": "doing with"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Doing over' means repeating or fixing.",
+   "wrong": {
+    "B": "'Doing in' means killing.",
+    "C": "'Doing off' is not a verb.",
+    "D": "'Doing with' means managing."
+   },
+   "concept": "'Do over' (separable) = repeat.",
+   "tip": "Repeat a job -> do over.",
+   "ar": "do over = يعيد."
+  },
+  "tags": [
+   "do",
+   "doing over"
+  ]
+ },
+ {
+  "id": "pv-079",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q79, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "do",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Mr. Graham redecorated his apartment.",
+  "options": [
+   {
+    "key": "A",
+    "text": "did over"
+   },
+   {
+    "key": "B",
+    "text": "did in"
+   },
+   {
+    "key": "C",
+    "text": "did off"
+   },
+   {
+    "key": "D",
+    "text": "did with"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Did over' means redecorated.",
+   "wrong": {
+    "B": "'Did in' means killed.",
+    "C": "'Did off' is not a verb.",
+    "D": "'Did with' does not fit."
+   },
+   "concept": "'Do over' = redecorate.",
+   "tip": "Redecorate -> do over.",
+   "ar": "do over = يعيد تجديد."
+  },
+  "tags": [
+   "do",
+   "did over"
+  ]
+ },
+ {
+  "id": "pv-080",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q80, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Can you give me a ride, and leave me at DLI today?",
+  "options": [
+   {
+    "key": "A",
+    "text": "drop by"
+   },
+   {
+    "key": "B",
+    "text": "drop over"
+   },
+   {
+    "key": "C",
+    "text": "drop off"
+   },
+   {
+    "key": "D",
+    "text": "drop in"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drop off' means leave someone at a place.",
+   "wrong": {
+    "A": "'Drop by' means visit.",
+    "B": "'Drop over' means visit.",
+    "D": "'Drop in' means visit."
+   },
+   "concept": "'Drop off' (separable) = deliver.",
+   "tip": "Leave at a place -> drop off.",
+   "ar": "drop off = يوصل."
+  },
+  "tags": [
+   "drop",
+   "drop off"
+  ]
+ },
+ {
+  "id": "pv-081",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q81, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Mr. Graham said to come to his apartment any time you want to visit.",
+  "options": [
+   {
+    "key": "A",
+    "text": "drop by"
+   },
+   {
+    "key": "B",
+    "text": "drop it"
+   },
+   {
+    "key": "C",
+    "text": "drop off"
+   },
+   {
+    "key": "D",
+    "text": "drop dead"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drop by' means visit casually.",
+   "wrong": {
+    "B": "'Drop it' means stop discussing.",
+    "C": "'Drop off' means deliver.",
+    "D": "'Drop dead' is a rude expression."
+   },
+   "concept": "'Drop by' (inseparable) = visit informally.",
+   "tip": "Casual visit -> drop by.",
+   "ar": "drop by = يزور."
+  },
+  "tags": [
+   "drop",
+   "drop by"
+  ]
+ },
+ {
+  "id": "pv-082",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q82, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Mr. Graham said to come to his apartment any time you want to visit.",
+  "options": [
+   {
+    "key": "A",
+    "text": "drop it"
+   },
+   {
+    "key": "B",
+    "text": "drop over"
+   },
+   {
+    "key": "C",
+    "text": "drop off"
+   },
+   {
+    "key": "D",
+    "text": "drop dead"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drop over' means visit.",
+   "wrong": {
+    "A": "'Drop it' means stop talking about it.",
+    "C": "'Drop off' means deliver.",
+    "D": "'Drop dead' is rude."
+   },
+   "concept": "'Drop over' = visit informally.",
+   "tip": "Visit -> drop over.",
+   "ar": "drop over = يزور."
+  },
+  "tags": [
+   "drop",
+   "drop over"
+  ]
+ },
+ {
+  "id": "pv-083",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q83, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "come",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Mr. Graham said to come to his apartment any time you want to visit.",
+  "options": [
+   {
+    "key": "A",
+    "text": "drop with"
+   },
+   {
+    "key": "B",
+    "text": "drop it"
+   },
+   {
+    "key": "C",
+    "text": "come by"
+   },
+   {
+    "key": "D",
+    "text": "drop dead"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Come by' means visit.",
+   "wrong": {
+    "A": "'Drop with' is not a verb.",
+    "B": "'Drop it' means stop.",
+    "D": "'Drop dead' is rude."
+   },
+   "concept": "'Come by' = visit.",
+   "tip": "Visit -> come by.",
+   "ar": "come by = يمر على."
+  },
+  "tags": [
+   "come",
+   "come by"
+  ]
+ },
+ {
+  "id": "pv-084",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q84, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "figure",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Solving a problem using reasoning and your brain, is called; ______ it ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "figuring out"
+   },
+   {
+    "key": "B",
+    "text": "figuring over"
+   },
+   {
+    "key": "C",
+    "text": "figuring to"
+   },
+   {
+    "key": "D",
+    "text": "figuring down"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Figuring out' means solving by thinking.",
+   "wrong": {
+    "B": "'Figuring over' is not a verb.",
+    "C": "'Figuring to' is not a verb.",
+    "D": "'Figuring down' is not a verb."
+   },
+   "concept": "'Figure out' (separable) = solve.",
+   "tip": "Solve by thinking -> figure out.",
+   "ar": "figure out = يكتشف / يحل."
+  },
+  "tags": [
+   "figure",
+   "figuring out"
+  ]
+ },
+ {
+  "id": "pv-085",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q85, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "To make one’s ideas or arguments clear to others is called; ______ it ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "getting across"
+   },
+   {
+    "key": "B",
+    "text": "getting to"
+   },
+   {
+    "key": "C",
+    "text": "getting in"
+   },
+   {
+    "key": "D",
+    "text": "getting out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Q85 and Q86 share the same stem; 'get across' and 'get through' both mean communicate. Only one appears in each set.",
+  "explanation": {
+   "correct": "'Getting it across' means making ideas clear.",
+   "wrong": {
+    "B": "'Getting to' means affecting.",
+    "C": "'Getting in' means entering.",
+    "D": "'Getting out' means leaving."
+   },
+   "concept": "'Get across' (separable) = communicate.",
+   "tip": "Communicate -> get across.",
+   "ar": "get across = يوصل الفكرة."
+  },
+  "tags": [
+   "get",
+   "getting across"
+  ]
+ },
+ {
+  "id": "pv-086",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q86, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "To make one’s ideas or arguments clear to others is called; ______ it ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "getting through"
+   },
+   {
+    "key": "B",
+    "text": "getting to"
+   },
+   {
+    "key": "C",
+    "text": "getting in"
+   },
+   {
+    "key": "D",
+    "text": "getting out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Same stem as Q85; 'get across' would also be correct but is not offered.",
+  "explanation": {
+   "correct": "'Getting through (to)' means making someone understand.",
+   "wrong": {
+    "B": "'Getting to' means affecting.",
+    "C": "'Getting in' means entering.",
+    "D": "'Getting out' means leaving."
+   },
+   "concept": "'Get through to' = make understood.",
+   "tip": "Communicate -> get through.",
+   "ar": "get through = يجعله يفهم."
+  },
+  "tags": [
+   "get",
+   "getting through"
+  ]
+ },
+ {
+  "id": "pv-087",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q87, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I want my money returned that I lent to my brother, but he will not return it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "see again"
+   },
+   {
+    "key": "B",
+    "text": "go again"
+   },
+   {
+    "key": "C",
+    "text": "get back"
+   },
+   {
+    "key": "D",
+    "text": "get on"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get back' means recover something.",
+   "wrong": {
+    "A": "'See again' means view again.",
+    "B": "'Go again' means repeat.",
+    "D": "'Get on' means board."
+   },
+   "concept": "'Get back' (separable) = recover.",
+   "tip": "Recover owed item -> get back.",
+   "ar": "get back = يستعيد."
+  },
+  "tags": [
+   "get",
+   "get back"
+  ]
+ },
+ {
+  "id": "pv-088",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q88, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "give",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "The police persuaded the criminal to surrender.",
+  "options": [
+   {
+    "key": "A",
+    "text": "gave under"
+   },
+   {
+    "key": "B",
+    "text": "give over"
+   },
+   {
+    "key": "C",
+    "text": "give up"
+   },
+   {
+    "key": "D",
+    "text": "gave across"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Give up' means surrender.",
+   "wrong": {
+    "A": "'Gave under' is not a verb and wrong tense.",
+    "B": "'Give over' means stop.",
+    "D": "'Gave across' is not a verb."
+   },
+   "concept": "'Give up' = surrender.",
+   "tip": "Surrender -> give up.",
+   "ar": "give up = يستسلم."
+  },
+  "tags": [
+   "give",
+   "give up"
+  ]
+ },
+ {
+  "id": "pv-089",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q89, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "give",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Bill couldn’t understand the problem so he ______ trying.",
+  "options": [
+   {
+    "key": "A",
+    "text": "gave out"
+   },
+   {
+    "key": "B",
+    "text": "gave over"
+   },
+   {
+    "key": "C",
+    "text": "gave up"
+   },
+   {
+    "key": "D",
+    "text": "gave across"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Gave up' means quit trying.",
+   "wrong": {
+    "A": "'Gave out' means distributed.",
+    "B": "'Gave over' means handed over.",
+    "D": "'Gave across' is not a verb."
+   },
+   "concept": "'Give up' = quit.",
+   "tip": "Stop trying -> give up.",
+   "ar": "give up = يتوقف عن المحاولة."
+  },
+  "tags": [
+   "give",
+   "gave up"
+  ]
+ },
+ {
+  "id": "pv-090",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q90, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "hang",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "When you put your clothes on a hanger, you ______them ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "hang up"
+   },
+   {
+    "key": "B",
+    "text": "hang in"
+   },
+   {
+    "key": "C",
+    "text": "hang ten"
+   },
+   {
+    "key": "D",
+    "text": "hang around"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Hang up' means place on a hook.",
+   "wrong": {
+    "B": "'Hang in' means persist.",
+    "C": "'Hang ten' is surfing.",
+    "D": "'Hang around' means wait."
+   },
+   "concept": "'Hang up' (separable) = suspend.",
+   "tip": "Clothes on hanger -> hang up.",
+   "ar": "hang up = يعلّق."
+  },
+  "tags": [
+   "hang",
+   "hang up"
+  ]
+ },
+ {
+  "id": "pv-091",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q91, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "It is a good idea to examine your purchases closely before paying for them.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look around"
+   },
+   {
+    "key": "B",
+    "text": "look in"
+   },
+   {
+    "key": "C",
+    "text": "look for"
+   },
+   {
+    "key": "D",
+    "text": "look over"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Look over' means examine.",
+   "wrong": {
+    "A": "'Look around' means browse.",
+    "B": "'Look in' means glance.",
+    "C": "'Look for' means search."
+   },
+   "concept": "'Look over' (separable) = examine.",
+   "tip": "Examine closely -> look over.",
+   "ar": "look over = يفحص."
+  },
+  "tags": [
+   "look",
+   "look over"
+  ]
+ },
+ {
+  "id": "pv-092",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q92, p.5",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Always have someone proofread an important paper before submitting it.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look around"
+   },
+   {
+    "key": "B",
+    "text": "look in"
+   },
+   {
+    "key": "C",
+    "text": "look for"
+   },
+   {
+    "key": "D",
+    "text": "look over"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Look over' means proofread.",
+   "wrong": {
+    "A": "'Look around' means browse.",
+    "B": "'Look in' means glance.",
+    "C": "'Look for' means search."
+   },
+   "concept": "'Look over' = check.",
+   "tip": "Proofread -> look over.",
+   "ar": "look over = يراجع."
+  },
+  "tags": [
+   "look",
+   "look over"
+  ]
+ },
+ {
+  "id": "pv-093",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q93, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Saving money is a good idea for the future.",
+  "options": [
+   {
+    "key": "A",
+    "text": "put aside"
+   },
+   {
+    "key": "B",
+    "text": "put off"
+   },
+   {
+    "key": "C",
+    "text": "put out"
+   },
+   {
+    "key": "D",
+    "text": "put over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put aside' means save.",
+   "wrong": {
+    "B": "'Put off' means postpone.",
+    "C": "'Put out' means extinguish.",
+    "D": "'Put over' means present."
+   },
+   "concept": "'Put aside' = save.",
+   "tip": "Saving -> put aside.",
+   "ar": "put aside = يدّخر."
+  },
+  "tags": [
+   "put",
+   "put aside"
+  ]
+ },
+ {
+  "id": "pv-094",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q94, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "Can you stop what you’re doing for a minute to help me?",
+  "options": [
+   {
+    "key": "A",
+    "text": "put in"
+   },
+   {
+    "key": "B",
+    "text": "put off"
+   },
+   {
+    "key": "C",
+    "text": "put out"
+   },
+   {
+    "key": "D",
+    "text": "put with"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Weak stem: 'put aside' would be the natural phrase; only 'put off' is offered, so key is inferred.",
+  "explanation": {
+   "correct": "'Put off' here means set aside what you are doing.",
+   "wrong": {
+    "A": "'Put in' means insert.",
+    "C": "'Put out' means extinguish.",
+    "D": "'Put with' is not a verb."
+   },
+   "concept": "'Put off' = postpone.",
+   "tip": "Stop temporarily -> put off.",
+   "ar": "put off = يؤجل."
+  },
+  "tags": [
+   "put",
+   "put off"
+  ]
+ },
+ {
+  "id": "pv-095",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q95, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Saving money is a good idea for the future.",
+  "options": [
+   {
+    "key": "A",
+    "text": "put over"
+   },
+   {
+    "key": "B",
+    "text": "put off"
+   },
+   {
+    "key": "C",
+    "text": "put out"
+   },
+   {
+    "key": "D",
+    "text": "put away"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put away' means save.",
+   "wrong": {
+    "A": "'Put over' means present.",
+    "B": "'Put off' means postpone.",
+    "C": "'Put out' means extinguish."
+   },
+   "concept": "'Put away' = save.",
+   "tip": "Saving -> put away.",
+   "ar": "put away = يدّخر."
+  },
+  "tags": [
+   "put",
+   "put away"
+  ]
+ },
+ {
+  "id": "pv-096",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q96, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Saving money is a good idea for the future, so ______ it ______ the bank.",
+  "options": [
+   {
+    "key": "A",
+    "text": "put why"
+   },
+   {
+    "key": "B",
+    "text": "put off"
+   },
+   {
+    "key": "C",
+    "text": "put out"
+   },
+   {
+    "key": "D",
+    "text": "put in"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem has two blanks; correct reading is 'put it in the bank'.",
+  "explanation": {
+   "correct": "'Put it in the bank' means deposit.",
+   "wrong": {
+    "A": "'Put why' is not a verb.",
+    "B": "'Put off' means postpone.",
+    "C": "'Put out' means extinguish."
+   },
+   "concept": "'Put in' = deposit.",
+   "tip": "Deposit -> put in.",
+   "ar": "put in = يودع."
+  },
+  "tags": [
+   "put",
+   "put in"
+  ]
+ },
+ {
+  "id": "pv-097",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q97, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "put",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I postponed the meeting until next week.",
+  "options": [
+   {
+    "key": "A",
+    "text": "put over"
+   },
+   {
+    "key": "B",
+    "text": "put off"
+   },
+   {
+    "key": "C",
+    "text": "put out"
+   },
+   {
+    "key": "D",
+    "text": "put away"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Put off' means postponed.",
+   "wrong": {
+    "A": "'Put over' means present.",
+    "C": "'Put out' means extinguish.",
+    "D": "'Put away' means store."
+   },
+   "concept": "'Put off' = postpone.",
+   "tip": "Postpone -> put off.",
+   "ar": "put off = يؤجّل."
+  },
+  "tags": [
+   "put",
+   "put off"
+  ]
+ },
+ {
+  "id": "pv-098",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q98, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Before you leave DLI make sure you return that book to the library.",
+  "options": [
+   {
+    "key": "A",
+    "text": "check out"
+   },
+   {
+    "key": "B",
+    "text": "take back"
+   },
+   {
+    "key": "C",
+    "text": "check write"
+   },
+   {
+    "key": "D",
+    "text": "carry out"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take back' means return.",
+   "wrong": {
+    "A": "'Check out' means borrow.",
+    "C": "'Check write' is not a verb.",
+    "D": "'Carry out' means perform."
+   },
+   "concept": "'Take back' = return.",
+   "tip": "Return -> take back.",
+   "ar": "take back = يعيد."
+  },
+  "tags": [
+   "take",
+   "take back"
+  ]
+ },
+ {
+  "id": "pv-099",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q99, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "When you purchase items at the store keep your sales receipt; you may want to return the merchandise .",
+  "options": [
+   {
+    "key": "A",
+    "text": "check out"
+   },
+   {
+    "key": "B",
+    "text": "take back"
+   },
+   {
+    "key": "C",
+    "text": "check write"
+   },
+   {
+    "key": "D",
+    "text": "carry out"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take back' means return merchandise.",
+   "wrong": {
+    "A": "'Check out' means pay.",
+    "C": "'Check write' is not a verb.",
+    "D": "'Carry out' means perform."
+   },
+   "concept": "'Take back' = return.",
+   "tip": "Return purchase -> take back.",
+   "ar": "take back = يرجع."
+  },
+  "tags": [
+   "take",
+   "take back"
+  ]
+ },
+ {
+  "id": "pv-100",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q100, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "In many countries it is polite to remove your shoes when you enter a home.",
+  "options": [
+   {
+    "key": "A",
+    "text": "take back"
+   },
+   {
+    "key": "B",
+    "text": "take out"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "take over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take off' means remove clothing.",
+   "wrong": {
+    "A": "'Take back' means return.",
+    "B": "'Take out' means remove from inside.",
+    "D": "'Take over' means assume control."
+   },
+   "concept": "'Take off' = remove clothing.",
+   "tip": "Shoes -> take off.",
+   "ar": "take off = يخلع."
+  },
+  "tags": [
+   "take",
+   "take off"
+  ]
+ },
+ {
+  "id": "pv-101",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q101, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Your plane leaves the airport at 10:23 PM.",
+  "options": [
+   {
+    "key": "A",
+    "text": "take backs"
+   },
+   {
+    "key": "B",
+    "text": "take outs"
+   },
+   {
+    "key": "C",
+    "text": "takes off"
+   },
+   {
+    "key": "D",
+    "text": "take over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Takes off' means departs.",
+   "wrong": {
+    "A": "'Take backs' is wrong.",
+    "B": "'Take outs' is wrong.",
+    "D": "'Take over' lacks -s."
+   },
+   "concept": "'Take off' = depart.",
+   "tip": "Plane leaves -> takes off.",
+   "ar": "take off = تقلع."
+  },
+  "tags": [
+   "take",
+   "takes off"
+  ]
+ },
+ {
+  "id": "pv-102",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q102, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Ms. Ross is too busy to accept any more responsibility at work right now.",
+  "options": [
+   {
+    "key": "A",
+    "text": "take back"
+   },
+   {
+    "key": "B",
+    "text": "take out"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "take on"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take on' means accept.",
+   "wrong": {
+    "A": "'Take back' means return.",
+    "B": "'Take out' means remove.",
+    "C": "'Take off' means remove."
+   },
+   "concept": "'Take on' = accept.",
+   "tip": "Accept responsibility -> take on.",
+   "ar": "take on = يتولى."
+  },
+  "tags": [
+   "take",
+   "take on"
+  ]
+ },
+ {
+  "id": "pv-103",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q103, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "My son’s job is to remove the garbage from our house every day.",
+  "options": [
+   {
+    "key": "A",
+    "text": "take back"
+   },
+   {
+    "key": "B",
+    "text": "take out"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "take over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take out' means remove garbage.",
+   "wrong": {
+    "A": "'Take back' means return.",
+    "C": "'Take off' means remove clothes.",
+    "D": "'Take over' means control."
+   },
+   "concept": "'Take out' = remove.",
+   "tip": "Garbage -> take out.",
+   "ar": "take out = يخرج."
+  },
+  "tags": [
+   "take",
+   "take out"
+  ]
+ },
+ {
+  "id": "pv-104",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q104, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "He removed a $100 bill from his wallet to pay for his meal.",
+  "options": [
+   {
+    "key": "A",
+    "text": "took back"
+   },
+   {
+    "key": "B",
+    "text": "took out"
+   },
+   {
+    "key": "C",
+    "text": "took off"
+   },
+   {
+    "key": "D",
+    "text": "took over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Took out' means removed from inside.",
+   "wrong": {
+    "A": "'Took back' means returned.",
+    "C": "'Took off' means removed clothing.",
+    "D": "'Took over' means controlled."
+   },
+   "concept": "'Take out' = remove from inside.",
+   "tip": "Wallet -> took out.",
+   "ar": "take out = يخرج."
+  },
+  "tags": [
+   "take",
+   "took out"
+  ]
+ },
+ {
+  "id": "pv-105",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q105, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "He removed the important papers from his drawer.",
+  "options": [
+   {
+    "key": "A",
+    "text": "took back"
+   },
+   {
+    "key": "B",
+    "text": "took out"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "take over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Took out' means removed from drawer.",
+   "wrong": {
+    "A": "'Took back' means returned.",
+    "C": "'Take off' is wrong tense.",
+    "D": "'Take over' is wrong tense."
+   },
+   "concept": "'Take out' = remove.",
+   "tip": "Drawer -> took out.",
+   "ar": "take out = يخرج."
+  },
+  "tags": [
+   "take",
+   "took out"
+  ]
+ },
+ {
+  "id": "pv-106",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q106, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "throw",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Don’t discard that old aluminum can. You should recycle it!",
+  "options": [
+   {
+    "key": "A",
+    "text": "take back"
+   },
+   {
+    "key": "B",
+    "text": "throw away"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "think over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Throw away' means discard.",
+   "wrong": {
+    "A": "'Take back' means return.",
+    "C": "'Take off' means remove.",
+    "D": "'Think over' means consider."
+   },
+   "concept": "'Throw away' = discard.",
+   "tip": "Discard -> throw away.",
+   "ar": "throw away = يرمي."
+  },
+  "tags": [
+   "throw",
+   "throw away"
+  ]
+ },
+ {
+  "id": "pv-107",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q107, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "try",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Test that pair of shoes to see if they fit.",
+  "options": [
+   {
+    "key": "A",
+    "text": "try on"
+   },
+   {
+    "key": "B",
+    "text": "throw away"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "think over"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Try on' means test clothing.",
+   "wrong": {
+    "B": "'Throw away' means discard.",
+    "C": "'Take off' means remove.",
+    "D": "'Think over' means consider."
+   },
+   "concept": "'Try on' = test clothing.",
+   "tip": "Shoes fit -> try on.",
+   "ar": "try on = يجرب."
+  },
+  "tags": [
+   "try",
+   "try on"
+  ]
+ },
+ {
+  "id": "pv-108",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q108, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "try",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "This new physical fitness equipment is nice, but I haven’t tested it by using it yet.",
+  "options": [
+   {
+    "key": "A",
+    "text": "try on"
+   },
+   {
+    "key": "B",
+    "text": "throw away"
+   },
+   {
+    "key": "C",
+    "text": "try out"
+   },
+   {
+    "key": "D",
+    "text": "think over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Try out' means test.",
+   "wrong": {
+    "A": "'Try on' is for clothes.",
+    "B": "'Throw away' means discard.",
+    "D": "'Think over' means consider."
+   },
+   "concept": "'Try out' = test.",
+   "tip": "Equipment -> try out.",
+   "ar": "try out = يجرب."
+  },
+  "tags": [
+   "try",
+   "try out"
+  ]
+ },
+ {
+  "id": "pv-109",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q109, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "turn",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Bill applied to go to Poland for DLI but was refused.",
+  "options": [
+   {
+    "key": "A",
+    "text": "try on"
+   },
+   {
+    "key": "B",
+    "text": "throw away"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "turned down"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Turned down' means rejected.",
+   "wrong": {
+    "A": "'Try on' is for clothes.",
+    "B": "'Throw away' means discard.",
+    "C": "'Take off' means remove."
+   },
+   "concept": "'Turn down' = reject.",
+   "tip": "Refused -> turned down.",
+   "ar": "turn down = رفض."
+  },
+  "tags": [
+   "turn",
+   "turned down"
+  ]
+ },
+ {
+  "id": "pv-110",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q110, p.6",
+  "category": "Phrasal Verbs",
+  "subcategory": "turn",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Remember to submit your homework to the instructor in the morning.",
+  "options": [
+   {
+    "key": "A",
+    "text": "try on"
+   },
+   {
+    "key": "B",
+    "text": "turn in"
+   },
+   {
+    "key": "C",
+    "text": "turn off"
+   },
+   {
+    "key": "D",
+    "text": "turn over"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Turn in' means submit.",
+   "wrong": {
+    "A": "'Try on' is for clothes.",
+    "C": "'Turn off' means switch off.",
+    "D": "'Turn over' means flip."
+   },
+   "concept": "'Turn in' = submit.",
+   "tip": "Homework -> turn in.",
+   "ar": "turn in = يسلم."
+  },
+  "tags": [
+   "turn",
+   "turn in"
+  ]
+ },
+ {
+  "id": "pv-111",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q111, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "turn",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Stop the operation of the lights when you leave the room.",
+  "options": [
+   {
+    "key": "A",
+    "text": "try on"
+   },
+   {
+    "key": "B",
+    "text": "turn in"
+   },
+   {
+    "key": "C",
+    "text": "turn off"
+   },
+   {
+    "key": "D",
+    "text": "turn over"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Turn off' means switch off.",
+   "wrong": {
+    "A": "'Try on' is for clothes.",
+    "B": "'Turn in' means submit.",
+    "D": "'Turn over' means flip."
+   },
+   "concept": "'Turn off' = switch off.",
+   "tip": "Lights -> turn off.",
+   "ar": "turn off = يطفئ."
+  },
+  "tags": [
+   "turn",
+   "turn off"
+  ]
+ },
+ {
+  "id": "pv-112",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q112, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "wake",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "When the alarm clock began ringing at 5:30 AM it ______me ______.",
+  "options": [
+   {
+    "key": "A",
+    "text": "woke up"
+   },
+   {
+    "key": "B",
+    "text": "call on"
+   },
+   {
+    "key": "C",
+    "text": "call off"
+   },
+   {
+    "key": "D",
+    "text": "call for"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Woke up' means made me stop sleeping.",
+   "wrong": {
+    "B": "'Call on' is wrong tense.",
+    "C": "'Call off' means cancel.",
+    "D": "'Call for' means require."
+   },
+   "concept": "'Wake up' = stop sleeping.",
+   "tip": "Alarm -> woke me up.",
+   "ar": "wake up = يوقظ."
+  },
+  "tags": [
+   "wake",
+   "woke up"
+  ]
+ },
+ {
+  "id": "pv-113",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q113, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "call",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "I will come to get you in my car at 8:00 so we can go to the movie.",
+  "options": [
+   {
+    "key": "A",
+    "text": "wake up"
+   },
+   {
+    "key": "B",
+    "text": "call down"
+   },
+   {
+    "key": "C",
+    "text": "call for"
+   },
+   {
+    "key": "D",
+    "text": "call up"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Call for' means collect someone.",
+   "wrong": {
+    "A": "'Wake up' means stop sleeping.",
+    "B": "'Call down' means scold.",
+    "D": "'Call up' means telephone."
+   },
+   "concept": "'Call for' = collect.",
+   "tip": "Pick up -> call for.",
+   "ar": "call for = يمر لأخذ."
+  },
+  "tags": [
+   "call",
+   "call for"
+  ]
+ },
+ {
+  "id": "pv-114",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q114, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "look",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Always investigate your girlfriend’s background before you get married.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look into"
+   },
+   {
+    "key": "B",
+    "text": "come across"
+   },
+   {
+    "key": "C",
+    "text": "come to"
+   },
+   {
+    "key": "D",
+    "text": "drop in on"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Look into' means investigate.",
+   "wrong": {
+    "B": "'Come across' means find by chance.",
+    "C": "'Come to' means regain consciousness.",
+    "D": "'Drop in on' means visit."
+   },
+   "concept": "'Look into' = investigate.",
+   "tip": "Investigate -> look into.",
+   "ar": "look into = يحقق."
+  },
+  "tags": [
+   "look",
+   "look into"
+  ]
+ },
+ {
+  "id": "pv-115",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q115, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "chip",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "If we all donate one dollar each we can buy a very nice gift.",
+  "options": [
+   {
+    "key": "A",
+    "text": "chip in"
+   },
+   {
+    "key": "B",
+    "text": "come across"
+   },
+   {
+    "key": "C",
+    "text": "come to"
+   },
+   {
+    "key": "D",
+    "text": "drop in on"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Chip in' means contribute.",
+   "wrong": {
+    "B": "'Come across' means find.",
+    "C": "'Come to' means regain.",
+    "D": "'Drop in on' means visit."
+   },
+   "concept": "'Chip in' = contribute.",
+   "tip": "Each donates -> chip in.",
+   "ar": "chip in = يساهم."
+  },
+  "tags": [
+   "chip",
+   "chip in"
+  ]
+ },
+ {
+  "id": "pv-116",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q116, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "When you surprise your friend by coming to his house; you ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "do in"
+   },
+   {
+    "key": "B",
+    "text": "see by"
+   },
+   {
+    "key": "C",
+    "text": "drop by"
+   },
+   {
+    "key": "D",
+    "text": "why by"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drop by' means visit unannounced.",
+   "wrong": {
+    "A": "'Do in' means kill.",
+    "B": "'See by' is not a verb.",
+    "D": "'Why by' is not a verb."
+   },
+   "concept": "'Drop by' = visit.",
+   "tip": "Surprise visit -> drop by.",
+   "ar": "drop by = يزور."
+  },
+  "tags": [
+   "drop",
+   "drop by"
+  ]
+ },
+ {
+  "id": "pv-117",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q117, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "drop",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "My brother stopped attending high school one week before graduation.",
+  "options": [
+   {
+    "key": "A",
+    "text": "get behind in"
+   },
+   {
+    "key": "B",
+    "text": "get along with"
+   },
+   {
+    "key": "C",
+    "text": "drop in on"
+   },
+   {
+    "key": "D",
+    "text": "dropped out"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Dropped out' means quit school.",
+   "wrong": {
+    "A": "'Get behind in' means fall behind.",
+    "B": "'Get along with' means have good relations.",
+    "C": "'Drop in on' means visit."
+   },
+   "concept": "'Drop out' = quit.",
+   "tip": "Stopped school -> dropped out.",
+   "ar": "drop out = ينسحب."
+  },
+  "tags": [
+   "drop",
+   "dropped out"
+  ]
+ },
+ {
+  "id": "pv-118",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q118, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Let’s continue the lesson on Gerunds.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look in on"
+   },
+   {
+    "key": "B",
+    "text": "look forward to"
+   },
+   {
+    "key": "C",
+    "text": "get over"
+   },
+   {
+    "key": "D",
+    "text": "get on with"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get on with' means continue.",
+   "wrong": {
+    "A": "'Look in on' means visit.",
+    "B": "'Look forward to' means anticipate.",
+    "C": "'Get over' means recover."
+   },
+   "concept": "'Get on with' = continue.",
+   "tip": "Continue -> get on with.",
+   "ar": "get on with = يواصل."
+  },
+  "tags": [
+   "get",
+   "get on with"
+  ]
+ },
+ {
+  "id": "pv-119",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q119, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "get",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "It took me two months to recover from the flu virus that made me sick.",
+  "options": [
+   {
+    "key": "A",
+    "text": "look in on"
+   },
+   {
+    "key": "B",
+    "text": "look forward to"
+   },
+   {
+    "key": "C",
+    "text": "get over"
+   },
+   {
+    "key": "D",
+    "text": "get on with"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get over' means recover.",
+   "wrong": {
+    "A": "'Look in on' means visit.",
+    "B": "'Look forward to' means anticipate.",
+    "D": "'Get on with' means continue."
+   },
+   "concept": "'Get over' = recover.",
+   "tip": "Recover -> get over.",
+   "ar": "get over = يتعافى."
+  },
+  "tags": [
+   "get",
+   "get over"
+  ]
+ },
+ {
+  "id": "pv-120",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q120, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "cheer",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "You should be happy! Every day of life is to be enjoyed.",
+  "options": [
+   {
+    "key": "A",
+    "text": "cheer up"
+   },
+   {
+    "key": "B",
+    "text": "be up"
+   },
+   {
+    "key": "C",
+    "text": "be in on"
+   },
+   {
+    "key": "D",
+    "text": "be out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": true,
+  "reviewNote": "Stem broken (no blank); 'be up' is also plausible. Intended key a.",
+  "explanation": {
+   "correct": "'Cheer up' means become happy.",
+   "wrong": {
+    "B": "'Be up' is informal.",
+    "C": "'Be in on' means participate.",
+    "D": "'Be out' means absent."
+   },
+   "concept": "'Cheer up' = become happier.",
+   "tip": "Imperative happy -> cheer up.",
+   "ar": "cheer up = ابتهج."
+  },
+  "tags": [
+   "cheer",
+   "cheer up"
+  ]
+ },
+ {
+  "id": "pv-121",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q121, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "come",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "Stop by my home and visit anytime you are near!",
+  "options": [
+   {
+    "key": "A",
+    "text": "come by"
+   },
+   {
+    "key": "B",
+    "text": "be up"
+   },
+   {
+    "key": "C",
+    "text": "be in on"
+   },
+   {
+    "key": "D",
+    "text": "be out"
+   }
+  ],
+  "answer": "A",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Come by' means visit.",
+   "wrong": {
+    "B": "'Be up' means awake.",
+    "C": "'Be in on' means participate.",
+    "D": "'Be out' means absent."
+   },
+   "concept": "'Come by' = visit.",
+   "tip": "Visit -> come by.",
+   "ar": "come by = يزور."
+  },
+  "tags": [
+   "come",
+   "come by"
+  ]
+ },
+ {
+  "id": "pv-122",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q122, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "take",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Switzerland always remains neutral during a war. They don’t ______ .",
+  "options": [
+   {
+    "key": "A",
+    "text": "sit down"
+   },
+   {
+    "key": "B",
+    "text": "report in"
+   },
+   {
+    "key": "C",
+    "text": "take off"
+   },
+   {
+    "key": "D",
+    "text": "take sides"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Take sides' means support one party.",
+   "wrong": {
+    "A": "'Sit down' means be seated.",
+    "B": "'Report in' means check in.",
+    "C": "'Take off' means leave."
+   },
+   "concept": "'Take sides' = support one party.",
+   "tip": "Neutral -> don't take sides.",
+   "ar": "take sides = ينحاز."
+  },
+  "tags": [
+   "take",
+   "take sides"
+  ]
+ },
+ {
+  "id": "pv-123",
+  "source": "ECL_Two-word_verb.pdf",
+  "sourceRef": "Q123, p.7",
+  "category": "Phrasal Verbs",
+  "subcategory": "turn",
+  "difficulty": "easy",
+  "type": "mcq",
+  "stem": "I can’t hear the TV, please ______ the volume.",
+  "options": [
+   {
+    "key": "A",
+    "text": "up it"
+   },
+   {
+    "key": "B",
+    "text": "turn up"
+   },
+   {
+    "key": "C",
+    "text": "turn down"
+   },
+   {
+    "key": "D",
+    "text": "take sides"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "derived",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Turn up' means increase volume.",
+   "wrong": {
+    "A": "'Up it' is wrong order.",
+    "C": "'Turn down' means lower.",
+    "D": "'Take sides' is unrelated."
+   },
+   "concept": "'Turn up' = increase volume.",
+   "tip": "Can't hear -> turn up.",
+   "ar": "turn up = يرفع."
+  },
+  "tags": [
+   "turn",
+   "turn up"
+  ]
+ }
+]

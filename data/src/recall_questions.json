@@ -1,0 +1,2462 @@
+[
+ {
+  "id": "ec-001",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 1",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: fair and square",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Fair and Square = ______",
+  "options": [],
+  "answer": "Accurate",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The usual meaning of 'fair and square' is 'honestly / legitimately' (e.g. won fair and square); 'Accurate' is the student's recalled match and is only a loose fit. Original options not recorded.",
+  "explanation": {
+   "correct": "The student recalled 'Accurate' as the match for 'fair and square'; in the sense of 'exact, correct' (as in 'a square deal') the two share the idea of correctness.",
+   "wrong": {},
+   "concept": "'Fair and square' normally means honestly and according to the rules; a related sense is 'exactly right / just'.",
+   "tip": "Match an idiom to the closest meaning given; check the rest of the options for 'honest/legitimate' before settling on 'accurate'.",
+   "ar": "عبارة fair and square تعني بنزاهة وعدل، وقد تأتي بمعنى دقيق وصحيح."
+  },
+  "tags": [
+   "idiom",
+   "accurate"
+  ]
+ },
+ {
+  "id": "ec-002",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 2",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Colossal = ______",
+  "options": [],
+  "answer": "Gigantic",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Colossal' means extremely large, so 'gigantic' is its synonym.",
+   "wrong": {},
+   "concept": "Synonym matching for size adjectives: colossal, gigantic, enormous, huge.",
+   "tip": "Link unfamiliar big-words to 'huge' to spot synonyms.",
+   "ar": "colossal تعني ضخم جدا وهي مرادف gigantic."
+  },
+  "tags": [
+   "colossal",
+   "gigantic"
+  ]
+ },
+ {
+  "id": "ec-003",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 3",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Bizarre = ______",
+  "options": [],
+  "answer": "Eccentric",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Bizarre' (very strange) and 'eccentric' (unconventional, odd) both describe behaviour that is unusual.",
+   "wrong": {},
+   "concept": "Synonyms for 'strange': bizarre, odd, eccentric, peculiar.",
+   "tip": "Think 'strange/unusual' and choose the closest strange-word.",
+   "ar": "bizarre تعني غريب جدا، وeccentric تعني غريب الأطوار."
+  },
+  "tags": [
+   "bizarre",
+   "eccentric"
+  ]
+ },
+ {
+  "id": "ec-004",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 4",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "weather vocabulary",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Drizzled = ______",
+  "options": [],
+  "answer": "Rain",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Drizzle' is a very light rain, so 'it drizzled' is a type of rain.",
+   "wrong": {},
+   "concept": "Weather verbs: drizzle (light rain), pour (heavy rain), shower.",
+   "tip": "Learn the intensity scale of rain words.",
+   "ar": "drizzle تعني مطر خفيف رذاذ."
+  },
+  "tags": [
+   "drizzle",
+   "rain"
+  ]
+ },
+ {
+  "id": "ec-005",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 5",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "weather vocabulary",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Thunder Shower = ______",
+  "options": [],
+  "answer": "Storm",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A thunder shower is a brief rain with thunder, matched by the student with 'storm'.",
+   "wrong": {},
+   "concept": "Weather words: storm, thunderstorm, shower.",
+   "tip": "Connect thunder + rain with 'storm'.",
+   "ar": "thunder shower = عاصفة رعدية مع مطر."
+  },
+  "tags": [
+   "storm",
+   "thunder"
+  ]
+ },
+ {
+  "id": "ec-006",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 6",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "definitions",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Lack of Food = ______",
+  "options": [],
+  "answer": "Famine",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Famine' is an extreme scarcity of food across a region.",
+   "wrong": {},
+   "concept": "Word for a serious shortage: famine (food), drought (water).",
+   "tip": "Use the 'lack of X' pattern to find shortage words.",
+   "ar": "famine تعني مجاعة أي نقص شديد في الغذاء."
+  },
+  "tags": [
+   "famine"
+  ]
+ },
+ {
+  "id": "ec-007",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 7",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "definitions",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Traffic = ______",
+  "options": [],
+  "answer": "A lot of Cars",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Context not recorded; 'traffic' may also relate to the 'trafficking' item, but the student's answer is about cars.",
+  "explanation": {
+   "correct": "'Traffic' means a large number of vehicles on the road.",
+   "wrong": {},
+   "concept": "Basic definition recall: traffic = many vehicles moving along a road.",
+   "tip": "Take the context meaning, not the 'trafficking' sense.",
+   "ar": "traffic تعني حركة مرور بها سيارات كثيرة."
+  },
+  "tags": [
+   "traffic"
+  ]
+ },
+ {
+  "id": "ec-008",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 8",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: in a nutshell",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Nutshell = ______",
+  "options": [],
+  "answer": "concise",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'In a nutshell' means in a few words, i.e. concisely.",
+   "wrong": {},
+   "concept": "Idiom: in a nutshell = briefly, summing up.",
+   "tip": "Link 'nutshell' with 'small container' = short summary.",
+   "ar": "in a nutshell تعني باختصار وبإيجاز."
+  },
+  "tags": [
+   "nutshell",
+   "concise"
+  ]
+ },
+ {
+  "id": "ec-009",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 9",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "vocabulary in context",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "After Divorce she ______",
+  "options": [],
+  "answer": "Emerged",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Rest of the sentence was not recalled, so only the recalled verb is available.",
+  "explanation": {
+   "correct": "'Emerged' (came out of a difficult period, often stronger) fits a sentence about recovering after a divorce.",
+   "wrong": {},
+   "concept": "Emerge = come out of difficulty or hiding into view.",
+   "tip": "Look for a verb of coming out/appearing after a hard time.",
+   "ar": "emerge تعني خرجت أو ظهرت بعد مرحلة صعبة."
+  },
+  "tags": [
+   "emerge"
+  ]
+ },
+ {
+  "id": "ec-010",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 10",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: last straw",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Last Straw = ______",
+  "options": [],
+  "answer": "Last. Solution",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The recalled answer 'Last. Solution' does not match the real meaning of 'last straw' (the final event that makes you lose patience); it may instead be 'last resort'. Kept as written.",
+  "explanation": {
+   "correct": "The student wrote 'Last. Solution' next to 'last straw'.",
+   "wrong": {},
+   "concept": "'The last straw' is the final problem that makes a situation unbearable.",
+   "tip": "Remember the proverb: the last straw that broke the camel's back.",
+   "ar": "the last straw هي القشة الأخيرة التي تفيض الكأس."
+  },
+  "tags": [
+   "idiom",
+   "last straw"
+  ]
+ },
+ {
+  "id": "ec-011",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 11",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Edgy ….. ______",
+  "options": [],
+  "answer": "Uptide",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "'Uptide' is not an English word; the intended answer may be 'uptight' (tense), but this is a guess and the item is kept as recalled.",
+  "explanation": {
+   "correct": "The student's recalled answer is 'Uptide' for 'edgy'.",
+   "wrong": {},
+   "concept": "'Edgy' means nervous or tense.",
+   "tip": "Check the spelling before trusting a recalled answer.",
+   "ar": "edgy تعني متوترا."
+  },
+  "tags": [
+   "edgy"
+  ]
+ },
+ {
+  "id": "ec-012",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 12",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Much …… ______",
+  "options": [],
+  "answer": "Soup",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: stem and gap cannot be reconstructed from 'Much …… Soup'; it is unclear whether the answer is 'Soup' or whether 'Much' is a quantifier question.",
+  "explanation": {
+   "correct": "Only the fragment 'Much … Soup' was recalled.",
+   "wrong": {},
+   "concept": "Unclear; possibly a partitive/quantifier question ('much soup' is uncountable).",
+   "tip": "Not enough context.",
+   "ar": "الجملة غير مكتملة."
+  },
+  "tags": [
+   "soup"
+  ]
+ },
+ {
+  "id": "ec-013",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 13",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Children Like to ______",
+  "options": [],
+  "answer": "Flourish",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Ambiguous: it is unclear whether 'Flourish' fills a gap in 'Children like to ______' (odd meaning) or is a vocabulary match; the original sentence is not recoverable.",
+  "explanation": {
+   "correct": "The recalled answer 'Flourish' means to grow and develop well.",
+   "wrong": {},
+   "concept": "Flourish = thrive.",
+   "tip": "Check which word best completes the sentence.",
+   "ar": "flourish تعني تزدهر."
+  },
+  "tags": [
+   "flourish"
+  ]
+ },
+ {
+  "id": "ec-014",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 14",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "University …. ______",
+  "options": [],
+  "answer": "Promote",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: only 'University …. Promote' was recalled; it is unclear what the gap or the sense of 'promote' was.",
+  "explanation": {
+   "correct": "'Promote' (support or advance) was recalled as the answer.",
+   "wrong": {},
+   "concept": "Promote = further the progress of; also to raise in rank.",
+   "tip": "Look for the verb that collocates with the subject.",
+   "ar": "promote تعني تعزز أو ترقّي."
+  },
+  "tags": [
+   "promote"
+  ]
+ },
+ {
+  "id": "ec-015",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 15",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Ran Into Crowd = ______",
+  "options": [],
+  "answer": "Encountered",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Ran into' means to meet unexpectedly, matched with 'encountered'.",
+   "wrong": {},
+   "concept": "Run into = encounter; here the object is a crowd.",
+   "tip": "Translate the phrasal verb into a single formal verb.",
+   "ar": "ran into تعني صادف أو واجه."
+  },
+  "tags": [
+   "encounter",
+   "run into"
+  ]
+ },
+ {
+  "id": "ec-016",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 16",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "inversion",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Seldom ______ I seen",
+  "options": [],
+  "answer": "Have I seen",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "After the negative adverb 'seldom' at the start, the subject and auxiliary invert: 'Seldom have I seen'.",
+   "wrong": {},
+   "concept": "Negative adverbials (seldom, rarely, never) take question word order at the start of a sentence.",
+   "tip": "Spot the negative adverb first; then invert auxiliary + subject.",
+   "ar": "بعد seldom في بداية الجملة نضع الفعل المساعد قبل الفاعل: Seldom have I seen."
+  },
+  "tags": [
+   "inversion",
+   "seldom"
+  ]
+ },
+ {
+  "id": "ec-017",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 17",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "phrasal verb: get down to",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Get ______ to work.",
+  "options": [],
+  "answer": "Down",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Get down to work' means to begin working seriously.",
+   "wrong": {},
+   "concept": "Phrasal verb: get down to + noun = start seriously.",
+   "tip": "Memorise 'get down to business / work'.",
+   "ar": "get down to work تعني ابدأ العمل بجدية."
+  },
+  "tags": [
+   "get down to"
+  ]
+ },
+ {
+  "id": "ec-018",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 18",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "phrasal verb: do up",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Redecorate = ______",
+  "options": [],
+  "answer": "Fix it up",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student appended a Franco-Arabic comment 'a5r klam !' (roughly 'final word / that's it'), probably emphasising the answer; the spelling 'Redocorate' is also a typo.",
+  "explanation": {
+   "correct": "'Redecorate' means to renovate or refresh a room; 'fix it up' is the recalled paraphrase.",
+   "wrong": {},
+   "concept": "Redecorate = renew the appearance; related: do up, fix up.",
+   "tip": "Pair the formal verb with a phrasal verb paraphrase.",
+   "ar": "redecorate تعني تجديد الديكور وإصلاحه."
+  },
+  "tags": [
+   "redecorate"
+  ]
+ },
+ {
+  "id": "ec-019",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 19",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "collocation",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Investigation ______",
+  "options": [],
+  "answer": "Exhaustive",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "An 'exhaustive investigation' is a complete, thorough one.",
+   "wrong": {},
+   "concept": "Exhaustive = covering everything; collocates with investigation, search, study.",
+   "tip": "Collocation: exhaustive + investigation/search/list.",
+   "ar": "exhaustive تعني شاملة وكاملة."
+  },
+  "tags": [
+   "exhaustive"
+  ]
+ },
+ {
+  "id": "ec-020",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 20",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: at large",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "The Criminal at large = ______",
+  "options": [],
+  "answer": "On the Run",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'At large' means free and not caught, so the criminal is 'on the run'.",
+   "wrong": {},
+   "concept": "At large = escaped and not yet captured.",
+   "tip": "Connect 'at large' with escaped prisoners.",
+   "ar": "at large تعني طليق وهارب."
+  },
+  "tags": [
+   "at large",
+   "on the run"
+  ]
+ },
+ {
+  "id": "ec-021",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 21",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Secede = ______",
+  "options": [],
+  "answer": "Separate",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Secede' means to formally withdraw from a union, i.e. to separate.",
+   "wrong": {},
+   "concept": "Secede = break away formally from an organisation or state.",
+   "tip": "Link 'se-' (apart) with 'separate'.",
+   "ar": "secede تعني الانفصال رسميا."
+  },
+  "tags": [
+   "secede"
+  ]
+ },
+ {
+  "id": "ec-022",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 22",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "collocation",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Trafficking and ______ of the children",
+  "options": [],
+  "answer": "Exploitation",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Trafficking and exploitation of children' is the standard phrase for abusing children for profit.",
+   "wrong": {},
+   "concept": "Exploitation = unfair use of someone for gain.",
+   "tip": "Match the abstract noun that pairs with trafficking.",
+   "ar": "exploitation تعني استغلال."
+  },
+  "tags": [
+   "exploitation"
+  ]
+ },
+ {
+  "id": "ec-023",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 23",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Cockroach ….. ______",
+  "options": [],
+  "answer": "Must",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: 'Cockroach ….. Must' cannot be interpreted; possibly 'musty' or a modal-verb item; not fixed.",
+  "explanation": {
+   "correct": "The recalled answer is 'Must'.",
+   "wrong": {},
+   "concept": "Unclear.",
+   "tip": "Not enough context.",
+   "ar": "غير واضح."
+  },
+  "tags": [
+   "cockroach"
+  ]
+ },
+ {
+  "id": "ec-024",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 24",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "vocabulary in context",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Intelligence officer ______",
+  "options": [],
+  "answer": "debrief",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "To 'debrief' is to question a person (e.g. an agent) about a completed mission.",
+   "wrong": {},
+   "concept": "Debrief = formally question someone after a mission.",
+   "tip": "Associate the prefix 'de-' with reversing a briefing.",
+   "ar": "debrief تعني استجواب ضابط بعد انتهاء مهمة."
+  },
+  "tags": [
+   "debrief"
+  ]
+ },
+ {
+  "id": "ec-025",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 25",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Most of the People ______",
+  "options": [],
+  "answer": "(no answer recorded)",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Only the fragment 'Most of the People .' appears; no gap, no answer. Kept for completeness.",
+  "explanation": {
+   "correct": "No answer was written in the PDF.",
+   "wrong": {},
+   "concept": "Not recorded.",
+   "tip": "Not recoverable.",
+   "ar": "لا توجد إجابة مسجلة."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-026",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 26",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: grain of salt",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Idiom: ______ a grain of salt",
+  "options": [],
+  "answer": "grain of salt",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student wrote only 'grain of salt'; what was blank is unclear (probably 'take it with a ...').",
+  "explanation": {
+   "correct": "'Take it with a grain of salt' means to be sceptical about what you are told.",
+   "wrong": {},
+   "concept": "Idiom: take something with a grain of salt = do not trust it fully.",
+   "tip": "Learn the full phrase, not the fragment.",
+   "ar": "take with a grain of salt تعني لا تصدقه بالكامل."
+  },
+  "tags": [
+   "idiom",
+   "grain of salt"
+  ]
+ },
+ {
+  "id": "ec-027",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 27",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "vocabulary in context",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Ibn Khaldun ______",
+  "options": [],
+  "answer": "deduced",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Sentence not recorded ('Ibn Khaldon' in the PDF); only the name and the answer are known.",
+  "explanation": {
+   "correct": "'Deduce' means to reach a conclusion by reasoning from evidence, which suits a thinker like Ibn Khaldun.",
+   "wrong": {},
+   "concept": "Deduce = infer logically from facts.",
+   "tip": "Think of Sherlock Holmes deducing facts.",
+   "ar": "deduce تعني استنتج."
+  },
+  "tags": [
+   "deduce"
+  ]
+ },
+ {
+  "id": "ec-028",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 28",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "vocabulary in context",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Risk of injury ______",
+  "options": [],
+  "answer": "curtail",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Only the fragment 'risk of injury ….. curtail' survives; the full sentence is unknown.",
+  "explanation": {
+   "correct": "'Curtail' means to reduce or cut short, e.g. to curtail the risk of injury.",
+   "wrong": {},
+   "concept": "Curtail = limit or reduce.",
+   "tip": "Look for verbs of reducing next to 'risk'.",
+   "ar": "curtail تعني يقلل أو يحد."
+  },
+  "tags": [
+   "curtail"
+  ]
+ },
+ {
+  "id": "ec-029",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 29",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "phrasal verb: figure out",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Figuring ______",
+  "options": [],
+  "answer": "Out",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Figure out' means to understand or solve; the particle needed is 'out'.",
+   "wrong": {},
+   "concept": "Phrasal verb: figure out = work out, solve.",
+   "tip": "Learn common figure/work/find + out.",
+   "ar": "figure out تعني يكتشف أو يفهم."
+  },
+  "tags": [
+   "figure out"
+  ]
+ },
+ {
+  "id": "ec-030",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 30",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: fishy",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Fishy = ______",
+  "options": [],
+  "answer": "Felt something Suspicious / Strange",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Fishy' describes something that seems dishonest or suspicious.",
+   "wrong": {},
+   "concept": "Something smells fishy = looks suspicious.",
+   "tip": "Connect the smell of fish with 'something is wrong'.",
+   "ar": "fishy تعني مشبوه."
+  },
+  "tags": [
+   "fishy",
+   "suspicious"
+  ]
+ },
+ {
+  "id": "ec-031",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 31",
+  "category": "ECL Recall: Listening",
+  "subcategory": "idiom: horse around",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Listening: Injured his back for horsing around = ______",
+  "options": [],
+  "answer": "Aimlessly / play around",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The PDF line reads 'Horsing around ….. Aimlessly play around'; it is unclear whether 'Aimlessly' is part of the answer or a rejected option. The answer is kept as written.",
+  "explanation": {
+   "correct": "'Horse around' means to play roughly or foolishly, i.e. play around.",
+   "wrong": {},
+   "concept": "Horse around = play about in a silly or rough way.",
+   "tip": "Match horsing around to messing about.",
+   "ar": "horse around تعني اللعب والعبث."
+  },
+  "tags": [
+   "horsing around"
+  ]
+ },
+ {
+  "id": "ec-032",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 32",
+  "category": "ECL Recall: Listening",
+  "subcategory": "idiom: seize the opportunity",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Seized at ______",
+  "options": [],
+  "answer": "You Should Talk advantage of it",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: 'Seized at …. You Should Talk advantage of it'; 'Talk' is probably 'take'; kept as written.",
+  "explanation": {
+   "correct": "The idea is to use an opportunity; 'take advantage of it' is the usual phrase.",
+   "wrong": {},
+   "concept": "Take advantage of = make use of an opportunity.",
+   "tip": "Collocation: seize an opportunity, take advantage of it.",
+   "ar": "take advantage of it تعني استغلها."
+  },
+  "tags": [
+   "take advantage"
+  ]
+ },
+ {
+  "id": "ec-033",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 33",
+  "category": "ECL Recall: Listening",
+  "subcategory": "idiom: high and dry",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Listening: Left me Hard and Dry = ______",
+  "options": [],
+  "answer": "She was abandoned",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The PDF writes 'Hard and Dry'; the standard idiom is 'high and dry'. Kept as written.",
+  "explanation": {
+   "correct": "'Left high and dry' means abandoned without help or resources.",
+   "wrong": {},
+   "concept": "Idiom: leave someone high and dry = abandon them.",
+   "tip": "Learn the fixed form 'high and dry'.",
+   "ar": "left me high and dry تعني تركني بلا مساعدة."
+  },
+  "tags": [
+   "idiom",
+   "high and dry"
+  ]
+ },
+ {
+  "id": "ec-034",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 34",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: give it a go",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "It's risky, you should give it a ______",
+  "options": [],
+  "answer": "go",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Give it a go' means to try it.",
+   "wrong": {},
+   "concept": "Idiom: give it a go/try/shot = attempt.",
+   "tip": "Memorise the 'give it a go/try/shot' set.",
+   "ar": "give it a go تعني جرّبها."
+  },
+  "tags": [
+   "give it a go"
+  ]
+ },
+ {
+  "id": "ec-035",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 35",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: on the ball",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "On the ball = ______",
+  "options": [],
+  "answer": "isn't attentive",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "'On the ball' means alert; 'isn't attentive' is the opposite unless the original sentence was negative ('not on the ball'). Kept as recalled.",
+  "explanation": {
+   "correct": "The student recalled 'isn't attentive' as the answer.",
+   "wrong": {},
+   "concept": "'On the ball' normally means alert and quick; 'not on the ball' means inattentive.",
+   "tip": "Check for negation when reading an idiom answer.",
+   "ar": "on the ball تعني منتبه، ونقيضها not on the ball."
+  },
+  "tags": [
+   "idiom",
+   "on the ball"
+  ]
+ },
+ {
+  "id": "ec-036",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 36",
+  "category": "ECL Recall: Listening",
+  "subcategory": "laundry",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Clothes to laundry = ______",
+  "options": [],
+  "answer": "Deliver it to home",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Context lost; it is unclear whether the line is from a listening dialogue; answer kept as recalled.",
+  "explanation": {
+   "correct": "The recalled answer is a laundry service that delivers clothes home.",
+   "wrong": {},
+   "concept": "Context vocabulary: laundry service, delivery.",
+   "tip": "Listen for service-related words.",
+   "ar": "خدمة غسيل وتوصيل للمنزل."
+  },
+  "tags": [
+   "laundry"
+  ]
+ },
+ {
+  "id": "ec-037",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 37",
+  "category": "ECL Recall: Listening",
+  "subcategory": "preferences",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Golf ______",
+  "options": [],
+  "answer": "Like it the most",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Context lost; kept as recalled.",
+  "explanation": {
+   "correct": "The speaker likes golf the most.",
+   "wrong": {},
+   "concept": "Superlative preference: like it the most.",
+   "tip": "Note the preferred item.",
+   "ar": "يفضل الجولف أكثر."
+  },
+  "tags": [
+   "golf"
+  ]
+ },
+ {
+  "id": "ec-038",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 38",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Car Stalled = ______",
+  "options": [],
+  "answer": "Immobile",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A stalled car cannot move, so it is 'immobile'.",
+   "wrong": {},
+   "concept": "Immobile = not moving.",
+   "tip": "im- (not) + mobile.",
+   "ar": "immobile تعني ثابت لا يتحرك."
+  },
+  "tags": [
+   "immobile",
+   "stall"
+  ]
+ },
+ {
+  "id": "ec-039",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 39",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "phrasal verb: break out",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Fire ______ after earthquake",
+  "options": [],
+  "answer": "Broke out",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Break out' means to start suddenly (a fire, war, disease).",
+   "wrong": {},
+   "concept": "Break out = begin suddenly.",
+   "tip": "Fire, war, disease: break out.",
+   "ar": "break out تعني اندلع."
+  },
+  "tags": [
+   "break out"
+  ]
+ },
+ {
+  "id": "ec-040",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 40",
+  "category": "ECL Recall: Listening",
+  "subcategory": "adjectives",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "The coat ______",
+  "options": [],
+  "answer": "Too warm",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Context lost; kept as recalled.",
+  "explanation": {
+   "correct": "The coat is too warm to wear.",
+   "wrong": {},
+   "concept": "Too + adjective = more than is needed.",
+   "tip": "Note too vs. enough.",
+   "ar": "المعطف ساخن جدا."
+  },
+  "tags": [
+   "coat"
+  ]
+ },
+ {
+  "id": "ec-041",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 41",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "phrasal verbs / vocab",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "InKlate tire = ______",
+  "options": [],
+  "answer": "Fill the Tire with air",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The PDF spells 'InKlate'; it is most likely 'inflate'. Kept as written.",
+  "explanation": {
+   "correct": "To inflate a tyre is to fill it with air.",
+   "wrong": {},
+   "concept": "Inflate = fill with air.",
+   "tip": "Inflate vs deflate.",
+   "ar": "inflate تعني ينفخ."
+  },
+  "tags": [
+   "inflate"
+  ]
+ },
+ {
+  "id": "ec-042",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 42",
+  "category": "ECL Recall: Listening",
+  "subcategory": "packing",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Trip ______",
+  "options": [],
+  "answer": "Package in the luggage",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Context lost; unclear what the question was.",
+  "explanation": {
+   "correct": "A trip needs items packed in the luggage.",
+   "wrong": {},
+   "concept": "Pack = put items in luggage.",
+   "tip": "Link trip with luggage.",
+   "ar": "الرحلة تتطلب تعبئة في الحقائب."
+  },
+  "tags": [
+   "trip"
+  ]
+ },
+ {
+  "id": "ec-043",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 43",
+  "category": "ECL Recall: Listening",
+  "subcategory": "short answers",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Do you need anything else? ______",
+  "options": [],
+  "answer": "No, nothing.",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A polite refusal: 'No, nothing.'",
+   "wrong": {},
+   "concept": "Shop dialogue response.",
+   "tip": "Choose the response that answers the question.",
+   "ar": "رد مهذب: لا شيء آخر."
+  },
+  "tags": [
+   "dialogue"
+  ]
+ },
+ {
+  "id": "ec-044",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 44",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "definitions",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Ship = ______",
+  "options": [],
+  "answer": "Anchor",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The relation 'Ship – Anchor' is unclear (part? action?).",
+  "explanation": {
+   "correct": "A ship's anchor holds it in place.",
+   "wrong": {},
+   "concept": "Anchor = heavy hook dropped to hold a ship.",
+   "tip": "Link ship with its parts.",
+   "ar": "anchor تعني مرساة السفينة."
+  },
+  "tags": [
+   "anchor"
+  ]
+ },
+ {
+  "id": "ec-045",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 45",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: borrowed time",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Hospital ______",
+  "options": [],
+  "answer": "Borrowed time",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: 'Hospital …. Borrowed time'; the link is unclear.",
+  "explanation": {
+   "correct": "'Living on borrowed time' means surviving longer than expected.",
+   "wrong": {},
+   "concept": "Idiom: on borrowed time.",
+   "tip": "Link hospitals with fragile life.",
+   "ar": "borrowed time تعني الوقت الإضافي المتبقي."
+  },
+  "tags": [
+   "idiom",
+   "borrowed time"
+  ]
+ },
+ {
+  "id": "ec-046",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 46",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "He got annoyed with his friend = ______",
+  "options": [],
+  "answer": "Irritated",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Irritated' means annoyed.",
+   "wrong": {},
+   "concept": "Irritated = annoyed.",
+   "tip": "Match 'annoyed' to 'irritated'.",
+   "ar": "irritated تعني منزعج."
+  },
+  "tags": [
+   "irritated"
+  ]
+ },
+ {
+  "id": "ec-047",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 47",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "articles",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "______ ham and cheese sandwich",
+  "options": [],
+  "answer": "A",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "Use 'a' before a consonant sound ('ham').",
+   "wrong": {},
+   "concept": "Indefinite article.",
+   "tip": "Use a before consonant, an before vowel.",
+   "ar": "نستخدم a قبل الصوت الساكن."
+  },
+  "tags": [
+   "article"
+  ]
+ },
+ {
+  "id": "ec-048",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 48",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "______",
+  "options": [],
+  "answer": "Set",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Orphan line 'Set .' with no stem; its meaning is unclear.",
+  "explanation": {
+   "correct": "The single word 'Set' appears.",
+   "wrong": {},
+   "concept": "Unknown.",
+   "tip": "None.",
+   "ar": "غير واضح."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-049",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 49",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "numbers (Arabic note)",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "سؤال عن أرقام (a question about numbers) ______",
+  "options": [],
+  "answer": "3",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Arabic-only line ('3 ..... سؤال عن أرقام'); the actual question is not recorded.",
+  "explanation": {
+   "correct": "The Arabic note says 'question about numbers'; recorded answer '3'.",
+   "wrong": {},
+   "concept": "Unknown.",
+   "tip": "None.",
+   "ar": "ملاحظة بالعربية: سؤال عن أرقام."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-050",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 50",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "inversion",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Under no circumstances ______",
+  "options": [],
+  "answer": "Can you",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Remainder of the sentence is missing.",
+  "explanation": {
+   "correct": "After 'under no circumstances' the auxiliary comes before the subject.",
+   "wrong": {},
+   "concept": "Negative adverbial inversion.",
+   "tip": "Invert after negative phrases.",
+   "ar": "بعد under no circumstances نقلب الفعل المساعد قبل الفاعل."
+  },
+  "tags": [
+   "inversion"
+  ]
+ },
+ {
+  "id": "ec-051",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 51",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "modals",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Likelihood ______",
+  "options": [],
+  "answer": "May",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'May' expresses possibility.",
+   "wrong": {},
+   "concept": "Modal of likelihood.",
+   "tip": "Likelihood = may/might.",
+   "ar": "may تعبر عن الاحتمال."
+  },
+  "tags": [
+   "may"
+  ]
+ },
+ {
+  "id": "ec-052",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 52",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "prepositions",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Street Number ______",
+  "options": [],
+  "answer": "At",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "With an address number we use 'at'.",
+   "wrong": {},
+   "concept": "at + street number.",
+   "tip": "At + address number.",
+   "ar": "نستخدم at مع رقم العنوان."
+  },
+  "tags": [
+   "at"
+  ]
+ },
+ {
+  "id": "ec-053",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 53",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "pronouns",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "I will give this book to ______",
+  "options": [],
+  "answer": "Whoever",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Whoever' is the object-of-preposition pronoun introducing a clause: 'to whoever wants it'.",
+   "wrong": {},
+   "concept": "Compound relative pronoun whoever.",
+   "tip": "Use whoever as subject of its own clause.",
+   "ar": "whoever تعني أي شخص."
+  },
+  "tags": [
+   "whoever"
+  ]
+ },
+ {
+  "id": "ec-054",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 54",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "prepositions",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Disappear ______",
+  "options": [],
+  "answer": "in",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Recorded answer 'in' with no context; 'disappear into' is more usual, so unsure.",
+  "explanation": {
+   "correct": "The recalled preposition is 'in'.",
+   "wrong": {},
+   "concept": "Verb + preposition: disappear in/into.",
+   "tip": "Check the verb's usual preposition.",
+   "ar": "disappear in تعني يختفي في."
+  },
+  "tags": [
+   "disappear"
+  ]
+ },
+ {
+  "id": "ec-055",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 55",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "inversion",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Seldom ______ I seen (second occurrence)",
+  "options": [],
+  "answer": "Have I seen",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Duplicate of item 16 (Set 2).",
+  "explanation": {
+   "correct": "'Seldom' at the start triggers inversion.",
+   "wrong": {},
+   "concept": "Negative adverb inversion.",
+   "tip": "Invert auxiliary and subject.",
+   "ar": "seldom تتطلب قلب الجملة."
+  },
+  "tags": [
+   "inversion",
+   "seldom"
+  ]
+ },
+ {
+  "id": "ec-056",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 56",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "definitions",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Slot ______",
+  "options": [],
+  "answer": "in a narrow hole",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A slot is a narrow opening, such as in a vending machine.",
+   "wrong": {},
+   "concept": "Slot = narrow opening.",
+   "tip": "Link slot with coin.",
+   "ar": "slot تعني فتحة ضيقة."
+  },
+  "tags": [
+   "slot"
+  ]
+ },
+ {
+  "id": "ec-057",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 57",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "synonyms",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Careful and hard working = ______",
+  "options": [],
+  "answer": "Diligent",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Diligent' means careful and hard-working.",
+   "wrong": {},
+   "concept": "Diligent = hard-working.",
+   "tip": "Note both traits.",
+   "ar": "diligent تعني مجتهد."
+  },
+  "tags": [
+   "diligent"
+  ]
+ },
+ {
+  "id": "ec-058",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 58",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "collocation",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Humanitarians urge to ______ starvation the Somalian",
+  "options": [],
+  "answer": "avert",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Word order is scrambled in the PDF; gap position unclear.",
+  "explanation": {
+   "correct": "'Avert' means to prevent something bad.",
+   "wrong": {},
+   "concept": "Avert = prevent.",
+   "tip": "Collocation: avert a crisis/starvation.",
+   "ar": "avert تعني يمنع."
+  },
+  "tags": [
+   "avert"
+  ]
+ },
+ {
+  "id": "ec-059",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 59",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Fire System ______ Housekeeping",
+  "options": [],
+  "answer": "(no answer recorded)",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: 'Fire System …. Housekeeping' has no clear gap or answer; kept.",
+  "explanation": {
+   "correct": "Only the words 'Fire System' and 'Housekeeping' appear.",
+   "wrong": {},
+   "concept": "Unknown.",
+   "tip": "None.",
+   "ar": "غير واضح."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-060",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 60",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Goosebumps ______ Cold",
+  "options": [],
+  "answer": "Cold",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Garbled: 'Goosebumps ….. Cold' — unclear if 'cold' is the answer or the stem.",
+  "explanation": {
+   "correct": "Goosebumps can be caused by cold.",
+   "wrong": {},
+   "concept": "Goosebumps = skin bumps caused by cold or fear.",
+   "tip": "None.",
+   "ar": "goosebumps قشعريرة."
+  },
+  "tags": [
+   "goosebumps"
+  ]
+ },
+ {
+  "id": "ec-061",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 61",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "present perfect",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Since September ______",
+  "options": [],
+  "answer": "Has",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Rest of the sentence is not recorded.",
+  "explanation": {
+   "correct": "'Since' goes with the present perfect, e.g. 'has been'.",
+   "wrong": {},
+   "concept": "Since + point in time = present perfect.",
+   "tip": "Since/for -> have/has + V3.",
+   "ar": "since تأتي مع المضارع التام."
+  },
+  "tags": [
+   "present perfect"
+  ]
+ },
+ {
+  "id": "ec-062",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 62",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "vocabulary in context",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Let's ______ the meeting!",
+  "options": [],
+  "answer": "Commence",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Commence' means begin.",
+   "wrong": {},
+   "concept": "Commence = formal for begin.",
+   "tip": "Replace with 'start'.",
+   "ar": "commence تعني يبدأ."
+  },
+  "tags": [
+   "commence"
+  ]
+ },
+ {
+  "id": "ec-063",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 63",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "unclear",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "He went to the bank ______",
+  "options": [],
+  "answer": "Gained Money",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Unclear: the original gap is not recalled; 'gained money' is an odd match.",
+  "explanation": {
+   "correct": "The recalled answer is 'Gained money'.",
+   "wrong": {},
+   "concept": "Unknown.",
+   "tip": "None.",
+   "ar": "ذهب إلى البنك."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-064",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 64",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: shoot the breeze",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Come over to ______",
+  "options": [],
+  "answer": "Shoot the breeze = Informal Chat",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Shoot the breeze' means to chat informally.",
+   "wrong": {},
+   "concept": "Idiom: shoot the breeze.",
+   "tip": "Link relaxed conversation.",
+   "ar": "shoot the breeze تعني دردشة غير رسمية."
+  },
+  "tags": [
+   "idiom"
+  ]
+ },
+ {
+  "id": "ec-065",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 65",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: push your luck",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Don't ______ your luck",
+  "options": [],
+  "answer": "Push",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Push your luck' means to risk too much.",
+   "wrong": {},
+   "concept": "Idiom: push your luck.",
+   "tip": "Don't push your luck.",
+   "ar": "push your luck تعني لا تجازف أكثر."
+  },
+  "tags": [
+   "idiom"
+  ]
+ },
+ {
+  "id": "ec-066",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 66",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "idiom: beyond her limit",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "She was pushed behind her ______",
+  "options": [],
+  "answer": "limit",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "'behind' is likely 'beyond'; the answer is uncertain; kept as written.",
+  "explanation": {
+   "correct": "The final word is 'limit'.",
+   "wrong": {},
+   "concept": "Pushed beyond one's limit.",
+   "tip": "Beyond limit.",
+   "ar": "دُفعت إلى أبعد من حدها."
+  },
+  "tags": [
+   "limit"
+  ]
+ },
+ {
+  "id": "ec-067",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 67",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "paraphrase",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "He did approach to her = ______",
+  "options": [],
+  "answer": "Moved toward her",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'Approach' means move nearer.",
+   "wrong": {},
+   "concept": "Approach = come near.",
+   "tip": "Match approach with move toward.",
+   "ar": "approach تعني اقترب."
+  },
+  "tags": [
+   "approach"
+  ]
+ },
+ {
+  "id": "ec-068",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 68",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "reading (Arabic note)",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "مقال كبير عن تعلم اللغة وأهمية تعلم لغة ثانية (a long article about learning a language and why a second language matters) ______",
+  "options": [],
+  "answer": "Learning another language needs hardworking",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Arabic note describing a reading passage; the question is not recorded and the English line is probably an answer option.",
+  "explanation": {
+   "correct": "The recalled line says learning another language needs hard work.",
+   "wrong": {},
+   "concept": "Gist of the reading.",
+   "tip": "Look for the main idea.",
+   "ar": "المقال عن تعلم لغة جديدة."
+  },
+  "tags": []
+ },
+ {
+  "id": "ec-069",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 69",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "first conditional",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "If he needs you he ______ you right away",
+  "options": [],
+  "answer": "will tell",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'If + present, will + base verb' is the first conditional.",
+   "wrong": {},
+   "concept": "First conditional.",
+   "tip": "If present -> will.",
+   "ar": "الشرط الأول."
+  },
+  "tags": [
+   "conditional"
+  ]
+ },
+ {
+  "id": "ec-070",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 70",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "paraphrase",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "She listens to a story = She listens to ______",
+  "options": [],
+  "answer": "a tale",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A tale is a story.",
+   "wrong": {},
+   "concept": "Tale = story.",
+   "tip": "Replace with synonyms.",
+   "ar": "tale تعني حكاية."
+  },
+  "tags": [
+   "tale"
+  ]
+ },
+ {
+  "id": "ec-071",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 71",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "conjunction",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "______ how hard she tried",
+  "options": [],
+  "answer": "However",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "'However' + adjective + subject + verb means 'no matter how'.",
+   "wrong": {},
+   "concept": "however + adj.",
+   "tip": "However hard she tried.",
+   "ar": "however تعني مهما."
+  },
+  "tags": [
+   "however"
+  ]
+ },
+ {
+  "id": "ec-072",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 72",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "inversion in conditionals",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "______ rich, I would have travelled the whole world",
+  "options": [],
+  "answer": "Were I",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Mixed conditional ('Were I rich' present, 'would have travelled' past); as recalled.",
+  "explanation": {
+   "correct": "'Were I rich' is the inverted form of 'If I were rich'.",
+   "wrong": {},
+   "concept": "Conditional inversion.",
+   "tip": "If I were = Were I.",
+   "ar": "Were I = If I were."
+  },
+  "tags": [
+   "inversion"
+  ]
+ },
+ {
+  "id": "ec-073",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 73",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "compound adjectives",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "He bought ______ vase",
+  "options": [],
+  "answer": "A 1000 year-old",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "Compound adjectives take singular units: 'a 1000-year-old vase'.",
+   "wrong": {},
+   "concept": "Compound adjective.",
+   "tip": "No plural before noun.",
+   "ar": "الصفة المركبة بصيغة المفرد."
+  },
+  "tags": [
+   "compound adjective"
+  ]
+ },
+ {
+  "id": "ec-074",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 74",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "definitions",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Vehicle = ______",
+  "options": [],
+  "answer": "Van",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A van is a type of vehicle.",
+   "wrong": {},
+   "concept": "Vehicle example.",
+   "tip": "Hypernym -> example.",
+   "ar": "van مثال على مركبة."
+  },
+  "tags": [
+   "van"
+  ]
+ },
+ {
+  "id": "ec-075",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 75",
+  "category": "ECL Recall: Listening",
+  "subcategory": "irregular verbs",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Listening: I droved him to the airport.",
+  "options": [],
+  "answer": "I droved him to the airport",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "'droved' is not a standard English form; no answer written; kept as heard.",
+  "explanation": {
+   "correct": "Recalled sentence uses 'droved'.",
+   "wrong": {},
+   "concept": "Past of drive = drove.",
+   "tip": "Check irregular past forms.",
+   "ar": "الماضي من drive هو drove."
+  },
+  "tags": [
+   "drive"
+  ]
+ },
+ {
+  "id": "ec-076",
+  "source": "Final_MILOB_60_1.pdf",
+  "sourceRef": "item 76",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "paraphrase",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "He constructs a house = ______",
+  "options": [],
+  "answer": "He used tools",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Stem as recalled: 'He construct a house'.",
+  "explanation": {
+   "correct": "Constructing a house requires tools.",
+   "wrong": {},
+   "concept": "Construct = build.",
+   "tip": "Link construct with build.",
+   "ar": "construct تعني يبني."
+  },
+  "tags": [
+   "construct"
+  ]
+ },
+ {
+  "id": "ec-077",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 1",
+  "category": "ECL Recall: Listening",
+  "subcategory": "conversation with a tired man",
+  "difficulty": "easy",
+  "type": "recall",
+  "stem": "Listening 1: Conversation with a tired man. What is happening?",
+  "options": [],
+  "answer": "The woman is helping the man",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Question wording not recorded; the Arabic note is partly illegible.",
+  "explanation": {
+   "correct": "The student recalled that a woman met a tired man on the road and helped him.",
+   "wrong": {},
+   "concept": "Gist listening: main action of the conversation.",
+   "tip": "Focus on who helps whom.",
+   "ar": "امرأة تساعد رجلا متعبا."
+  },
+  "tags": [
+   "listening"
+  ]
+ },
+ {
+  "id": "ec-078",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 2",
+  "category": "ECL Recall: Listening",
+  "subcategory": "course duration",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Listening 2: Someone asks about the duration of his course. It was 2 weeks then it becomes ______.",
+  "options": [],
+  "answer": "compressed",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The numbers ('2 weeks ... 2 instead of two') are illegible and the stem is reconstructed.",
+  "explanation": {
+   "correct": "The student writes the answer was 'compressed' and that 'extended' would be wrong.",
+   "wrong": {},
+   "concept": "Vocabulary in context: compressed = shortened.",
+   "tip": "Distinguish compressed from extended.",
+   "ar": "الإجابة compressed أي مضغوطة، وextended خطأ."
+  },
+  "tags": [
+   "compressed"
+  ]
+ },
+ {
+  "id": "ec-079",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.1 Listening 3",
+  "category": "ECL Recall: Listening",
+  "subcategory": "powerbank",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Listening 3: A conversation about a new powerbank that is still being prepared; the speaker says it will be portable (easy to carry).",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ready to use"
+   },
+   {
+    "key": "B",
+    "text": "Flexible and fast charge"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student wrote only two options and 'I think'; the original question and other options are not recorded.",
+  "explanation": {
+   "correct": "'Flexible and fast charge' is the option the student marked with 'I think'.",
+   "wrong": {
+    "A": "'Ready to use' was struck out by the student as wrong; the powerbank is still being prepared."
+   },
+   "concept": "Matching the gist to the option.",
+   "tip": "Eliminate options contradicting a stated fact.",
+   "ar": "B هي الإجابة التي كتبها الطالب بتحفظ."
+  },
+  "tags": [
+   "powerbank"
+  ]
+ },
+ {
+  "id": "ec-080",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.2-3 Listening 4",
+  "category": "ECL Recall: Listening",
+  "subcategory": "aquarium",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Listening 4: A conversation about an aquarium exhibit (fish tank). What was mentioned?",
+  "options": [
+   {
+    "key": "A",
+    "text": "drinking water"
+   },
+   {
+    "key": "B",
+    "text": "fishing"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Option B text is truncated (the student forgot the continuation); stem reconstructed.",
+  "explanation": {
+   "correct": "The student marked fishing as the answer, though a continuation after it was forgotten.",
+   "wrong": {
+    "A": "The student marked 'drinking water' as wrong."
+   },
+   "concept": "Gist.",
+   "tip": "Eliminate.",
+   "ar": "fishing هي الإجابة."
+  },
+  "tags": [
+   "aquarium"
+  ]
+ },
+ {
+  "id": "ec-081",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.4 Reading Q1",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "passage about a woman and the police",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Reading: A passage about a woman who had a problem and wanted to mislead the police. What did she want to do? ______",
+  "options": [],
+  "answer": "try to trick the police",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Question wording not recorded.",
+  "explanation": {
+   "correct": "The student's note says the answer is to try to trick the police.",
+   "wrong": {},
+   "concept": "Inference.",
+   "tip": "Look for paraphrase.",
+   "ar": "تحاول خداع الشرطة."
+  },
+  "tags": [
+   "reading"
+  ]
+ },
+ {
+  "id": "ec-082",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.4 Reading Q2",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "American football passage",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Reading: A passage about American football, the most popular sport in the US. Vocabulary question: ______",
+  "options": [],
+  "answer": "extravagant",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The Arabic note is partly illegible and the question is unclear.",
+  "explanation": {
+   "correct": "The student says the answer would be 'extravagant'.",
+   "wrong": {},
+   "concept": "Vocabulary in context.",
+   "tip": "Use the passage.",
+   "ar": "الإجابة extravagant."
+  },
+  "tags": [
+   "extravagant"
+  ]
+ },
+ {
+  "id": "ec-083",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.4 Reading Q3",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "tourism e-mail Kenya",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Reading: An e-mail from a travel company to a group going to Kenya describing the programme. What will the programme be like? ______",
+  "options": [],
+  "answer": "Visit local village",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student added '?' so the answer is uncertain.",
+  "explanation": {
+   "correct": "The student wrote 'Visit local village' with a question mark.",
+   "wrong": {},
+   "concept": "Detail reading.",
+   "tip": "Scan for the itinerary.",
+   "ar": "زيارة قرية محلية."
+  },
+  "tags": [
+   "kenya"
+  ]
+ },
+ {
+  "id": "ec-084",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.5 Reading Q4",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "notice type",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Reading: A text gives instructions or procedures; what place is it from? ______",
+  "options": [],
+  "answer": "Laundry",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Stem reconstructed from Arabic.",
+  "explanation": {
+   "correct": "The student wrote 'Laundry'.",
+   "wrong": {},
+   "concept": "Identify context.",
+   "tip": "Look at instructions.",
+   "ar": "مغسلة."
+  },
+  "tags": [
+   "laundry"
+  ]
+ },
+ {
+  "id": "ec-085",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.5 Q5",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "conjunction: otherwise",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Conjunction: You should study hard ______ you will fail.",
+  "options": [],
+  "answer": "otherwise",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student says this is only a similar example, not the exact question.",
+  "explanation": {
+   "correct": "'Otherwise' means 'or else' (وإلا).",
+   "wrong": {},
+   "concept": "Conjunctive adverb otherwise.",
+   "tip": "Choose the word expressing 'or else'.",
+   "ar": "otherwise تعني وإلا."
+  },
+  "tags": [
+   "otherwise"
+  ]
+ },
+ {
+  "id": "ec-086",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q6",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "conjunction",
+  "difficulty": "hard",
+  "type": "mcq",
+  "stem": "I never said that I will quit from my work; ______ I intend to be the headquarter of this company.",
+  "options": [
+   {
+    "key": "A",
+    "text": "in main"
+   },
+   {
+    "key": "B",
+    "text": "for the reason that"
+   },
+   {
+    "key": "C",
+    "text": "due to"
+   },
+   {
+    "key": "D",
+    "text": "nevertheless"
+   }
+  ],
+  "answer": "B",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Stem reconstructed (struck word 'for'); option A is odd; D is also defensible.",
+  "explanation": {
+   "correct": "'For the reason that' introduces a clause giving the reason.",
+   "wrong": {
+    "A": "'in main' is not a conjunction.",
+    "C": "'due to' needs a noun phrase, not a clause.",
+    "D": "'nevertheless' expresses contrast, not reason, though it is defensible."
+   },
+   "concept": "Conjunction of reason.",
+   "tip": "Check whether a clause or noun follows.",
+   "ar": "for the reason that تعني لأن."
+  },
+  "tags": [
+   "conjunction"
+  ]
+ },
+ {
+  "id": "ec-087",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q7",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "second conditional",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Grammar point: second conditional. If + ______, would + infinitive",
+  "options": [],
+  "answer": "simple past",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "No sentence recalled.",
+  "explanation": {
+   "correct": "The second conditional uses 'if + simple past, would + infinitive'.",
+   "wrong": {},
+   "concept": "Second conditional.",
+   "tip": "If + past, would + base.",
+   "ar": "الشرط الثاني: if + ماضي بسيط."
+  },
+  "tags": [
+   "conditional"
+  ]
+ },
+ {
+  "id": "ec-088",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.6 Q8",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "becoming",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "Grammar (noun): ______ a ... ",
+  "options": [],
+  "answer": "becoming",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Sentence not recalled.",
+  "explanation": {
+   "correct": "The student says the answer is 'becoming'.",
+   "wrong": {},
+   "concept": "Gerund as noun.",
+   "tip": "Gerund after preposition.",
+   "ar": "becoming."
+  },
+  "tags": [
+   "becoming"
+  ]
+ },
+ {
+  "id": "ec-089",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q9",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "investing",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "______ investing ______ in the stock market",
+  "options": [],
+  "answer": "the",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Gap structure unclear.",
+  "explanation": {
+   "correct": "The student notes no article before investing and 'the' before stock.",
+   "wrong": {},
+   "concept": "Articles.",
+   "tip": "Check article rules.",
+   "ar": "الإجابة the."
+  },
+  "tags": [
+   "investing"
+  ]
+ },
+ {
+  "id": "ec-090",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q20",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "Grand Canyon podcast",
+  "difficulty": "hard",
+  "type": "recall",
+  "stem": "Grand Canyon podcast: it is wide ...",
+  "options": [],
+  "answer": "Not recalled",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Not recalled; answer unknown.",
+  "explanation": {
+   "correct": "The student did not remember the answers.",
+   "wrong": {},
+   "concept": "Unknown.",
+   "tip": "None.",
+   "ar": "لا أذكر الإجابات."
+  },
+  "tags": [
+   "grand canyon"
+  ]
+ },
+ {
+  "id": "ec-091",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.7 Q22",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "Grand Canyon vocabulary",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Grand Canyon: The visitors were standing and ______ at the view in amazement.",
+  "options": [
+   {
+    "key": "A",
+    "text": "pacing"
+   },
+   {
+    "key": "B",
+    "text": "sniffing"
+   },
+   {
+    "key": "C",
+    "text": "gazing"
+   }
+  ],
+  "answer": "C",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Stem reconstructed from the student's Arabic meaning.",
+  "explanation": {
+   "correct": "'Gazing' means looking steadily in wonder.",
+   "wrong": {
+    "A": "'pacing' means walking back and forth.",
+    "B": "'sniffing' relates to smell."
+   },
+   "concept": "Vocabulary.",
+   "tip": "Match the meaning.",
+   "ar": "gazing تعني التحديق."
+  },
+  "tags": [
+   "gazing"
+  ]
+ },
+ {
+  "id": "ec-092",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.8 Q12",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "infinitive",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "The object of the team is ______ the ball.",
+  "options": [],
+  "answer": "to kick",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "The student was unsure of the exact sentence.",
+  "explanation": {
+   "correct": "After 'is' the object uses an infinitive.",
+   "wrong": {},
+   "concept": "Infinitive of purpose/aim.",
+   "tip": "Look for to + verb.",
+   "ar": "to kick."
+  },
+  "tags": [
+   "infinitive"
+  ]
+ },
+ {
+  "id": "ec-093",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.8 Q13",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "phrasal verb: roll down",
+  "difficulty": "medium",
+  "type": "mcq",
+  "stem": "Her tears roll ______ her cheek.",
+  "options": [
+   {
+    "key": "A",
+    "text": "up"
+   },
+   {
+    "key": "B",
+    "text": "ont"
+   },
+   {
+    "key": "C",
+    "text": "of"
+   },
+   {
+    "key": "D",
+    "text": "down"
+   }
+  ],
+  "answer": "D",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Option B 'ont' and C 'of' are as recorded.",
+  "explanation": {
+   "correct": "'Roll down' describes tears running down.",
+   "wrong": {
+    "A": "'up' is upward.",
+    "B": "'ont' is not a word, probably 'onto'.",
+    "C": "'of' is not a particle here."
+   },
+   "concept": "Phrasal verb.",
+   "tip": "Think of direction.",
+   "ar": "roll down."
+  },
+  "tags": [
+   "roll down"
+  ]
+ },
+ {
+  "id": "ec-094",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.8 Q14",
+  "category": "ECL Recall: Grammar & Idioms",
+  "subcategory": "phrasal verb: doze off",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "After he finished his work in his office he had a lunch and ______",
+  "options": [],
+  "answer": "doze off",
+  "answerSource": "student-note",
+  "reviewFlag": true,
+  "reviewNote": "Options not remembered.",
+  "explanation": {
+   "correct": "'Doze off' means fall asleep lightly.",
+   "wrong": {},
+   "concept": "Phrasal verb.",
+   "tip": "Think of lunch then sleepiness.",
+   "ar": "doze off."
+  },
+  "tags": [
+   "doze off"
+  ]
+ },
+ {
+  "id": "ec-095",
+  "source": "My_last_Ecl_.pdf",
+  "sourceRef": "p.9 Q25",
+  "category": "ECL Recall: Vocabulary & Usage",
+  "subcategory": "mannerism",
+  "difficulty": "medium",
+  "type": "recall",
+  "stem": "He is scratching his head; he has a bad ______",
+  "options": [],
+  "answer": "mannerism",
+  "answerSource": "student-note",
+  "reviewFlag": false,
+  "reviewNote": "",
+  "explanation": {
+   "correct": "A mannerism is a habitual gesture.",
+   "wrong": {},
+   "concept": "Vocabulary.",
+   "tip": "Habit.",
+   "ar": "mannerism."
+  },
+  "tags": [
+   "mannerism"
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "lexora",
+  "version": "1.0.0",
+  "description": "Lexora — an interactive ECL English learning platform (vocabulary, phrasal verbs, grammar) with an AI tutor.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build:data": "node scripts/build-data.mjs",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node scripts/build-data.mjs && node scripts/test.mjs"
+  }
+}
