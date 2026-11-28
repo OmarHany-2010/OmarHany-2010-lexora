@@ -11,10 +11,12 @@ node --version      # 18+ (22 recommended). No npm install needed — zero runti
 npm start           # http://localhost:3000
 ```
 
-Enable the **live AI tutor** (Anthropic API) by giving the *server* a key — it is never sent to the browser:
+Enable the **live AI tutor** with a Groq API key in the server environment — it is never sent to the browser:
 
 ```bash
-ANTHROPIC_API_KEY=sk-ant-... npm start
+TUTOR_API_KEY=gsk_... npm start
+TUTOR_BASE_URL=https://api.groq.com/openai/v1
+TUTOR_MODEL=openai/gpt-oss-120b
 ```
 
 Without a key the tutor runs in a clearly-labelled **demo mode** that reuses the stored explanations (it does not pretend to be an AI).
